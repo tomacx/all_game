@@ -1,27 +1,6 @@
 {
   "runs": [
     {
-      "date": "2026-10-23",
-      "at": "2026-10-23T04:17:29Z",
-      "ok": true,
-      "total_raw": 2393,
-      "unique": 1587,
-      "kept": 60,
-      "new_count": 15,
-      "by_source": {
-        "arXiv": 178,
-        "OpenAlex": 781,
-        "Crossref": 712
-      },
-      "by_impact": {
-        "顶刊": 13,
-        "期刊": 9,
-        "CCF-A": 15,
-        "预印本": 15,
-        "其他": 8
-      }
-    },
-    {
       "date": "2026-10-24",
       "at": "2026-10-24T05:37:56Z",
       "ok": true,
@@ -839,6 +818,28 @@
         "期刊": 11,
         "CCF-A": 29,
         "预印本": 3
+      }
+    },
+    {
+      "date": "2026-12-02",
+      "at": "2026-12-02T06:19:14Z",
+      "ok": true,
+      "total_raw": 1577,
+      "unique": 1479,
+      "kept": 60,
+      "new_count": 0,
+      "by_source": {
+        "arXiv": 0,
+        "OpenAlex·arXiv": 70,
+        "OpenAlex": 813,
+        "Crossref": 694
+      },
+      "by_impact": {
+        "顶刊": 12,
+        "其他": 5,
+        "期刊": 13,
+        "CCF-A": 29,
+        "预印本": 1
       }
     }
   ]

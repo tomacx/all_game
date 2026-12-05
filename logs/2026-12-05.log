@@ -1,0 +1,65 @@
+===== run @ 2026-12-05T08:56:31Z =====
+[08:55:01] 目标日期 2026-12-05 · arXiv 7 天 / 期刊会议 90 天
+[08:55:17] arXiv [分类·多智能体] 返回 150，窗口内保留 68
+[08:55:21] arXiv [分类·博弈论] 返回 150，窗口内保留 68
+[08:55:24] arXiv [主题·MARL] 返回 150，窗口内保留 6
+[08:55:31] arXiv [主题·纳什均衡] 返回 150，窗口内保留 9
+[08:55:35] arXiv [主题·机制设计] 返回 150，窗口内保留 2
+[08:55:39] arXiv [主题·LLM多智能体] 返回 150，窗口内保留 22
+[08:55:43] OpenAlex [主题·MARL] 返回 100，纳入 100
+[08:55:44] OpenAlex [主题·纳什均衡] 返回 100，纳入 100
+[08:55:45] OpenAlex [主题·机制设计] 返回 100，纳入 100
+[08:55:47] OpenAlex [主题·博弈理论] 返回 100，纳入 100
+[08:55:48] OpenAlex [主题·拍卖] 返回 32，纳入 32
+[08:55:49] OpenAlex [主题·LLM多智能体] 返回 100，纳入 100
+[08:55:50] OpenAlex [顶刊 Artificial Intelligence] 返回 31，纳入 31
+[08:55:50] OpenAlex [顶刊 Econometrica] 返回 0，纳入 0
+[08:55:51] OpenAlex [顶刊 Journal of Economic Theory] 返回 31，纳入 31
+[08:55:52] OpenAlex [顶刊 Management Science] 返回 50，纳入 50
+[08:55:53] OpenAlex [顶刊 Operations Research] 返回 50，纳入 50
+[08:55:54] OpenAlex [顶刊 IEEE TPAMI] 返回 50，纳入 50
+[08:55:55] OpenAlex [顶刊 Mathematics of Operations Research] 返回 34，纳入 34
+[08:55:56] OpenAlex [顶刊 Games and Economic Behavior] 返回 39，纳入 39
+[08:55:56] OpenAlex [顶刊 JMLR] 返回 0，纳入 0
+[08:55:57] OpenAlex [顶刊 Theoretical Economics] 返回 0，纳入 0
+[08:56:17] Crossref [主题·MARL] 返回 100，纳入 100
+[08:56:20] Crossref [主题·纳什均衡] 返回 100，纳入 100
+[08:56:23] Crossref [主题·机制设计] 返回 100，纳入 100
+[08:56:26] Crossref [主题·博弈理论] 返回 100，纳入 100
+[08:56:28] Crossref [主题·拍卖] 返回 100，纳入 100
+[08:56:30] Crossref [主题·LLM多智能体] 返回 100，纳入 100
+[08:56:31] 各来源纳入：{"arXiv": 150, "OpenAlex": 817, "Crossref": 695}
+[08:56:31] 去重后 1568 篇，按相关性过滤后 328 篇
+[daily] 目标日期 2026-12-05 · arXiv 7 天 / 期刊会议 90 天
+[daily] arXiv [分类·多智能体] 返回 150，窗口内保留 68
+[daily] arXiv [分类·博弈论] 返回 150，窗口内保留 68
+[daily] arXiv [主题·MARL] 返回 150，窗口内保留 6
+[daily] arXiv [主题·纳什均衡] 返回 150，窗口内保留 9
+[daily] arXiv [主题·机制设计] 返回 150，窗口内保留 2
+[daily] arXiv [主题·LLM多智能体] 返回 150，窗口内保留 22
+[daily] OpenAlex [主题·MARL] 返回 100，纳入 100
+[daily] OpenAlex [主题·纳什均衡] 返回 100，纳入 100
+[daily] OpenAlex [主题·机制设计] 返回 100，纳入 100
+[daily] OpenAlex [主题·博弈理论] 返回 100，纳入 100
+[daily] OpenAlex [主题·拍卖] 返回 32，纳入 32
+[daily] OpenAlex [主题·LLM多智能体] 返回 100，纳入 100
+[daily] OpenAlex [顶刊 Artificial Intelligence] 返回 31，纳入 31
+[daily] OpenAlex [顶刊 Econometrica] 返回 0，纳入 0
+[daily] OpenAlex [顶刊 Journal of Economic Theory] 返回 31，纳入 31
+[daily] OpenAlex [顶刊 Management Science] 返回 50，纳入 50
+[daily] OpenAlex [顶刊 Operations Research] 返回 50，纳入 50
+[daily] OpenAlex [顶刊 IEEE TPAMI] 返回 50，纳入 50
+[daily] OpenAlex [顶刊 Mathematics of Operations Research] 返回 34，纳入 34
+[daily] OpenAlex [顶刊 Games and Economic Behavior] 返回 39，纳入 39
+[daily] OpenAlex [顶刊 JMLR] 返回 0，纳入 0
+[daily] OpenAlex [顶刊 Theoretical Economics] 返回 0，纳入 0
+[daily] Crossref [主题·MARL] 返回 100，纳入 100
+[daily] Crossref [主题·纳什均衡] 返回 100，纳入 100
+[daily] Crossref [主题·机制设计] 返回 100，纳入 100
+[daily] Crossref [主题·博弈理论] 返回 100，纳入 100
+[daily] Crossref [主题·拍卖] 返回 100，纳入 100
+[daily] Crossref [主题·LLM多智能体] 返回 100，纳入 100
+[daily] 各来源纳入：{"arXiv": 150, "OpenAlex": 817, "Crossref": 695}
+[daily] 去重后 1568 篇，按相关性过滤后 328 篇
+[daily] 写入 data/daily/2026-12-05.json（radar 60 条，精读 0 条）
+[daily] 写入 digests/2026-12-05.md、logs/2026-12-05.log、data/runs.json

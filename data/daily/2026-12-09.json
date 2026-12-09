@@ -1,0 +1,2140 @@
+{
+  "date": "2026-12-09",
+  "generated_at": "2026-12-09T12:33:30Z",
+  "source": {
+    "window": "arXiv 2026-12-02 ~ 2026-12-09 ／ 期刊会议 2026-09-10 ~ 2026-12-09",
+    "arxiv_days": 7,
+    "venue_days": 90,
+    "total_raw": 2413,
+    "unique": 1561,
+    "by_source": {
+      "arXiv": 129,
+      "OpenAlex": 818,
+      "Crossref": 695
+    },
+    "by_impact": {
+      "顶刊": 10,
+      "期刊": 8,
+      "CCF-A": 34,
+      "其他": 3,
+      "预印本": 5
+    },
+    "new_count": 3,
+    "seen_before": 1945
+  },
+  "highlights": [],
+  "trends": [],
+  "note": "",
+  "learning": {},
+  "radar": [
+    {
+      "id": "10.1038/s41467-026-79935-2",
+      "doi": "10.1038/s41467-026-79935-2",
+      "is_new": false,
+      "title": "Global shortfalls in freshwater fish biodiversity knowledge inform strategic collection priorities",
+      "authors": [
+        "Liuyong Ding",
+        "Ronald Fricke",
+        "Juan Tao",
+        "Gabriel Nakamura",
+        "Jinnan Chen",
+        "Xingchen Liu",
+        "Minrui Huang",
+        "Jianshuo Qian",
+        "Chengzhi Ding",
+        "Dekui He"
+      ],
+      "published": "2026-12-07",
+      "venue": "Nature Communications",
+      "venue_raw": "Nature Communications",
+      "provider": "Crossref",
+      "kind": "顶刊",
+      "impact": "top",
+      "impact_label": "顶刊",
+      "impact_weight": 115,
+      "primary_category": "",
+      "url": "https://doi.org/10.1038/s41467-026-79935-2",
+      "summary": "",
+      "summary_short": "",
+      "tags": [],
+      "section": "其他交叉方向",
+      "score": 0,
+      "rank": 193,
+      "sources": [
+        "ISSN·Nature Communications"
+      ],
+      "alt": []
+    },
+    {
+      "id": "10.1038/s42256-026-01345-2",
+      "doi": "10.1038/s42256-026-01345-2",
+      "is_new": false,
+      "title": "Multi-large language model systems exhibit robust semantic collapse",
+      "authors": [
+        "Weiyi Kong",
+        "Shiyang Lai",
+        "Jinghua Piao",
+        "James E. Evans"
+      ],
+      "published": "2026-12-01",
+      "venue": "Nature Machine Intelligence",
+      "venue_raw": "Nature Machine Intelligence",
+      "provider": "OpenAlex",
+      "kind": "顶刊",
+      "impact": "top",
+      "impact_label": "顶刊",
+      "impact_weight": 120,
+      "primary_category": "",
+      "url": "https://doi.org/10.1038/s42256-026-01345-2",
+      "summary": "",
+      "summary_short": "",
+      "tags": [
+        "LLM-Agent"
+      ],
+      "section": "LLM 多智能体与社会模拟",
+      "score": 8,
+      "rank": 180,
+      "sources": [
+        "主题·MARL"
+      ],
+      "alt": [
+        "OpenAlex:Nature Machine Intelligence",
+        "Crossref:Nature Machine Intelligence"
+      ]
+    },
+    {
+      "id": "10.22266/ijies2026.1231.63",
+      "doi": "10.22266/ijies2026.1231.63",
+      "is_new": false,
+      "title": "Enhancing throughput and Fairness in Dense WLANs Using Graph Neural Network-driven Multi-agent Reinforcement Learning",
+      "authors": [
+        "Mahmoud Gamal",
+        "Mennat Allah Mohamed Ahmed",
+        "Eman Mohamed Ahmed Hamdallah",
+        "Nermeen Mahmoud Kashef"
+      ],
+      "published": "2026-12-31",
+      "venue": "International journal of intelligent engineering and systems",
+      "venue_raw": "International journal of intelligent engineering and systems",
+      "provider": "OpenAlex",
+      "kind": "期刊",
+      "impact": "journal",
+      "impact_label": "期刊",
+      "impact_weight": 55,
+      "primary_category": "",
+      "url": "https://doi.org/10.22266/ijies2026.1231.63",
+      "summary": "Wireless local area networks (WLANs) must be optimized for reliable and efficient communication in the presence of contention and interference from dense wireless deployments. We propose a novel cooperative graphbased multi-agent reinforcement learning framework for intelligent channel selection in IEEE 802.11 networks. The framework combines cooperative multi-agent reinforcement learning with graph neural networks (GNNs) to form a model that captures interference-aware interactions between access points (APs) for adaptive optimization in dynamic WLAN environments. The authors explicitly model all transmission parameters for each AP as independent agent systems that choose their transmissions based on local observations that use graph representations of interference.GNNs provide a model of dynamic interference between nearby APs, allowing implicit coordination through local observations of neighbours rather than through explicit messaging. Proximal Policy Optimization (PPO) is utilized as the learning rule to provide stable and scalable learning in multi-agent scenarios. The overall framework is implemented under a centralized training/decentralized execution (CTDE) paradigm, where global network information is available only during training, while each access point executes its policy independently using local observations during deployment. Our evaluation using a realistic WLAN emulator showed that our framework produced an increase in throughput stability and a decrease in interference and collision rates relative to the randompolicy and MAPPO-without-GNN baselines implemented in this study.A matched-setting comparison against QMIX, a representative value-decomposition MARL baseline, is also reported, showing comparable throughput with a consistent latency advantage for the proposed framework. Our empirical results demonstrate a 55.5% throughput improvement of the full GNN-MAPPO model over the MAPPO variant without graph-based processing under the same training and execution settings. This improvement is accompanied by a 33.0%increase in average latency, while fairness improves by 21.7% and the collision rate is reduced by 52.4%. These results demonstrate that cooperative, graph-based reinforcement learning provides an effective mechanism for optimizing WLANs operating under complex, interference-driven conditions, while highlighting an explicit throughput-latency trade-off.",
+      "summary_short": "Wireless local area networks (WLANs) must be optimized for reliable and efficient communication in the presence of contention and interference from dense wireless deployments. We propose a novel cooperative graphbased multi-agent reinforcement learning framework for intelligent channel selection in…",
+      "tags": [
+        "MARL"
+      ],
+      "section": "核心算法创新 · MARL",
+      "score": 37,
+      "rank": 172,
+      "sources": [
+        "主题·MARL"
+      ],
+      "alt": []
+    },
+    {
+      "id": "10.1016/j.geb.2026.104092",
+      "doi": "10.1016/j.geb.2026.104092",
+      "is_new": false,
+      "title": "Equilibria and efficiency under random participation: Stochastic weighted congestion games with polynomial costs",
+      "authors": [
+        "Weicheng Wang",
+        "Xuan Vinh Doan",
+        "Bo Chen"
+      ],
+      "published": "2026-11-27",
+      "venue": "Games and Economic Behavior",
+      "venue_raw": "Games and Economic Behavior",
+      "provider": "OpenAlex",
+      "kind": "CCF-A",
+      "impact": "ccf_a",
+      "impact_label": "CCF-A",
+      "impact_weight": 95,
+      "primary_category": "",
+      "url": "https://doi.org/10.1016/j.geb.2026.104092",
+      "summary": "We study stochastic weighted congestion games in which players participate independently and resource costs are shared through proportional sharing (PS) or the Shapley value (SV). Our main result is an exact characterization of the worst-case Price of Anarchy under quadratic resource costs and homogeneous participation probability p , taking the supremum over all finite population sizes. The bound is strictly below the deterministic benchmark for every p < 1. We establish a matching lower bound through finite tree constructions, including a mixed-branch construction that proves tightness in the low-participation regime. For heterogeneous participation probabilities, the same formula evaluated at the largest participation probability remains a valid upper bound. For higher-degree monomial costs, we derive rule-specific, population-independent upper bounds through one-dimensional maximizations and scalar fixed-point equations, together with explicit tree-based lower bounds. These upper bounds strictly improve on their respective deterministic benchmarks whenever p < 1. General tightness remains open, but for PS we establish exactness under an explicit sufficient condition that holds for participation probabilities sufficiently close to one. The analysis uses a unilateral edge-wise smoothness framework. SV always admits a pure-strategy Bayes–Nash equilibrium; PS coincides with SV under quadratic costs but can fail to admit such an equilibrium under cubic costs. Higher-degree PS efficiency bounds apply to instances admitting a pure equilibrium.",
+      "summary_short": "We study stochastic weighted congestion games in which players participate independently and resource costs are shared through proportional sharing (PS) or the Shapley value (SV). Our main result is an exact characterization of the worst-case Price of Anarchy under quadratic resource costs and homog…",
+      "tags": [
+        "博弈理论",
+        "资源博弈"
+      ],
+      "section": "博弈求解与理论",
+      "score": 24,
+      "rank": 167,
+      "sources": [
+        "主题·纳什均衡"
+      ],
+      "alt": [
+        "OpenAlex:Games and Economic Behavior"
+      ]
+    },
+    {
+      "id": "10.1061/jleed9.eyeng-6890",
+      "doi": "10.1061/jleed9.eyeng-6890",
+      "is_new": false,
+      "title": "Financial Analysis and Auction-Based Congestion Management of Electrified Highways: A Case Study of Interstate 70 in the US",
+      "authors": [
+        "Chen Feng",
+        "Diala Haddad",
+        "Dionysios Aliprantis",
+        "Andrew L. Liu"
+      ],
+      "published": "2027-02-01",
+      "venue": "Journal of Energy Engineering",
+      "venue_raw": "Journal of Energy Engineering",
+      "provider": "Crossref",
+      "kind": "期刊",
+      "impact": "journal",
+      "impact_label": "期刊",
+      "impact_weight": 55,
+      "primary_category": "",
+      "url": "https://doi.org/10.1061/jleed9.eyeng-6890",
+      "summary": "Abstract As the adoption of electric vehicles (EVs) accelerates, innovative charging solutions are needed to address range anxiety and infrastructure constraints. Dynamic wireless power transfer (DWPT) offers the potential to extend EV range while driving, enabling new forms of electrified roadways, but at substantial construction and operating costs. This study evaluates the financial viability of DWPT-enabled highways through a case study of a segment of Interstate 70 (I-70) in the US, with a focus on electric trucks. We propose a three-part fee structure consisting of a base fee for cost recovery, an energy fee for electricity consumption, and a congestion fee determined through a novel auction mechanism designed to regulate peak-hour access and improve social welfare. Extensive Monte Carlo simulations are conducted to account for uncertainty in cost and demand conditions. We further compare the total operating costs of conventional trucks and electric trucks using DWPT lanes across a wide range of scenarios. Results identify a traffic volume threshold on electrified lanes that governs economic viability. Below this threshold, electric trucks using DWPT roadways are more cost-effective in most scenarios, yielding mutual benefits for infrastructure developers and fleet operators. Above this threshold, the economic advantage diminishes rapidly with increasing congestion but can be mitigated through lower electricity prices or restrictions on non-EV traffic.",
+      "summary_short": "Abstract As the adoption of electric vehicles (EVs) accelerates, innovative charging solutions are needed to address range anxiety and infrastructure constraints. Dynamic wireless power transfer (DWPT) offers the potential to extend EV range while driving, enabling new forms of electrified roadways,…",
+      "tags": [
+        "机制设计",
+        "拍卖机制"
+      ],
+      "section": "机制设计与市场",
+      "score": 31,
+      "rank": 166,
+      "sources": [
+        "主题·拍卖"
+      ],
+      "alt": []
+    },
+    {
+      "id": "10.1016/j.geb.2026.104084",
+      "doi": "10.1016/j.geb.2026.104084",
+      "is_new": false,
+      "title": "Multidimensional mechanism design and robust revenue maximization in multi-object auctions",
+      "authors": [
+        "Hiroyuki Adachi"
+      ],
+      "published": "2026-11-13",
+      "venue": "Games and Economic Behavior",
+      "venue_raw": "Games and Economic Behavior",
+      "provider": "OpenAlex",
+      "kind": "CCF-A",
+      "impact": "ccf_a",
+      "impact_label": "CCF-A",
+      "impact_weight": 95,
+      "primary_category": "",
+      "url": "https://doi.org/10.1016/j.geb.2026.104084",
+      "summary": "",
+      "summary_short": "",
+      "tags": [
+        "机制设计",
+        "拍卖机制"
+      ],
+      "section": "机制设计与市场",
+      "score": 36,
+      "rank": 165,
+      "sources": [
+        "ISSN-L·Games and Economic Behavior"
+      ],
+      "alt": [
+        "Crossref:Games and Economic Behavior"
+      ]
+    },
+    {
+      "id": "10.1287/mnsc.2025.01346",
+      "doi": "10.1287/mnsc.2025.01346",
+      "is_new": false,
+      "title": "Optimal Incentive Design for Decentralized Dynamic Matching Markets",
+      "authors": [
+        "Chen Chen",
+        "Pengyu Qian",
+        "Jingwei Zhang"
+      ],
+      "published": "2026-11-23",
+      "venue": "Management Science",
+      "venue_raw": "Management Science",
+      "provider": "OpenAlex",
+      "kind": "CCF-A",
+      "impact": "ccf_a",
+      "impact_label": "CCF-A",
+      "impact_weight": 88,
+      "primary_category": "",
+      "url": "https://doi.org/10.1287/mnsc.2025.01346",
+      "summary": "In decentralized dynamic matching markets, agents can benefit from sharing resources, but they will collaborate only if properly incentivized. Motivated by applications such as multihospital kidney exchanges and job-hunting markets, this paper proposes novel monetary and nonmonetary mechanisms to incentivize collaboration in such decentralized dynamic markets. We study a model in which multiple self-interested agents manage local multiway dynamic matching problems. Jobs of different types arrive stochastically at each agent, expire after a limited time, and yield rewards when matched. An agent’s job backlog and actions are the agent’s private information, and each agent aims to maximize its long-run average matching reward. We design simple mechanisms that incentivize agents to submit all jobs upon arrival, thereby enabling centralized matching. Our first mechanism, the marginal-value (MV) mechanism, reimburses agents based on the MV of their submitted jobs. This can be implemented in a nonmonetary way by randomly selecting an agent (with a specified probability) to perform a match and collect the associated matching reward. We show that under the MV mechanism, full job submission constitutes an approximate Nash equilibrium—that is, the gain from unilateral deviation vanishes as the number of agents grows. To further eliminate incentives for deviation, we propose a refined mechanism, the MV-plus-credit (MVC) mechanism, and show that, when the number of agents exceeds a constant threshold, full job submission constitutes a stronger oblivious equilibrium. Numerical experiments based on kidney exchange data demonstrate that the gains from deviation under our mechanisms are small even in moderately sized markets. This paper was accepted by Peng Sun, optimization and decision analytics. Funding: J. Zhang is partly supported by the National Natural Science Foundation of China (NSFC) [Grant 72394361] and the Guangdong Provincial Key Laboratory of Mathematical Foundations for Artificial Intelligence [2023B1212010001]. Supplemental Material: The online appendix and data files are available at https://doi.org/10.1287/mnsc.2025.01346 .",
+      "summary_short": "In decentralized dynamic matching markets, agents can benefit from sharing resources, but they will collaborate only if properly incentivized. Motivated by applications such as multihospital kidney exchanges and job-hunting markets, this paper proposes novel monetary and nonmonetary mechanisms to in…",
+      "tags": [
+        "博弈理论",
+        "机制设计",
+        "MARL"
+      ],
+      "section": "核心算法创新 · MARL",
+      "score": 32,
+      "rank": 164,
+      "sources": [
+        "主题·纳什均衡"
+      ],
+      "alt": [
+        "OpenAlex:Management Science"
+      ]
+    },
+    {
+      "id": "10.1038/s41467-026-79242-w",
+      "doi": "10.1038/s41467-026-79242-w",
+      "is_new": false,
+      "title": "LitMOF: An LLM Multi-Agent for Literature-Validated Metal-Organic Frameworks Database Correction and Expansion",
+      "authors": [
+        "Honghui Kim",
+        "Dohoon Kim",
+        "Jihan Kim"
+      ],
+      "published": "2026-11-23",
+      "venue": "Nature Communications",
+      "venue_raw": "Nature Communications",
+      "provider": "OpenAlex",
+      "kind": "顶刊",
+      "impact": "top",
+      "impact_label": "顶刊",
+      "impact_weight": 115,
+      "primary_category": "",
+      "url": "https://doi.org/10.1038/s41467-026-79242-w",
+      "summary": "Metal–organic framework databases have grown rapidly through experimental deposition and large-scale literature extraction, yet recent analyses indicate that nearly half of their entries contain substantial structural errors. These errors propagate through high-throughput screening and machine-learning workflows, limiting the reliability of data-driven materials discovery. Repairing them is difficult because the necessary evidence is scattered across crystallographic files, synthesis descriptions, and the primary literature. Here we present LitMOF, a multi-agent framework driven by large language models that reads the original publication for each structure and cross-validates it against the deposited entry to repair errors. Applying LitMOF to the metal–organic framework subset of the Cambridge Structural Database, we assembled LitMOF-DB, a curated set of 189,567 computation-ready structures that includes 9,277 repaired entries, or 69.1% of the not-computation-ready structures in the latest CoRE MOF database. The system also recovered 8,771 synthesized but undeposited frameworks missing from existing resources. Using direct air capture screening as a case study, we show that structural errors distort predicted adsorption energies and CO 2 /H 2 O selectivity, which misranks materials, produces false positives, and omits high-performing candidates. This work offers a route toward self-correcting scientific databases and toward database curation driven by large language models.",
+      "summary_short": "Metal–organic framework databases have grown rapidly through experimental deposition and large-scale literature extraction, yet recent analyses indicate that nearly half of their entries contain substantial structural errors.",
+      "tags": [
+        "LLM-Agent"
+      ],
+      "section": "LLM 多智能体与社会模拟",
+      "score": 4,
+      "rank": 163,
+      "sources": [
+        "主题·LLM多智能体"
+      ],
+      "alt": [
+        "Crossref:Nature Communications"
+      ]
+    },
+    {
+      "id": "10.1016/j.geb.2026.104081",
+      "doi": "10.1016/j.geb.2026.104081",
+      "is_new": false,
+      "title": "Strong Nash equilibria of core-selecting double auctions",
+      "authors": [
+        "Shuntaro Kawachi"
+      ],
+      "published": "2026-11-13",
+      "venue": "Games and Economic Behavior",
+      "venue_raw": "Games and Economic Behavior",
+      "provider": "OpenAlex",
+      "kind": "CCF-A",
+      "impact": "ccf_a",
+      "impact_label": "CCF-A",
+      "impact_weight": 95,
+      "primary_category": "",
+      "url": "https://doi.org/10.1016/j.geb.2026.104081",
+      "summary": "We study core-selecting auctions for double auctions that incorporate package bidding. Unlike in one-sided core-selecting auctions, the core may be empty in more general double auction settings, and truncation strategies need not be amongst a bidder’s best responses. Nevertheless, we establish the existence of a core-selecting auction in which every imputation in the core with respect to true preferences corresponds to a strong Nash equilibrium. Specifically, for any core imputation, there exists a profile of truncation strategies that constitutes a strong Nash equilibrium and induces precisely that imputation.",
+      "summary_short": "We study core-selecting auctions for double auctions that incorporate package bidding. Unlike in one-sided core-selecting auctions, the core may be empty in more general double auction settings, and truncation strategies need not be amongst a bidder’s best responses.",
+      "tags": [
+        "拍卖机制",
+        "博弈理论"
+      ],
+      "section": "博弈求解与理论",
+      "score": 32,
+      "rank": 161,
+      "sources": [
+        "主题·纳什均衡"
+      ],
+      "alt": [
+        "OpenAlex:Games and Economic Behavior",
+        "Crossref:Games and Economic Behavior"
+      ]
+    },
+    {
+      "id": "10.1038/s41467-026-79569-4",
+      "doi": "10.1038/s41467-026-79569-4",
+      "is_new": false,
+      "title": "Emergent mesoscale nanoparticle patterns from a non-equilibrium liquid lens",
+      "authors": [
+        "Jonathan Palumbo",
+        "Anjali Asthagiri",
+        "Tobias Hanrath"
+      ],
+      "published": "2026-11-14",
+      "venue": "Nature Communications",
+      "venue_raw": "Nature Communications",
+      "provider": "Crossref",
+      "kind": "顶刊",
+      "impact": "top",
+      "impact_label": "顶刊",
+      "impact_weight": 115,
+      "primary_category": "",
+      "url": "https://doi.org/10.1038/s41467-026-79569-4",
+      "summary": "",
+      "summary_short": "",
+      "tags": [
+        "涌现行为"
+      ],
+      "section": "LLM 多智能体与社会模拟",
+      "score": 10,
+      "rank": 160,
+      "sources": [
+        "ISSN·Nature Communications"
+      ],
+      "alt": []
+    },
+    {
+      "id": "10.1287/opre.2023.0008",
+      "doi": "10.1287/opre.2023.0008",
+      "is_new": false,
+      "title": "Throttling Equilibria in Auction Markets",
+      "authors": [
+        "Xi Chen",
+        "Christian Kroer",
+        "Rachitesh Kumar"
+      ],
+      "published": "2026-11-26",
+      "venue": "Operations Research",
+      "venue_raw": "Operations Research",
+      "provider": "OpenAlex",
+      "kind": "CCF-A",
+      "impact": "ccf_a",
+      "impact_label": "CCF-A",
+      "impact_weight": 92,
+      "primary_category": "",
+      "url": "https://doi.org/10.1287/opre.2023.0008",
+      "summary": "Throttling is a popular method of budget management for online ad auctions in which the platform modulates the participation probability of an advertiser in order to smoothly spend her budget across many auctions. In this work, we investigate the setting in which all of the advertisers simultaneously employ throttling to manage their budgets, and we do so for both first-price and second-price auctions. We analyze the structural and computational properties of the resulting equilibria. For first-price auctions, we show that a unique equilibrium always exists, is well-behaved and can be computed efficiently via tatonnement-style decentralized dynamics. In contrast, for second-price auctions, we prove that even though an equilibrium always exists, the problem of finding even an approximate equilibrium is PPAD-complete, there can be multiple equilibria, and it is NP-hard to find the revenue maximizing one. We also compare the equilibrium outcomes of throttling to those of multiplicative pacing, which is the other most popular and well-studied method of budget management. Finally, we characterize the Price of Anarchy of these equilibria for liquid welfare by showing that it is at most 2 for both first-price and second-price auctions, and demonstrating that our bound is tight.",
+      "summary_short": "Throttling is a popular method of budget management for online ad auctions in which the platform modulates the participation probability of an advertiser in order to smoothly spend her budget across many auctions.",
+      "tags": [
+        "拍卖机制",
+        "MARL"
+      ],
+      "section": "核心算法创新 · MARL",
+      "score": 21,
+      "rank": 160,
+      "sources": [
+        "ISSN-L·Operations Research"
+      ],
+      "alt": [
+        "Crossref:Operations Research"
+      ]
+    },
+    {
+      "id": "10.37256/cm.7620269919",
+      "doi": "10.37256/cm.7620269919",
+      "is_new": false,
+      "title": "Nash and Correlated-Equilibrium Regularized Self-Play in General-Sum Multi-Agent Reinforcement Learning",
+      "authors": [
+        "Nikolay Lyuboslavov Hinov",
+        "Silvia Baeva"
+      ],
+      "published": "2026-11-30",
+      "venue": "Contemporary Mathematics",
+      "venue_raw": "Contemporary Mathematics",
+      "provider": "OpenAlex",
+      "kind": "会议/其他",
+      "impact": "other",
+      "impact_label": "其他",
+      "impact_weight": 45,
+      "primary_category": "",
+      "url": "https://doi.org/10.37256/cm.7620269919",
+      "summary": "Self-play is a fundamental paradigm in multi-agent reinforcement learning, but in general-sum Markov games it often gives rise to cyclical dynamics, overfitting to instantaneous opponents, and limited robustness to cross-play. This paper proposes the Equilibrium-Regularized Self-Play (ERSP) framework, in which standard self-play updating is supplemented with an equilibrium anchor computed on a restricted empirical game generated from a historical population of policies. Two compatible instantiations are considered: Nash-Equilibrium-Regularized Self-Play (NE-ERSP) for two-player settings, which uses an approximate Nash equilibrium, and Correlated-Equilibrium-Regularized Self-Play (CE-ERSP) for multi-player general-sum environments, which uses an approximate correlated equilibrium. The main idea is that local pressure toward the best response is disciplined by a metastrategic signal that aggregates broader strategic information from the learning history. For finite-horizon Markov games, a restricted tabular analysis is developed in the limited policy space, which traces how the errors from empirical-return estimation, equilibrium approximation, surrogate mixing, function-class projection, and internal regularized optimization are transferred to the properties of the current policies. In the Nash regime, the analysis yields finite-time and asymptotic restricted non-exploitability bounds against one-sided deviations in the population-induced policy hull. In the correlated-equilibrium regime, we clarify that independent recombination of the marginals of a correlated equilibrium is not, in general, a correlated equilibrium. Therefore, CE-ERSP is presented in two executable interpretations: a marginal-anchor regularization mode and a mediated recommendation mode, the latter retaining a restricted CE incentive guarantee. Numerical experiments on cyclic matrix games and one-state finite-horizon Markov games compare ERSP with vanilla self-play, fictitious self-play, and Population Mixtures Based on Policy-Space Response Oracles (PSRO)-style population mixtures in terms of deviation gap, cyclicity, cross-play variability, sample efficiency, and horizon sensitivity.",
+      "summary_short": "Self-play is a fundamental paradigm in multi-agent reinforcement learning, but in general-sum Markov games it often gives rise to cyclical dynamics, overfitting to instantaneous opponents, and limited robustness to cross-play.",
+      "tags": [
+        "博弈理论",
+        "MARL",
+        "PSRO",
+        "自博弈"
+      ],
+      "section": "核心算法创新 · MARL",
+      "score": 62,
+      "rank": 158,
+      "sources": [
+        "主题·MARL"
+      ],
+      "alt": [
+        "OpenAlex:Contemporary Mathematics",
+        "Crossref:Contemporary Mathematics"
+      ]
+    },
+    {
+      "id": "10.1038/s41467-026-79243-9",
+      "doi": "10.1038/s41467-026-79243-9",
+      "is_new": false,
+      "title": "Accelerating high-throughput catalyst screening by direct generation of equilibrium adsorption structures",
+      "authors": [
+        "Songze Huo",
+        "Xiao-Ming Cao"
+      ],
+      "published": "2026-11-21",
+      "venue": "Nature Communications",
+      "venue_raw": "Nature Communications",
+      "provider": "Crossref",
+      "kind": "顶刊",
+      "impact": "top",
+      "impact_label": "顶刊",
+      "impact_weight": 115,
+      "primary_category": "",
+      "url": "https://doi.org/10.1038/s41467-026-79243-9",
+      "summary": "Abstract The adsorption energy serves as a crucial descriptor for the large-scale screening of catalysts. Nevertheless, the limited distribution of training data for the extensively utilised machine learning interatomic potential, predominantly sourced from near-equilibrium structures, results in unreliable adsorption structures and consequent adsorption energy predictions. In this context, we present DBCata, a deep generative model that integrates a periodic Brownian-bridge framework with an equivariant graph neural network to establish a low-dimensional transition manifold between unrelaxed and DFT-relaxed structures, without requiring explicit energy or force information. Upon training, DBCata effectively generates high-fidelity adsorption geometries, achieving an interatomic distance mean absolute error of 0.035 Å on the dataset from Catalysis-Hub, which is approximately 70% lower than that of the current state-of-the-art machine learning potential models. Moreover, the corresponding DFT accuracy can be improved within 0.1 eV in 94% of instances by identifying and refining anomalous predictions through a hybrid chemical-heuristic and self-supervised outlier detection approach. We demonstrate that DBCata enables accelerated high-throughput computational screening for alloy catalysts in the oxygen reduction reaction, highlighting the potential of DBCata as a powerful tool for catalyst design and optimisation.",
+      "summary_short": "Abstract The adsorption energy serves as a crucial descriptor for the large-scale screening of catalysts. Nevertheless, the limited distribution of training data for the extensively utilised machine learning interatomic potential, predominantly sourced from near-equilibrium structures, results in un…",
+      "tags": [],
+      "section": "其他交叉方向",
+      "score": 0,
+      "rank": 157,
+      "sources": [
+        "ISSN·Nature Communications"
+      ],
+      "alt": []
+    },
+    {
+      "id": "10.1021/acs.iecr.6c05572",
+      "doi": "10.1021/acs.iecr.6c05572",
+      "is_new": false,
+      "title": "An Interpretable Large Language Model Agent Architecture for the Identification of Complex Reaction Networks and Kinetics",
+      "authors": [
+        "Ze-Chen Zhang",
+        "Hui-Long Wei",
+        "Zheng-Hong Luo"
+      ],
+      "published": "2026-12-07",
+      "venue": "Industrial &amp; Engineering Chemistry Research",
+      "venue_raw": "Industrial &amp; Engineering Chemistry Research",
+      "provider": "Crossref",
+      "kind": "会议/其他",
+      "impact": "other",
+      "impact_label": "其他",
+      "impact_weight": 45,
+      "primary_category": "",
+      "url": "https://doi.org/10.1021/acs.iecr.6c05572",
+      "summary": "Abstract Large language models (LLMs) exhibit unprecedented potential for data integration, while their application in chemical engineering is severely impeded by the “hallucination problem” and the disruption of physical causality chains stemming from an absence of thermodynamic constraints. This work proposes a kinetics LLM agent architecture enabled to relate macroscopic operating conditions to kinetic parameters by incorporating retrieved literature evidence and soft physicochemical guidance. Low-rank adaptation (LoRA) is employed to fine-tune DeepSeek-R1-Distill-Qwen-32B, enforcing strict format alignment of the model outputs. The proposed architecture is applied to reaction network identification and microkinetic computations for the synthesis of 1,4-butynediol (BYD). The results demonstrate that the agent can accurately identify the formation pathways of BYD under different reaction pH conditions. Moreover, in a zero-shot extrapolation test at pH 9, which is not encompassed within the training data set, the relative error of the predicted apparent activation energy is less than 15%.",
+      "summary_short": "Abstract Large language models (LLMs) exhibit unprecedented potential for data integration, while their application in chemical engineering is severely impeded by the “hallucination problem” and the disruption of physical causality chains stemming from an absence of thermodynamic constraints.",
+      "tags": [
+        "LLM-Agent",
+        "AI安全"
+      ],
+      "section": "LLM 多智能体与社会模拟",
+      "score": 34,
+      "rank": 157,
+      "sources": [
+        "主题·LLM多智能体"
+      ],
+      "alt": []
+    },
+    {
+      "id": "10.1137/24m1699917",
+      "doi": "10.1137/24m1699917",
+      "is_new": false,
+      "title": "From External to Swap Regret 2.0: Large Action Spaces and Approximate Correlated Equilibria",
+      "authors": [
+        "Yuval Dagan",
+        "Constantinos Daskalakis",
+        "Maxwell Fishelson",
+        "Noah Golowich",
+        "Binghui Peng",
+        "Aviad Rubinstein"
+      ],
+      "published": "2026-12-03",
+      "venue": "SIAM Journal on Computing",
+      "venue_raw": "SIAM Journal on Computing",
+      "provider": "OpenAlex",
+      "kind": "期刊",
+      "impact": "journal",
+      "impact_label": "期刊",
+      "impact_weight": 55,
+      "primary_category": "",
+      "url": "https://doi.org/10.1137/24m1699917",
+      "summary": "We provide a novel reduction from swap-regret minimization to external-regret minimization, which improves upon the classical reductions of Blum–Mansour [ J. Mach. Learn. Res., 8 (2007)] and Stoltz–Lugosi [ Mach. Learn., 59 (2005), pp. 125–159] in that it does not require finiteness of the space of actions. We show that, whenever there exists a no-external-regret algorithm for some hypothesis class, there must also exist a no-swap-regret algorithm for that same class. For the problem of learning with expert advice, our result implies that it is possible to guarantee that the swap regret is bounded by [Formula: see text] after [Formula: see text] rounds and with [Formula: see text] per iteration complexity, where [Formula: see text] is the number of experts, while the classical reductions of Blum–Mansour and Stoltz–Lugosi require at least [Formula: see text] rounds and at least [Formula: see text] total computational cost. Our result comes with an associated lower bound, which—in contrast to that in [Blum and Mansour, J. Mach. Learn. Res., 8 (2007)]—holds for oblivious adversaries and learners that can employ distributions over experts, showing that the number of rounds must be [Formula: see text] or exponential in [Formula: see text]. Our reduction implies that if no-regret learning is possible in some game, then this game must have approximate correlated equilibria, of arbitrarily good approximation. This strengthens the folklore implication of no-regret learning that approximate coarse correlated equilibria exist. Previously, approximate correlated equilibria were only known to exist in games with finite action sets or in games with compact action sets and continuous utility functions. This result demonstrates the existence of such equilibria in games with finite Littlestone or finite sequential fat shattering dimension, thus answering a question left open by [C. Daskalakis and N. Golowich, Fast rates for nonparametric online learning: From realizability to learning in games, in Proceedings of the 54th Annual ACM SIGACT Symposium 1428 on Theory of Computing, 2022, pp. 846–859, Assos et al. Online learning and solving infinite games with an ERM oracle, in The Thirty Sixth Annual Conference on Learning Theory, COLT 2023, 12-15 July 2023, Proceedings of Machine Learning Research 195, G. Neu and L. Rosasco, eds., PMLR, Bangalore, India, 2023, pp. 274–324]. Moreover, it answers several outstanding questions about equilibrium computation and/or learning in games. In particular, for constant values of [Formula: see text]: (a) we show that [Formula: see text]-approximate correlated equilibria in extensive-form games can be computed efficiently, advancing a long-standing open problem for extensive-form games; see e.g., [Von Stengel and F. Forges, Math. Oper. Res., 33 (2008), pp. 1002–1022, Farina and Pipis, Adv. Neural Inform. Process. Syst., (2023)]; (b) we show that the query and communication complexities of computing [Formula: see text]-approximate correlated equilibria in [Formula: see text]-action normal-form games are [Formula: see text] and [Formula: see text], respectively, addressing an open problem of [Babichenko, ACM SIGecom Exchanges, 17 (2020), pp. 25–45, Babichenko and Rubinstein, Communication complexity of approximate Nash equilibria, in Proceedings of the 49th Annual ACM SIGACT Symposium on Theory of Computing, 2017, pp. 878–889, Göös and Rubinstein, Near-optimal communication lower bounds for approximate Nash equilibria, in 2018 IEEE 59th Annual Symposium on Foundations of Computer Science (FOCS), IEEE, 2018, pp. 397–403]; (c) finally, we show that in the adversarial bandit setting, sublinear swap regret can be achieved in only [Formula: see text] rounds, advancing an open problem of [Blum and Mansour, J. Mach. Learn. Res., 8 (2007), Ito, Adv. Neural Inform. Process. Syst., 33 (2020), pp. 18550–18559].",
+      "summary_short": "We provide a novel reduction from swap-regret minimization to external-regret minimization, which improves upon the classical reductions of Blum–Mansour [ J. Mach. Learn. Res., 8 (2007)] and Stoltz–Lugosi [ Mach. Learn., 59 (2005), pp.",
+      "tags": [
+        "博弈理论",
+        "不完美信息",
+        "对抗安全"
+      ],
+      "section": "博弈求解与理论",
+      "score": 46,
+      "rank": 155,
+      "sources": [
+        "主题·纳什均衡"
+      ],
+      "alt": [
+        "OpenAlex:SIAM Journal on Computing"
+      ]
+    },
+    {
+      "id": "10.1126/science.aeg6779",
+      "doi": "10.1126/science.aeg6779",
+      "is_new": false,
+      "title": "The Virtual Biotech: A multi-agent AI framework for therapeutic discovery and development",
+      "authors": [
+        "Harrison G. Zhang",
+        "Peter Eckmann",
+        "Jiacheng Miao",
+        "Andrew B. Mahon",
+        "James Zou"
+      ],
+      "published": "2026-10-22",
+      "venue": "Science",
+      "venue_raw": "Science",
+      "provider": "Crossref",
+      "kind": "顶刊",
+      "impact": "top",
+      "impact_label": "顶刊",
+      "impact_weight": 130,
+      "primary_category": "",
+      "url": "https://doi.org/10.1126/science.aeg6779",
+      "summary": "Drug development requires evidence integration across biological scales and modalities, but relevant tools are fragmented. We introduce the Virtual Biotech, an organization of artificial intelligence (AI) agents modeled on a drug-development company, with agentic divisions spanning target discovery, safety assessment, modality selection, and clinical development. We demonstrate its utility at three drug-development decision points. First, more than 37,000 agents annotated outcomes from 55,984 trials and found that drugs targeting cell type–specific genes were 48% more likely to reach market with 32% fewer adverse events. Second, it integrated multimodal evidence to propose a therapeutic strategy in lung cancer. Third, it analyzed a terminated ulcerative colitis trial and inferred potential mechanisms of failure. These results demonstrate that human-guided multi-agent systems can conduct transparent, multiscale analyses to inform therapeutic-development decisions.",
+      "summary_short": "Drug development requires evidence integration across biological scales and modalities, but relevant tools are fragmented. We introduce the Virtual Biotech, an organization of artificial intelligence (AI) agents modeled on a drug-development company, with agentic divisions spanning target discovery,…",
+      "tags": [
+        "LLM-Agent",
+        "AI安全"
+      ],
+      "section": "LLM 多智能体与社会模拟",
+      "score": 12,
+      "rank": 154,
+      "sources": [
+        "ISSN·Science"
+      ],
+      "alt": []
+    },
+    {
+      "id": "10.1016/j.geb.2026.104085",
+      "doi": "10.1016/j.geb.2026.104085",
+      "is_new": false,
+      "title": "Cursed equilibria and Knightian uncertainty in a trading game",
+      "authors": [
+        "Jurek Preker"
+      ],
+      "published": "2026-11-20",
+      "venue": "Games and Economic Behavior",
+      "venue_raw": "Games and Economic Behavior",
+      "provider": "OpenAlex",
+      "kind": "CCF-A",
+      "impact": "ccf_a",
+      "impact_label": "CCF-A",
+      "impact_weight": 95,
+      "primary_category": "",
+      "url": "https://doi.org/10.1016/j.geb.2026.104085",
+      "summary": "We introduce a novel equilibrium concept that combines the cursed equilibrium (Eyster and Rabin, 2005) with Knightian uncertainty. This concept is then applied to a two-player game in which agents can engage in trade or refuse to do so. While the Bayesian Nash equilibrium predicts that trade never happens, players do trade in a cursed equilibrium. When Knightian uncertainty is added and agents are uncertainty averse, nothing changes in the uncursed equilibrium. If players are cursed, they are willing to trade even more. This contrasts general findings that uncertainty reduces trade but is consistent with behavior that has been observed in experiments.",
+      "summary_short": "We introduce a novel equilibrium concept that combines the cursed equilibrium (Eyster and Rabin, 2005) with Knightian uncertainty. This concept is then applied to a two-player game in which agents can engage in trade or refuse to do so.",
+      "tags": [
+        "博弈理论",
+        "金融博弈"
+      ],
+      "section": "博弈求解与理论",
+      "score": 18,
+      "rank": 154,
+      "sources": [
+        "主题·纳什均衡"
+      ],
+      "alt": [
+        "OpenAlex:Games and Economic Behavior"
+      ]
+    },
+    {
+      "id": "10.1016/j.jet.2026.106284",
+      "doi": "10.1016/j.jet.2026.106284",
+      "is_new": false,
+      "title": "Dynamic consistency in ambiguous Dutch auctions",
+      "authors": [
+        "Marieke Pahlke"
+      ],
+      "published": "2026-11-22",
+      "venue": "Journal of Economic Theory",
+      "venue_raw": "Journal of Economic Theory",
+      "provider": "OpenAlex",
+      "kind": "CCF-A",
+      "impact": "ccf_a",
+      "impact_label": "CCF-A",
+      "impact_weight": 95,
+      "primary_category": "",
+      "url": "https://doi.org/10.1016/j.jet.2026.106284",
+      "summary": "We study a decreasing price auction with an ambiguity-neutral seller and two ambiguity-averse buyers. Due to the dynamic structure, buyers learn about the valuation of the opponent buyer during the auction. We characterize a belief-formation process that allows buyers to consider their knowledge of the information structure. This process leads to a rectangular ex-ante belief set and implies dynamically consistent behavior. We show that, in this setting, rectangularity and consistent planning can yield different equilibrium outcomes. Under rectangularity, buyers are even more pessimistic and may therefore be willing to accept higher prices. Thus, for a fixed auction mechanism, the seller can extract a higher surplus. Furthermore, we show that the seller can extract almost all surplus even if buyers behave dynamically consistently.",
+      "summary_short": "We study a decreasing price auction with an ambiguity-neutral seller and two ambiguity-averse buyers. Due to the dynamic structure, buyers learn about the valuation of the opponent buyer during the auction.",
+      "tags": [
+        "拍卖机制"
+      ],
+      "section": "机制设计与市场",
+      "score": 16,
+      "rank": 154,
+      "sources": [
+        "ISSN-L·Journal of Economic Theory"
+      ],
+      "alt": []
+    },
+    {
+      "id": "10.1109/tpami.2026.3758290",
+      "doi": "10.1109/tpami.2026.3758290",
+      "is_new": false,
+      "title": "AgentHealer: Self-Healing Defense Against Tool-Invocation Hijacking in LLM Agents",
+      "authors": [
+        "Bo Liu",
+        "Peiwen Zhu",
+        "Pingyi Hu",
+        "Zhaoyan Xu",
+        "Shaofeng Zhao",
+        "Yao Wu",
+        "Mengli Zhai",
+        "Xiaokang Wang",
+        "Joey Tianyi Zhou",
+        "Laurence T. Yang"
+      ],
+      "published": "2026-11-30",
+      "venue": "IEEE TPAMI",
+      "venue_raw": "IEEE Transactions on Pattern Analysis and Machine Intelligence",
+      "provider": "OpenAlex",
+      "kind": "CCF-A",
+      "impact": "ccf_a",
+      "impact_label": "CCF-A",
+      "impact_weight": 80,
+      "primary_category": "",
+      "url": "https://doi.org/10.1109/tpami.2026.3758290",
+      "summary": "LLM agents are vulnerable to indirect prompt injection: malicious instructions hidden in untrusted external data sources, such as web pages, emails, or documents, can hijack agent behavior and induce unauthorized actions. Most existing defenses either rely on hardened prompts, which remain brittle against tool-aware payloads, or block suspicious executions, protecting security at the cost of task completion. Recent correction attempts, meanwhile, do not restore the execution state. These limitations motivate recovery mechanisms that preserve legitimate task progress. We present AgentHealer, a runtime defense that treats IPI as a recoverable contamination problem. AgentHealer maintains a Logical Dependency Tree to track the causal provenance of agent execution through sanitized semantic summaries. A detection module uses this structure to detect invocations whose task anchor deviates from the user's request, while a Healer module sanitizes contaminated tool returns and rolls the agent back to a clean checkpoint. On the AgentDojo benchmark, AgentHealer reduces ASR from 23.50% to 1.16%, achieves higher utility under attack than the undefended baseline, and preserves near-baseline overhead on benign tasks. Across multiple attack variants and different LLM models, AgentHealer substantially suppresses unauthorized tool use, although targeted attribution attacks expose remaining vulnerabilities. These results show that correction and rollback can substantially weaken the security&utility tradeoff of tool-using agents.",
+      "summary_short": "LLM agents are vulnerable to indirect prompt injection: malicious instructions hidden in untrusted external data sources, such as web pages, emails, or documents, can hijack agent behavior and induce unauthorized actions.",
+      "tags": [
+        "LLM-Agent",
+        "对抗安全"
+      ],
+      "section": "LLM 多智能体与社会模拟",
+      "score": 22,
+      "rank": 153,
+      "sources": [
+        "ISSN-L·IEEE TPAMI"
+      ],
+      "alt": []
+    },
+    {
+      "id": "10.1287/moor.2024.0728",
+      "doi": "10.1287/moor.2024.0728",
+      "is_new": false,
+      "title": "Optimal Stopping with Interdependent Values",
+      "authors": [
+        "Simon Mauras",
+        "Divyarthi Mohan",
+        "Rebecca Reiffenhäuser"
+      ],
+      "published": "2026-11-23",
+      "venue": "Mathematics of Operations Research",
+      "venue_raw": "Mathematics of Operations Research",
+      "provider": "OpenAlex",
+      "kind": "CCF-A",
+      "impact": "ccf_a",
+      "impact_label": "CCF-A",
+      "impact_weight": 92,
+      "primary_category": "",
+      "url": "https://doi.org/10.1287/moor.2024.0728",
+      "summary": "We study online selection problems in both the prophet and secretary settings when arriving agents have interdependent values. In the interdependent values model, introduced in the seminal work of Milgrom and Weber, each agent has a private signal, and the value of an agent is a function of the signals held by all agents. Results in online selection crucially rely on some degree of independence of values, which is conceptually at odds with the interdependent values model. For prophet and secretary models under the standard independent values assumption, prior works provide constant-factor approximations to the welfare. On the other hand, when agents have interdependent values, prior works in economics and computer science provide truthful mechanisms that obtain optimal and approximately optimal welfare under certain assumptions on the valuation functions. We bring together these two important lines of work and provide the first constant-factor approximations for prophet and secretary problems with interdependent values. We consider both the algorithmic setting, where agents are nonstrategic (but have interdependent values), and the mechanism design setting with strategic agents. All our results are constructive and use simple stopping rules. History: This manuscript has been accepted to the Mathematics of Operations Research Special Issue on Market Design. Funding: The work of S. Mauras and D. Mohan has been partially funded by the European Research Council (ERC) under the European Union’s Horizon 2020 research and innovation program [Grant 866132] when they were at Tel Aviv University. This research was partially conducted while S. Mauras and D. Mohan were visiting the Simons Laufer Mathematical Sciences Institute (formerly MSRI) in Berkeley, California, during the Fall 2023 semester, and it was funded by the National Science Foundation [Grant DMS-1928930] and the Alfred P. Sloan Foundation [Grant G-2021-16778].",
+      "summary_short": "We study online selection problems in both the prophet and secretary settings when arriving agents have interdependent values. In the interdependent values model, introduced in the seminal work of Milgrom and Weber, each agent has a private signal, and the value of an agent is a function of the sign…",
+      "tags": [
+        "机制设计"
+      ],
+      "section": "机制设计与市场",
+      "score": 16,
+      "rank": 152,
+      "sources": [
+        "ISSN-L·Mathematics of Operations Research"
+      ],
+      "alt": []
+    },
+    {
+      "id": "10.1073/pnas.2623502123",
+      "doi": "10.1073/pnas.2623502123",
+      "is_new": false,
+      "title": "Strategic coexistence theory for evolutionary games",
+      "authors": [
+        "Sang Woo Park"
+      ],
+      "published": "2026-11-25",
+      "venue": "PNAS",
+      "venue_raw": "Proceedings of the National Academy of Sciences",
+      "provider": "Crossref",
+      "kind": "顶刊",
+      "impact": "top",
+      "impact_label": "顶刊",
+      "impact_weight": 105,
+      "primary_category": "",
+      "url": "https://doi.org/10.1073/pnas.2623502123",
+      "summary": "Evolutionary game theory and ecological coexistence theory both seek to predict the outcome of competition between biological entities, be they strategies or species, but the two fields have relied on largely separate approaches. Replicator equations provide a foundation for predicting the outcome of strategic competition, but comparing how different mechanisms alter competition across games remains challenging. Inspired by modern coexistence theory from community ecology, we develop Strategic Coexistence Theory (SCT), which translates payoff-based invasion conditions at monomorphic boundary conditions into strategic niche differences and fitness differences between any two competing strategies described by classic replicator dynamics. We show that SCT recovers the classic classification of two-strategy games and also allows us to compare mechanisms for the evolution of cooperation within a shared niche-fitness difference space. In stochastic games, environmental stochasticity increases both boundary invasion growth rates, whereas in multiplayer public-goods games, nonlinear benefits can either stabilize or destabilize competition. These applications also show that the number or stability of internal equilibria generally cannot be predicted from invasion growth rates at monomorphic boundaries, illustrating a key limitation of characterizing competitive systems using boundary invasion rates alone. Together, these results show that SCT provides a coexistence-theoretic perspective for characterizing how different mechanisms alter strategy competition across games.",
+      "summary_short": "Evolutionary game theory and ecological coexistence theory both seek to predict the outcome of competition between biological entities, be they strategies or species, but the two fields have relied on largely separate approaches.",
+      "tags": [],
+      "section": "其他交叉方向",
+      "score": 0,
+      "rank": 151,
+      "sources": [
+        "ISSN·PNAS"
+      ],
+      "alt": []
+    },
+    {
+      "id": "10.37547/tajiir/volume08issue11-12",
+      "doi": "10.37547/tajiir/volume08issue11-12",
+      "is_new": false,
+      "title": "A Multi-Agent Reinforcement Learning Framework For Autonomous Pricing And Inventory Orchestration In Large-Scale E-Commerce Marketplaces: A Survey",
+      "authors": [
+        "Mohammad Usama Anwer"
+      ],
+      "published": "2026-11-30",
+      "venue": "The American Journal of Interdisciplinary Innovations and Research",
+      "venue_raw": "The American Journal of Interdisciplinary Innovations and Research",
+      "provider": "OpenAlex",
+      "kind": "期刊",
+      "impact": "journal",
+      "impact_label": "期刊",
+      "impact_weight": 55,
+      "primary_category": "",
+      "url": "https://doi.org/10.37547/tajiir/volume08issue11-12",
+      "summary": "The decision problem facing today's e-commerce marketplaces is truly enormous millions of SKUs need to be continuously priced and replenished as demand is unpredictable, competitors are dynamic, and operationalconstraints are strict. However, classical revenue management and inventory theory, relying on stylized single agent models, is not able to consider the coupled, decentralized and non-stationary nature of this environment. Multi-agent reinforcement learning (MARL) has therefore become a possible paradigm for autonomous pricing and inventory orchestration, where populations of learning agents optimize marketplace objectives, with each agent being responsible for an inventory, a product, a fulfillment node or a seller. This article provides an overview of the current status of the field of MARL, dynamic pricing and inventory control in large scale e-commerce. We formalize the joint pricing and inventory problem as a partially observable Markov game, and we establish a taxonomy of MARL training paradigms and coordination mechanisms relevant to marketplace orchestration and critically revisit empirical work, ranging from academic benchmarks to industry deployments. We then explore cross-cutting challenges like non-stationarity, scalability to catalog-level action spaces, constraint satisfaction and safety, simulation-to-reality transfer, and the economic and regulatory dangers of emergent algorithmic collusion. Finally, we discuss future research directions that include the use of offline and constrained MARL, mechanism-design-aware learning, digital-twin evaluation, and embedding foundation models as forecasting and reasoning blocks inside agentic pricing and inventory stacks.",
+      "summary_short": "The decision problem facing today's e-commerce marketplaces is truly enormous millions of SKUs need to be continuously priced and replenished as demand is unpredictable, competitors are dynamic, and operationalconstraints are strict.",
+      "tags": [
+        "MARL",
+        "LLM-Agent",
+        "涌现行为",
+        "AI安全"
+      ],
+      "section": "核心算法创新 · MARL",
+      "score": 45,
+      "rank": 151,
+      "sources": [
+        "主题·MARL"
+      ],
+      "alt": [
+        "Crossref:The American Journal of Interdisciplinary Innovations and Research"
+      ]
+    },
+    {
+      "id": "10.1007/s44443-026-01405-y",
+      "doi": "10.1007/s44443-026-01405-y",
+      "is_new": false,
+      "title": "SRG-MARL: submodular risk-graph multi-agent reinforcement learning for cluster-level energy-facility multi-target defence",
+      "authors": [
+        "Yunchen Su",
+        "Qiwu Wu",
+        "Lingzhi Jiang",
+        "Tao Yang",
+        "Haoran Zhang",
+        "Tao Tong"
+      ],
+      "published": "2026-12-01",
+      "venue": "Journal of King Saud University - Computer and Information Sciences",
+      "venue_raw": "Journal of King Saud University - Computer and Information Sciences",
+      "provider": "OpenAlex",
+      "kind": "期刊",
+      "impact": "journal",
+      "impact_label": "期刊",
+      "impact_weight": 55,
+      "primary_category": "",
+      "url": "https://doi.org/10.1007/s44443-026-01405-y",
+      "summary": "Dynamic multi-target defence requires coordinated allocation across clusters and control of extreme losses as threats evolve, target consequences interact and defensive resources remain finite. Conventional threat scores represent risk propagation poorly, whereas flat multi-agent policies face expanding joint decisions, duplicated cross-cluster commitments and limited sensitivity to tail events. We propose submodular risk-graph multi-agent reinforcement learning (SRG-MARL). A risk graph combines time-varying attack intent, penetration probability and facility state with consequence attributes and a fixed within-episode dependency topology to form a decision-oriented representation of asset risk. A continuous diminishing-returns (DR) submodular potential game captures resource competition and cooperation among defence clusters. A Dirichlet policy generates feasible proportions directly on the resource simplex and uses mean-field information to represent the load created by other clusters. A distributional risk critic combines cluster-counterfactual credit with a conditional value-at-risk (CVaR) constraint to expose the policy to rare, high-consequence joint failures. Simulations of sacrificial unmanned aerial vehicle (UAV) interception at an energy facility show that SRG-MARL reduces duplicated cross-cluster allocation and improves critical-asset protection. Scale evaluations identify a clear adaptation boundary as engagement size increases, while risk-parameter evaluations quantify changes in mean and upper-tail loss across the tested CVaR settings.",
+      "summary_short": "Dynamic multi-target defence requires coordinated allocation across clusters and control of extreme losses as threats evolve, target consequences interact and defensive resources remain finite.",
+      "tags": [
+        "MARL",
+        "博弈理论"
+      ],
+      "section": "核心算法创新 · MARL",
+      "score": 44,
+      "rank": 151,
+      "sources": [
+        "主题·MARL"
+      ],
+      "alt": []
+    },
+    {
+      "id": "10.1038/s41467-026-79395-8",
+      "doi": "10.1038/s41467-026-79395-8",
+      "is_new": false,
+      "title": "Kinetic balancing for near-equilibrium growth of defect-suppressed lead bromide perovskite single crystals",
+      "authors": [
+        "Xiao Zhao",
+        "Ziqing Li",
+        "Tao Zhou",
+        "Yingying Hao",
+        "Shimao Wang",
+        "Gang Meng",
+        "Yadong Xu",
+        "Xiaosheng Fang"
+      ],
+      "published": "2026-11-14",
+      "venue": "Nature Communications",
+      "venue_raw": "Nature Communications",
+      "provider": "Crossref",
+      "kind": "顶刊",
+      "impact": "top",
+      "impact_label": "顶刊",
+      "impact_weight": 115,
+      "primary_category": "",
+      "url": "https://doi.org/10.1038/s41467-026-79395-8",
+      "summary": "",
+      "summary_short": "",
+      "tags": [],
+      "section": "其他交叉方向",
+      "score": 0,
+      "rank": 150,
+      "sources": [
+        "ISSN·Nature Communications"
+      ],
+      "alt": []
+    },
+    {
+      "id": "10.1287/mnsc.2024.06457",
+      "doi": "10.1287/mnsc.2024.06457",
+      "is_new": false,
+      "title": "Dynamic Contextual Pricing with Doubly Nonparametric Random Utility Models",
+      "authors": [
+        "Elynn Chen",
+        "Xi Chen",
+        "Lan Gao",
+        "Jiayu Li"
+      ],
+      "published": "2026-11-30",
+      "venue": "Management Science",
+      "venue_raw": "Management Science",
+      "provider": "OpenAlex",
+      "kind": "CCF-A",
+      "impact": "ccf_a",
+      "impact_label": "CCF-A",
+      "impact_weight": 88,
+      "primary_category": "",
+      "url": "https://doi.org/10.1287/mnsc.2024.06457",
+      "summary": "In the evolving landscape of digital commerce, adaptive dynamic pricing strategies are essential for gaining a competitive edge. This paper introduces novel doubly nonparametric random utility models that eschew traditional parametric assumptions used in estimating consumer demand’s mean utility function and noise distribution. Existing nonparametric methods like multiscale distributional nearest neighbors (DNN and TDNN), initially designed for offline regression, face challenges in dynamic online pricing due to design limitations, such as the indirect observability of utility-related variables and the absence of uniform convergence guarantees. We address these challenges with new population equations that facilitate nonparametric estimation within decision-making frameworks and establish the first analytical results on the uniform convergence rates of DNN and TDNN, enhancing their applicability in dynamic environments. Our theoretical analysis confirms that the statistical learning rates for the mean utility function and noise distribution are minimax optimal. We also derive a regret bound that illustrates the critical interaction between model dimensionality and noise distribution smoothness, deepening our understanding of dynamic pricing under varied market conditions. These contributions offer substantial theoretical insights and practical tools for implementing effective, data-driven pricing strategies, advancing the theoretical framework of pricing models and providing robust methodologies for navigating the complexities of modern markets. This paper was accepted by Wolfram Wiesemann, data science. Funding: This research was supported in part by the National Science Foundation (NSF) under [Grant DMS-2412577] (E. Chen). Supplemental Material: The online appendices and data files are available at https://doi.org/10.1287/mnsc.2024.06457 .",
+      "summary_short": "In the evolving landscape of digital commerce, adaptive dynamic pricing strategies are essential for gaining a competitive edge. This paper introduces novel doubly nonparametric random utility models that eschew traditional parametric assumptions used in estimating consumer demand’s mean utility fun…",
+      "tags": [
+        "博弈理论"
+      ],
+      "section": "博弈求解与理论",
+      "score": 11,
+      "rank": 150,
+      "sources": [
+        "ISSN-L·Management Science"
+      ],
+      "alt": []
+    },
+    {
+      "id": "10.1038/s41467-026-79555-w",
+      "doi": "10.1038/s41467-026-79555-w",
+      "is_new": false,
+      "title": "Non-equilibrium resonance scattering in intramolecular charge transport drives conformational changes",
+      "authors": [
+        "YoungJu Park",
+        "Taegil Kim",
+        "Jonghyeok Baek",
+        "Seongbin Park",
+        "Daeho Kim",
+        "ChaeHo Shin",
+        "Sokhuoy Sam",
+        "Wonyoung Kim",
+        "Sun Dongbang",
+        "Doseok Kim",
+        "Young Woo Choi",
+        "Junwoo Park"
+      ],
+      "published": "2026-11-13",
+      "venue": "Nature Communications",
+      "venue_raw": "Nature Communications",
+      "provider": "Crossref",
+      "kind": "顶刊",
+      "impact": "top",
+      "impact_label": "顶刊",
+      "impact_weight": 115,
+      "primary_category": "",
+      "url": "https://doi.org/10.1038/s41467-026-79555-w",
+      "summary": "Abstract Intramolecular charge transport is conventionally described as proceeding along a static ground-state potential, with the carrier acting as a passive probe of a fixed electronic landscape. Here, using alkanethiolate-based molecular junctions, we show that the carrier itself can drive conformational reorganization once the applied bias brings backbone-delocalized molecular orbitals into the transmission window. Combined electrical and in situ structural measurements resolve a threshold-activated transition to a gauche-defect state coincident with the onset of orbital-mediated transport. We rationalize this coupling through a quantum resonance scattering framework in which accessible orbitals act as scattering potentials that transiently host the injected charge, depositing energy into nuclear motion with an efficiency set by molecule–electrode coupling and Franck–Condon overlap. The framework quantitatively reproduces the measured response and predicts the enhanced behavior of amide-containing junctions. Together, these results suggest that charge-transport–structure feedback can be understood in terms of microscopic parameters governing resonance-mediated energy transfer, and that these parameters may be tuned through chemical design.",
+      "summary_short": "Abstract Intramolecular charge transport is conventionally described as proceeding along a static ground-state potential, with the carrier acting as a passive probe of a fixed electronic landscape.",
+      "tags": [],
+      "section": "其他交叉方向",
+      "score": 0,
+      "rank": 149,
+      "sources": [
+        "ISSN·Nature Communications"
+      ],
+      "alt": []
+    },
+    {
+      "id": "10.1287/moor.2025.1062",
+      "doi": "10.1287/moor.2025.1062",
+      "is_new": false,
+      "title": "Robustness to Model Approximation, Model Learning from Data, and Sample Complexity in Wasserstein Regular Markov Decision Processes",
+      "authors": [
+        "Yichen Zhou",
+        "Yanglei Song",
+        "Serdar Yüksel"
+      ],
+      "published": "2026-11-30",
+      "venue": "Mathematics of Operations Research",
+      "venue_raw": "Mathematics of Operations Research",
+      "provider": "OpenAlex",
+      "kind": "CCF-A",
+      "impact": "ccf_a",
+      "impact_label": "CCF-A",
+      "impact_weight": 92,
+      "primary_category": "",
+      "url": "https://doi.org/10.1287/moor.2025.1062",
+      "summary": "The paper studies the robustness properties of discrete-time stochastic optimal control under Wasserstein model approximation for both discounted-cost and average-cost criteria. Specifically, we study the performance loss when applying an optimal policy designed for an approximate model to the true dynamics compared with the optimal cost for the true model under the sup-norm-induced metric, and relate it to the Wasserstein-1 distance between the approximate and true transition kernels. A primary motivation of this analysis is empirical model learning, as well as empirical noise distribution learning, where Wasserstein convergence holds under mild conditions but stronger convergence criteria, such as total variation, may not. We discuss applications of the results to the disturbance estimation problem, where sample complexity bounds are given, and also to a general empirical model learning approach, obtained under either Markov or i.i.d. learning settings. Funding: This work was supported by the Natural Sciences and Engineering Research Council of Canada [Grant RGPIN-2020-04256]. Supplemental Material: The online appendix is available at https://doi.org/10.1287/moor.2025.1062 .",
+      "summary_short": "The paper studies the robustness properties of discrete-time stochastic optimal control under Wasserstein model approximation for both discounted-cost and average-cost criteria. Specifically, we study the performance loss when applying an optimal policy designed for an approximate model to the true…",
+      "tags": [
+        "对抗安全"
+      ],
+      "section": "对抗、安全与鲁棒",
+      "score": 6,
+      "rank": 149,
+      "sources": [
+        "ISSN-L·Mathematics of Operations Research"
+      ],
+      "alt": []
+    },
+    {
+      "id": "10.5281/zenodo.24937146",
+      "doi": "10.5281/zenodo.24937146",
+      "is_new": true,
+      "title": "FactorMARL: IC-Guided Multi-Agent Reinforcement Learning for A-Share Portfolio Management",
+      "authors": [
+        "Zhenhao Li",
+        "Hefei Wang"
+      ],
+      "published": "2026-12-07",
+      "venue": "预印本",
+      "venue_raw": "Zenodo (CERN European Organization for Nuclear Research)",
+      "provider": "OpenAlex",
+      "kind": "预印本",
+      "impact": "preprint",
+      "impact_label": "预印本",
+      "impact_weight": 30,
+      "primary_category": "",
+      "url": "https://doi.org/10.5281/zenodo.24937146",
+      "summary": "Reinforcement learning agents often fail to manage multi-stock portfolios. In the A-share bull market of late 2025 (CSI 300 +9.8%), DQN lost 5.11% and PPO lost 6.21%, while buy-and-hold gained 14.24%. We propose FactorMARL, a centralized-training-decentralized-execution framework with three components: IC-guided factor encoders, a shared centralized critic, and a RiskManager that sets position limits from factors, sentiment, and volatility. On 24 A-shares (MSCI China Quality 50), FactorMARL attains a Calmar ratio of 6.19 in the bull period and the lowest per-stock drawdown (6.93%) among RL methods in a bear stress test.",
+      "summary_short": "Reinforcement learning agents often fail to manage multi-stock portfolios. In the A-share bull market of late 2025 (CSI 300 +9.8%), DQN lost 5.11% and PPO lost 6.21%, while buy-and-hold gained 14.24%.",
+      "tags": [
+        "MARL"
+      ],
+      "section": "核心算法创新 · MARL",
+      "score": 41,
+      "rank": 149,
+      "sources": [
+        "主题·MARL"
+      ],
+      "alt": []
+    },
+    {
+      "id": "10.1145/3856303",
+      "doi": "10.1145/3856303",
+      "is_new": false,
+      "title": "Hotelling-Downs with Facility Synergy: The Mall Effect",
+      "authors": [
+        "Elliot Anshelevich",
+        "Jianan Lin",
+        "Noah Prisament"
+      ],
+      "published": "2026-11-27",
+      "venue": "ACM EC",
+      "venue_raw": "ACM Transactions on Economics and Computation",
+      "provider": "OpenAlex",
+      "kind": "CCF-A",
+      "impact": "ccf_a",
+      "impact_label": "CCF-A",
+      "impact_weight": 90,
+      "primary_category": "",
+      "url": "https://doi.org/10.1145/3856303",
+      "summary": "We consider a variation of the classic Hotelling-Downs model with the addition of facility synergies. Unlike in the classic model, where clients always use the facility closest to them, we study clients who prefer locations with many facilities to those with few facilities while simultaneously attempting to minimize their distance as well. We show that, in contrast with the classic model, Nash equilibria for our setting always exist, and, in fact, there always exists a Nash equilibrium such that the sum of client costs equals the cost of the optimal solution. Our main result is a bound of \\(\\frac{225}{64}\\approx 3.516 \\) on the Price of Anarchy for our model, showing that, although the client behavior is more complex in our model (and often more realistic depending on the application), the cost of Nash equilibrium solutions still cannot be much worse than the cost of the optimal facility placement.",
+      "summary_short": "We consider a variation of the classic Hotelling-Downs model with the addition of facility synergies. Unlike in the classic model, where clients always use the facility closest to them, we study clients who prefer locations with many facilities to those with few facilities while simultaneously attem…",
+      "tags": [
+        "博弈理论"
+      ],
+      "section": "博弈求解与理论",
+      "score": 10,
+      "rank": 148,
+      "sources": [
+        "主题·纳什均衡"
+      ],
+      "alt": []
+    },
+    {
+      "id": "10.1287/moor.2024.0731",
+      "doi": "10.1287/moor.2024.0731",
+      "is_new": false,
+      "title": "On Testing the Incentive Compatibility of Single-Parameter Allocation Mechanisms",
+      "authors": [
+        "Jason Milionis",
+        "William Pires"
+      ],
+      "published": "2026-11-26",
+      "venue": "Mathematics of Operations Research",
+      "venue_raw": "Mathematics of Operations Research",
+      "provider": "OpenAlex",
+      "kind": "CCF-A",
+      "impact": "ccf_a",
+      "impact_label": "CCF-A",
+      "impact_weight": 92,
+      "primary_category": "",
+      "url": "https://doi.org/10.1287/moor.2024.0731",
+      "summary": "This paper is the first work at the intersection of game theory and property testing, giving algorithms and lower bounds for efficiently testing whether an allocation mechanism is incentive compatible. We propose distinguishing whether a mechanism is [Formula: see text]-far from being incentive compatible (i.e., when it observes many monotonicity “violations”). Conceptually, inspired by the literature on Boolean function monotonicity testing, we construct a tester for discrete single-parameter allocation rules. Technically, our work is the first to consider monotonicity testing of vector-valued functions on the hypergrid. We give an [Formula: see text]-query algorithm to test whether a function (representing n-player allocation mechanisms) is coordinate-wise monotone versus [Formula: see text]-far from it. We also show a matching lower bound; the class of coordinate-wise monotone vector-valued functions on a Boolean hypercube or hypergrid requires [Formula: see text] queries to test whether it is [Formula: see text]-far from monotonicity, and this holds even if the tester is two sided and allowed to make adaptive queries. Finally, we extend our upper bound to and give a tester of the same query complexity for pricing functions of allocation mechanisms. This requires overcoming the technical challenge that the path in function space to the closest incentive-compatible mechanism may involve interdependent changes to both the price and the allocation rule. History: This paper has been accepted for the Mathematics of Operations Research Special Issue on Market Design. Funding: This research was supported in part by the National Science Foundation [Grants CCF-1763970, CCF-2212233, CNS-2212745, and DMS-2134059]. The research of J. Milionis was supported by the Onassis Foundation [scholarship] and A. G. Leventis [educational grant].",
+      "summary_short": "This paper is the first work at the intersection of game theory and property testing, giving algorithms and lower bounds for efficiently testing whether an allocation mechanism is incentive compatible.",
+      "tags": [
+        "机制设计"
+      ],
+      "section": "机制设计与市场",
+      "score": 8,
+      "rank": 147,
+      "sources": [
+        "ISSN-L·Mathematics of Operations Research"
+      ],
+      "alt": []
+    },
+    {
+      "id": "10.1287/mnsc.2024.08402",
+      "doi": "10.1287/mnsc.2024.08402",
+      "is_new": false,
+      "title": "Regulating Adaptive New Products: Can Less Oversight Lead to Better Development Practices?",
+      "authors": [
+        "Jiayi Lai",
+        "Liang Xu",
+        "Xin Fang",
+        "Tinglong Dai"
+      ],
+      "published": "2026-12-01",
+      "venue": "Management Science",
+      "venue_raw": "Management Science",
+      "provider": "OpenAlex",
+      "kind": "CCF-A",
+      "impact": "ccf_a",
+      "impact_label": "CCF-A",
+      "impact_weight": 88,
+      "primary_category": "",
+      "url": "https://doi.org/10.1287/mnsc.2024.08402",
+      "summary": "Artificial intelligence (AI) enables products that keep improving after market entry and whose performance remains difficult for users and regulators to verify even in use. This combination poses a regulatory problem: how should regulators govern postapproval changes when additional review can impede improvement, yet relaxed oversight may invite misreporting or noncompliance? Motivated by the U.S. Food and Drug Administration’s Predetermined Change Control Plan for AI-enabled medical devices, we develop a two-stage game-theoretic model that compares a conventional pathway, under which postlaunch updates require reclearance, with a streamlined pathway, under which prespecified updates can proceed without additional review. Our analysis focuses on products that are both adaptive (capable of postlaunch improvement) and credence-like (whose true performance is difficult to observe). We identify a counterintuitive “Goldilocks zone” in which streamlined oversight yields higher user welfare: when improvement potential is moderate, or when it is high and regulatory detection capability is moderate. The mechanism is dynamic: allowing prespecified updates to proceed without reclearance raises the return to postlaunch improvement and, because initial approval controls access to that update opportunity, can also strengthen the incentives for truthful reporting at launch. In contrast, when improvement potential is high and detection capability is strong, reclearance remains the preferred approach because it deters and detects postlaunch noncompliance without unduly slowing beneficial updates. The analysis identifies when regulatory flexibility complements rather than compromises oversight and provides a framework for designing approval pathways for adaptive, credence-like products such as those enabled by AI. This paper was accepted by Stylianos Kavadias, entrepreneurship and innovation. Funding: T. Dai acknowledges partial financial support from a Johns Hopkins University Discovery Award (2022–2025), “Purposeful Design for AI-Augmented Healthcare: Harnessing Physician-in-the-Loop Systems to Improve the Patient Journey.” X. Fang acknowledges support from the Maritime and Port Authority Research Fellowship at the Lee Kong Chian School of Business, Singapore Management University. J. Lai acknowledges support from the Presidential Doctoral Fellowship and Impact Doctoral Fellowship awarded by the College of Graduate Research Studies at Singapore Management University. Supplemental Material: The online appendix is available at https://doi.org/10.1287/mnsc.2024.08402 .",
+      "summary_short": "Artificial intelligence (AI) enables products that keep improving after market entry and whose performance remains difficult for users and regulators to verify even in use. This combination poses a regulatory problem: how should regulators govern postapproval changes when additional review can imped…",
+      "tags": [
+        "机制设计"
+      ],
+      "section": "机制设计与市场",
+      "score": 6,
+      "rank": 146,
+      "sources": [
+        "ISSN-L·Management Science"
+      ],
+      "alt": []
+    },
+    {
+      "id": "10.1016/j.geb.2026.104083",
+      "doi": "10.1016/j.geb.2026.104083",
+      "is_new": false,
+      "title": "All-pay quality-bids in score procurement auctions",
+      "authors": [
+        "Dan Kovenock",
+        "Jingfeng Lu"
+      ],
+      "published": "2026-11-13",
+      "venue": "Games and Economic Behavior",
+      "venue_raw": "Games and Economic Behavior",
+      "provider": "OpenAlex",
+      "kind": "CCF-A",
+      "impact": "ccf_a",
+      "impact_label": "CCF-A",
+      "impact_weight": 95,
+      "primary_category": "",
+      "url": "https://doi.org/10.1016/j.geb.2026.104083",
+      "summary": "",
+      "summary_short": "",
+      "tags": [
+        "拍卖机制"
+      ],
+      "section": "机制设计与市场",
+      "score": 16,
+      "rank": 145,
+      "sources": [
+        "ISSN-L·Games and Economic Behavior"
+      ],
+      "alt": []
+    },
+    {
+      "id": "10.1287/moor.2025.1220",
+      "doi": "10.1287/moor.2025.1220",
+      "is_new": false,
+      "title": "Bayesian Distributionally Robust Variational Inequalities: Regularization and Quantification",
+      "authors": [
+        "Wentao Ma",
+        "Zhiping Chen",
+        "Xiaojun Chen"
+      ],
+      "published": "2026-11-19",
+      "venue": "Mathematics of Operations Research",
+      "venue_raw": "Mathematics of Operations Research",
+      "provider": "OpenAlex",
+      "kind": "CCF-A",
+      "impact": "ccf_a",
+      "impact_label": "CCF-A",
+      "impact_weight": 92,
+      "primary_category": "",
+      "url": "https://doi.org/10.1287/moor.2025.1220",
+      "summary": "We propose a Bayesian distributionally robust variational inequality (DRVI) framework that models the data-generating distribution through a finite-mixture family, which allows us to study the DRVI on a tractable finite-dimensional parametric ambiguity set. To address distributional uncertainty, we construct a data-driven ambiguity set with posterior coverage guarantees via Bayesian inference. We also employ a regularization approach to ensure numerical stability. We prove the existence of solutions to the Bayesian DRVI and the asymptotic convergence to a solution as sample size grows to infinity and the regularization parameter goes to zero. Moreover, we derive quantitative stability bounds and finite-sample guarantees under data scarcity and contamination. Numerical experiments on a distributionally robust multiportfolio Nash equilibrium problem validate our theoretical results and demonstrate the robustness and reliability of Bayesian DRVI solutions in practice. Funding: This work was supported in part by grants from the Hong Kong Research Grants Council [Grants PolyU15300123 and PolyU15300124] and the National Key R&D Program of China [Grants 2022YFA1004000 and 2022YFA1004001].",
+      "summary_short": "We propose a Bayesian distributionally robust variational inequality (DRVI) framework that models the data-generating distribution through a finite-mixture family, which allows us to study the DRVI on a tractable finite-dimensional parametric ambiguity set.",
+      "tags": [
+        "博弈理论",
+        "对抗安全"
+      ],
+      "section": "博弈求解与理论",
+      "score": 13,
+      "rank": 145,
+      "sources": [
+        "主题·纳什均衡"
+      ],
+      "alt": [
+        "OpenAlex:Mathematics of Operations Research"
+      ]
+    },
+    {
+      "id": "10.1016/j.jet.2026.106276",
+      "doi": "10.1016/j.jet.2026.106276",
+      "is_new": false,
+      "title": "Shill-proof rules in object allocation problems with money",
+      "authors": [
+        "Hiroki Shinozaki"
+      ],
+      "published": "2026-11-19",
+      "venue": "Journal of Economic Theory",
+      "venue_raw": "Journal of Economic Theory",
+      "provider": "OpenAlex",
+      "kind": "CCF-A",
+      "impact": "ccf_a",
+      "impact_label": "CCF-A",
+      "impact_weight": 95,
+      "primary_category": "",
+      "url": "https://doi.org/10.1016/j.jet.2026.106276",
+      "summary": "We consider an object allocation problem with money. The seller owns multiple units of an object and is solely interested in her revenue. Each buyer can receive at most one unit of the object and has possibly non-quasi-linear preferences over pairs consisting of object consumption and a payment. We study the seller’s incentives to increase her revenue by introducing false-name buyers, a practice commonly referred to as shill bidding . An ( allocation ) rule is shill-proof if the seller can never increase her revenue by introducing false-name buyers. A rule is a price-based weak priority rule if there is a profile of posted prices such that buyers who are willing to receive a unit at their own prices are allocated units in descending order of their prices. We establish that a rule is revenue undominated among the class of rules satisfying shill-proofness, strategy-proofness , and individual rationality if and only if it is a price-based weak priority rule. This characterization provides a foundation for posted-price rules based on their robustness to shill bidding by the seller.",
+      "summary_short": "We consider an object allocation problem with money. The seller owns multiple units of an object and is solely interested in her revenue. Each buyer can receive at most one unit of the object and has possibly non-quasi-linear preferences over pairs consisting of object consumption and a payment.",
+      "tags": [
+        "拍卖机制",
+        "对抗安全"
+      ],
+      "section": "机制设计与市场",
+      "score": 9,
+      "rank": 144,
+      "sources": [
+        "ISSN-L·Journal of Economic Theory"
+      ],
+      "alt": []
+    },
+    {
+      "id": "10.1287/moor.2024.0727",
+      "doi": "10.1287/moor.2024.0727",
+      "is_new": false,
+      "title": "Data Market Design Through Deep Learning",
+      "authors": [
+        "Sai Srivatsa Ravindranath",
+        "Yanchen Jiang",
+        "David C. Parkes"
+      ],
+      "published": "2026-11-23",
+      "venue": "Mathematics of Operations Research",
+      "venue_raw": "Mathematics of Operations Research",
+      "provider": "OpenAlex",
+      "kind": "CCF-A",
+      "impact": "ccf_a",
+      "impact_label": "CCF-A",
+      "impact_weight": 92,
+      "primary_category": "",
+      "url": "https://doi.org/10.1287/moor.2024.0727",
+      "summary": "The data market design problem is the problem of finding a set of signaling schemes (statistical experiments) to maximize expected revenue to an information seller, where each experiment reveals some information and has a corresponding price (Bergemann et al. [8]). Each buyer chooses a downstream action based on their prior and signal, and their expected value for the information associated with a particular experiment comes from the improvement in deciding this action. In a setting with multiple buyers, a buyer’s expected value for an experiment may also depend on the information sold to others (Bonatti et al. [12]). We introduce the application of deep learning for the design of revenue-optimal data markets, looking to expand the frontiers of what can be understood and achieved. Relative to earlier work on deep learning for auction design (Dütting et al. [34]), we must learn signaling schemes (rather than allocation rules) and handle obedience constraints—those arising from modeling the downstream actions of buyers—in addition to incentive constraints on bids. Our experiments demonstrate that this deep learning framework can almost precisely replicate all known solutions from theory, expand to more complex settings, and be used to identify new designs for data markets that can be proved to be optimal as well as make conjectures in regard to the structure of optimal designs.",
+      "summary_short": "The data market design problem is the problem of finding a set of signaling schemes (statistical experiments) to maximize expected revenue to an information seller, where each experiment reveals some information and has a corresponding price (Bergemann et al. [8]).",
+      "tags": [
+        "拍卖机制"
+      ],
+      "section": "机制设计与市场",
+      "score": 8,
+      "rank": 144,
+      "sources": [
+        "主题·拍卖"
+      ],
+      "alt": [
+        "OpenAlex:Mathematics of Operations Research"
+      ]
+    },
+    {
+      "id": "10.1109/tpami.2026.3757178",
+      "doi": "10.1109/tpami.2026.3757178",
+      "is_new": false,
+      "title": "Efficient Indirect LLM Jailbreak by Leveraging Visual Modality",
+      "authors": [
+        "Zheng Lin",
+        "Haoxuan Ji",
+        "Zhenxing Niu",
+        "Haichang Gao",
+        "Xinbo Gao",
+        "Gang Hua"
+      ],
+      "published": "2026-11-25",
+      "venue": "IEEE TPAMI",
+      "venue_raw": "IEEE Transactions on Pattern Analysis and Machine Intelligence",
+      "provider": "OpenAlex",
+      "kind": "CCF-A",
+      "impact": "ccf_a",
+      "impact_label": "CCF-A",
+      "impact_weight": 80,
+      "primary_category": "",
+      "url": "https://doi.org/10.1109/tpami.2026.3757178",
+      "summary": "Jailbreak attacks aim to elicit large language models (LLMs) to generate objectionable content in response to harmful queries. They serve as a red-teaming technique for assessing the safety alignment of LLMs. Unlike previous LLM jailbreak methods that directly target LLMs, our approach, termed INJA, conducts INdirect LLM JAilbreak by leveraging the visual modality. Specifically, we first construct a multimodal large language model (MLLM) that encapsulates the target LLM. We then perform a simple MLLM jailbreak to obtain a jailbreaking embedding, which is subsequently used to jailbreak the target LLM. Since MLLMs are inherently more vulnerable than standalone LLMs, this indirect jailbreak paradigm is substantially more efficient than direct jailbreak. Furthermore, we strengthen the INJA from two complementary perspectives. First, to mitigate the conversion errors introduced during the transition from MLLM jailbreak to LLM jailbreak, we devise a joint optimization scheme that simultaneously performs jailbreak generation and minimizes conversion distortion. Second, to improve the attack success rate, we introduce an image-text semantic matching strategy that identifies a more suitable and effective initialization. Extensive experiments demonstrate that our approach surpasses current state-of-the-art jailbreak methods in terms of both efficiency and effectiveness. Moreover, our approach exhibits superior cross-class generalization abilities. The code is available here.",
+      "summary_short": "Jailbreak attacks aim to elicit large language models (LLMs) to generate objectionable content in response to harmful queries. They serve as a red-teaming technique for assessing the safety alignment of LLMs.",
+      "tags": [
+        "AI安全",
+        "LLM-Agent",
+        "对抗安全"
+      ],
+      "section": "LLM 多智能体与社会模拟",
+      "score": 18,
+      "rank": 144,
+      "sources": [
+        "ISSN-L·IEEE TPAMI"
+      ],
+      "alt": []
+    },
+    {
+      "id": "10.1142/s0218001426400689",
+      "doi": "10.1142/s0218001426400689",
+      "is_new": false,
+      "title": "Graph-Trust-Enhanced Embodied Multi-Agent Reinforcement Learning for Secure Collaborative Control of Low-Carbon Energy Behaviors in Edge IoT Systems",
+      "authors": [
+        "Li Zhang",
+        "Bao Wang",
+        "Jianxiong Jia",
+        "Yue Yu",
+        "Zhumeng Song",
+        "Haoran Liu"
+      ],
+      "published": "2026-11-30",
+      "venue": "International Journal of Pattern Recognition and Artificial Intelligence",
+      "venue_raw": "International Journal of Pattern Recognition and Artificial Intelligence",
+      "provider": "OpenAlex",
+      "kind": "期刊",
+      "impact": "journal",
+      "impact_label": "期刊",
+      "impact_weight": 55,
+      "primary_category": "",
+      "url": "https://doi.org/10.1142/s0218001426400689",
+      "summary": "Low-carbon energy control in edge IoT systems requires heterogeneous buildings, storage units, electric vehicles, renewable interfaces, and flexible loads to coordinate under partial observability, unreliable communication, and strict physical constraints. Existing multi-agent reinforcement learning methods generally treat agents as homogeneous controllers and cannot jointly handle embodiment differences, corrupted messages, trust uncertainty, and action feasibility. This paper proposes GT-EMARL, a graph-trust-enhanced embodied multi-agent reinforcement learning framework that combines capability-aware agent encoding, Bayesian trust estimation, trust-weighted graph reconstruction, centralized training with decentralized execution, and differentiable safety projection. Experiments on four public energy datasets show that GT-EMARL consistently improves low-carbon operating performance, robustness to false data injection and communication disturbances, physical safety, and edge-deployment efficiency compared with representative multi-agent baselines. Ablation results further confirm the complementary contribution of the trust, uncertainty, embodiment, and safety modules. The results demonstrate that trustworthy message aggregation and certified action execution are both essential for secure collaborative low-carbon control.",
+      "summary_short": "Low-carbon energy control in edge IoT systems requires heterogeneous buildings, storage units, electric vehicles, renewable interfaces, and flexible loads to coordinate under partial observability, unreliable communication, and strict physical constraints.",
+      "tags": [
+        "MARL",
+        "对抗安全",
+        "AI安全"
+      ],
+      "section": "核心算法创新 · MARL",
+      "score": 38,
+      "rank": 144,
+      "sources": [
+        "主题·MARL"
+      ],
+      "alt": []
+    },
+    {
+      "id": "10.1016/j.ins.2026.124541",
+      "doi": "10.1016/j.ins.2026.124541",
+      "is_new": false,
+      "title": "SP-HMARL: Hierarchical multi-agent reinforcement learning for security and performance governance in decentralized PKI",
+      "authors": [
+        "Yu Wang",
+        "Xiaofei Xing",
+        "Yuheng Zhang",
+        "Wanyi Gu",
+        "Guojun Wang"
+      ],
+      "published": "2026-12-02",
+      "venue": "Information Sciences",
+      "venue_raw": "Information Sciences",
+      "provider": "OpenAlex",
+      "kind": "会议/其他",
+      "impact": "other",
+      "impact_label": "其他",
+      "impact_weight": 45,
+      "primary_category": "",
+      "url": "https://doi.org/10.1016/j.ins.2026.124541",
+      "summary": "",
+      "summary_short": "",
+      "tags": [
+        "MARL"
+      ],
+      "section": "核心算法创新 · MARL",
+      "score": 46,
+      "rank": 144,
+      "sources": [
+        "主题·MARL"
+      ],
+      "alt": []
+    },
+    {
+      "id": "2612.12337",
+      "doi": "",
+      "is_new": true,
+      "title": "Truthful in Price, Grounded in Words: Proof-Carrying Context Auctions for LLM Advertising",
+      "authors": [
+        "Arden Vale",
+        "Mira Hollis"
+      ],
+      "published": "2026-12-08",
+      "venue": "预印本",
+      "venue_raw": "arXiv",
+      "provider": "arXiv",
+      "kind": "预印本",
+      "impact": "preprint",
+      "impact_label": "预印本",
+      "impact_weight": 30,
+      "primary_category": "cs.GT",
+      "url": "https://arxiv.org/abs/2612.12337v1",
+      "summary": "In some large-language-model advertising systems, advertisers submit both a monetary bid and natural-language context hints that influence retrieval and ranking. Truthfulness in the bid alone leaves an incentive to manipulate these hints. In a quality-weighted second-price auction, raising predicted relevance without changing true click probability can increase an advertiser's chance of winning and lower its critical price. We call this \\emph{semantic bidding}. We formalize the problem and identify a failure of semantic strategyproofness when equivalent descriptions of the same type yield different payoffs. We then propose \\emph{Proof-Carrying Context Auctions} (\\PCCA), in which advertisers link targeting claims to a precommitted product corpus. The platform verifies and canonicalizes the claims independently of bids, ranks ads using lower-confidence relevance scores, charges critical prices, and audits accepted claims at random. We establish scalar-bid truthfulness conditional on this processing, an audit deterrence condition, and a welfare bound under calibrated scores. A stress test on 1,548 comparison records from public LLMAdBench data illustrates the incentive to manipulate hints. At equal card/hint weights, copying the user query raises target win rate from 12.5\\% to 95.5\\% for word TF--IDF, from 12.2\\% to 91.9\\% for character TF--IDF, and from 7.7\\% to 18.7\\% for BGE-small. Scoring only committed evidence removes this wording-based gain by construction. We also describe \\textsc{CHO-Guard}, a benchmark for evaluating grounded hints under competition. These results show why auction design must account for advertiser control over language as well as price.",
+      "summary_short": "In some large-language-model advertising systems, advertisers submit both a monetary bid and natural-language context hints that influence retrieval and ranking. Truthfulness in the bid alone leaves an incentive to manipulate these hints.",
+      "tags": [
+        "拍卖机制",
+        "机制设计"
+      ],
+      "section": "机制设计与市场",
+      "score": 34,
+      "rank": 143,
+      "sources": [
+        "分类·博弈论"
+      ],
+      "alt": []
+    },
+    {
+      "id": "10.1109/tpami.2026.3760001",
+      "doi": "10.1109/tpami.2026.3760001",
+      "is_new": false,
+      "title": "Understanding Multilingualism in Mixture-of-Experts Large Language Models",
+      "authors": [
+        "Yuxin Chen",
+        "Zhengzhou Cai",
+        "Xiangtian Ji",
+        "Weixiang Zhao",
+        "An Zhang",
+        "Xiang Wang",
+        "Tat‐Seng Chua"
+      ],
+      "published": "2026-12-03",
+      "venue": "IEEE TPAMI",
+      "venue_raw": "IEEE Transactions on Pattern Analysis and Machine Intelligence",
+      "provider": "OpenAlex",
+      "kind": "CCF-A",
+      "impact": "ccf_a",
+      "impact_label": "CCF-A",
+      "impact_weight": 80,
+      "primary_category": "",
+      "url": "https://doi.org/10.1109/tpami.2026.3760001",
+      "summary": "Mixture-of-Experts (MoE) architectures have shown strong multilingual capabilities, yet the internal mechanisms underlying performance gains and cross-language differences remain insufficiently understood. In this work, we conduct a systematic analysis of MoE models, examining routing behavior and expert specialization across languages and network depth. Our analysis reveals that multilingual processing in MoE models is highly structured: routing aligns with linguistic families, expert utilization follows a clear layerwise pattern, and high-resource languages rely on shared experts while low-resource languages depend more on language-exclusive experts despite weaker performance. Layerwise interventions further show that earlylayer and late-layer experts support language-specific processing, whereas middle-layer experts serve as language-agnostic capacity hubs. Building on these insights, we propose a routing-guided steering method that adaptively guides routing behavior in middle layers toward shared experts associated with dominant languages at inference time, leading to consistent multilingual performance improvements across different benchmarks, particularly for linguistically related language pairs.",
+      "summary_short": "Mixture-of-Experts (MoE) architectures have shown strong multilingual capabilities, yet the internal mechanisms underlying performance gains and cross-language differences remain insufficiently understood.",
+      "tags": [
+        "LLM-Agent"
+      ],
+      "section": "LLM 多智能体与社会模拟",
+      "score": 8,
+      "rank": 142,
+      "sources": [
+        "ISSN-L·IEEE TPAMI"
+      ],
+      "alt": []
+    },
+    {
+      "id": "10.1109/tpami.2026.3760628",
+      "doi": "10.1109/tpami.2026.3760628",
+      "is_new": false,
+      "title": "Causal Information Minimization for Robust Multi-View Clustering",
+      "authors": [
+        "Shanghui Deng",
+        "Xiao Zheng",
+        "Chang Tang",
+        "Yuanyuan Liu",
+        "Kun Sun",
+        "Jianhuan Zhuo",
+        "Jihong Zhang",
+        "Xinwang Liu"
+      ],
+      "published": "2026-12-04",
+      "venue": "IEEE TPAMI",
+      "venue_raw": "IEEE Transactions on Pattern Analysis and Machine Intelligence",
+      "provider": "OpenAlex",
+      "kind": "CCF-A",
+      "impact": "ccf_a",
+      "impact_label": "CCF-A",
+      "impact_weight": 80,
+      "primary_category": "",
+      "url": "https://doi.org/10.1109/tpami.2026.3760628",
+      "summary": "Multi-view clustering (MVC) has long embraced the elegant paradigm of maximizing cross-view consistency to uncover the latent, intrinsic semantic structures of data. However, this uncritical reliance on consistency harbors a critical vulnerability, as models easily succumb to spurious consistency driven by view-shared redundancies (e.g., backgrounds or styles) and sample-level outliers, which act as confounding factors that severely distort the intrinsic clustering space. To address this fundamental flaw, we propose Causal Information Minimization for MVC, dubbed CIMMVC, a novel framework that tackles this challenge from the perspective of causal deconfounding. The proposed method achieves dual robustness through a synergistic two-level intervention mechanism. At the feature level, guided by the information-theoretic prior that spurious confounders exhibit lower complexity than core semantics, we introduce a rate-distortion bottleneck. This bottleneck explicitly restricts the information capacity to capture and causally mitigate systematic redundancies, thereby purifying the latent representations and forcing the model to focus on essential semantics. At the distribution level, traditional self-training clustering typically relies on forward KL divergence, whose mass-covering property tends to prioritize distribution coverage, making it sensitive to pseudo-label noise and ambiguous boundary samples. To overcome this limitation, we integrate an $\\alpha$-divergence alignment mechanism. By leveraging the intrinsic mode-seeking property of $\\alpha$-divergence, the mechanism safely suppresses erroneous pseudo-labels and ignores heavy-tailed noise, thereby ensuring highly stable optimization. Extensive experiments on multiple benchmark datasets demonstrate that by severing the backdoor paths of spurious consistency, CIMMVC achieves highly compact and semantically pure clustering partitions, establishing state-of-the-art performance.",
+      "summary_short": "Multi-view clustering (MVC) has long embraced the elegant paradigm of maximizing cross-view consistency to uncover the latent, intrinsic semantic structures of data. However, this uncritical reliance on consistency harbors a critical vulnerability, as models easily succumb to spurious consistency dr…",
+      "tags": [
+        "AI安全",
+        "对抗安全"
+      ],
+      "section": "对抗、安全与鲁棒",
+      "score": 7,
+      "rank": 142,
+      "sources": [
+        "ISSN-L·IEEE TPAMI"
+      ],
+      "alt": []
+    },
+    {
+      "id": "10.1287/opre.2025.1837",
+      "doi": "10.1287/opre.2025.1837",
+      "is_new": false,
+      "title": "Dual Active Learning for Reinforcement Learning from Human Feedback",
+      "authors": [
+        "Pangpang Liu",
+        "Chengchun Shi",
+        "Will Wei Sun"
+      ],
+      "published": "2026-11-20",
+      "venue": "Operations Research",
+      "venue_raw": "Operations Research",
+      "provider": "OpenAlex",
+      "kind": "CCF-A",
+      "impact": "ccf_a",
+      "impact_label": "CCF-A",
+      "impact_weight": 92,
+      "primary_category": "",
+      "url": "https://doi.org/10.1287/opre.2025.1837",
+      "summary": "Aligning large language models (LLMs) with human preferences is critical to recent advances in generative artificial intelligence. Reinforcement learning from human feedback (RLHF) is widely applied to achieve this objective. A key step in RLHF is to learn the reward function from human feedback. However, human feedback is costly and time-consuming, making it essential to collect high-quality conversation data for human teachers to label. Additionally, different human teachers have different levels of expertise. It is thus critical to query the most appropriate teacher for their opinions. In this paper, we use offline reinforcement learning (RL) to formulate the alignment problem. Motivated by the idea of $D$-optimal design, we first propose a dual active reward learning algorithm for the simultaneous selection of conversations and teachers. Next, we apply pessimistic RL to solve the alignment problem, based on the learned reward estimator. Theoretically, we show that the reward estimator obtained through our proposed adaptive selection strategy achieves minimal generalized variance asymptotically, and prove that the sub-optimality of our pessimistic policy scales as $O(1/\\sqrt{T})$ with a given sample budget $T$. Through simulations and experiments on LLMs, we demonstrate the effectiveness of our algorithm and its superiority over state-of-the-art.",
+      "summary_short": "Aligning large language models (LLMs) with human preferences is critical to recent advances in generative artificial intelligence. Reinforcement learning from human feedback (RLHF) is widely applied to achieve this objective. A key step in RLHF is to learn the reward function from human feedback.",
+      "tags": [
+        "LLM-Agent",
+        "AI安全"
+      ],
+      "section": "LLM 多智能体与社会模拟",
+      "score": 8,
+      "rank": 141,
+      "sources": [
+        "ISSN-L·Operations Research"
+      ],
+      "alt": []
+    },
+    {
+      "id": "10.1109/tpami.2026.3758891",
+      "doi": "10.1109/tpami.2026.3758891",
+      "is_new": false,
+      "title": "UniLION: Towards Unified Autonomous Driving Model With Linear Group RNNs",
+      "authors": [
+        "Jefferson Zhe Liu",
+        "Jinghua Hou",
+        "Xiaoqing Ye",
+        "Jingdong Wang",
+        "Hengshuang Zhao",
+        "Xiang Bai"
+      ],
+      "published": "2026-12-02",
+      "venue": "IEEE TPAMI",
+      "venue_raw": "IEEE Transactions on Pattern Analysis and Machine Intelligence",
+      "provider": "OpenAlex",
+      "kind": "CCF-A",
+      "impact": "ccf_a",
+      "impact_label": "CCF-A",
+      "impact_weight": 80,
+      "primary_category": "",
+      "url": "https://doi.org/10.1109/tpami.2026.3758891",
+      "summary": "Although transformers have demonstrated remarkable capabilities across various domains, their quadratic attention mechanisms introduce significant computational overhead when processing long-sequence data. In this paper, we present a unified autonomous driving model, UniLION, which efficiently handles large-scale LiDAR point clouds, high-resolution multi-view images, and even temporal sequences based on the linear group RNN operator (i.e., performs linear RNN for grouped features). Remarkably, UniLION serves as a single versatile architecture that can seamlessly support multiple specialized variants (i.e., LiDAR-only, temporal LiDAR, multi-modal, and multi-modal temporal fusion configurations) without requiring explicit temporal or multi-modal fusion modules. Moreover, UniLION consistently delivers competitive and even state-of-the-art performance across a wide range of core tasks, including 3D perception (e.g., 3D object detection, 3D object tracking, 3D occupancy prediction, BEV map segmentation), prediction (e.g., motion prediction), and planning (e.g., end-to-end planning). This unified paradigm naturally simplifies the design of multi-modal and multi-task autonomous driving systems while maintaining superior performance. Ultimately, we hope UniLION offers a fresh perspective on the development of 3D foundation models in autonomous driving.",
+      "summary_short": "Although transformers have demonstrated remarkable capabilities across various domains, their quadratic attention mechanisms introduce significant computational overhead when processing long-sequence data.",
+      "tags": [
+        "自动驾驶"
+      ],
+      "section": "应用与交叉",
+      "score": 8,
+      "rank": 141,
+      "sources": [
+        "ISSN-L·IEEE TPAMI"
+      ],
+      "alt": []
+    },
+    {
+      "id": "10.1109/tpami.2026.3758822",
+      "doi": "10.1109/tpami.2026.3758822",
+      "is_new": false,
+      "title": "Chat-Edit-3D ++: Interactive 3D and 4D Scene Editing via Large Language Models",
+      "authors": [
+        "Shuangkang Fang",
+        "Yufeng Wang",
+        "Yi-Hsuan Tsai",
+        "Wenrui Ding",
+        "Yi Yang",
+        "Shuchang Zhou",
+        "Ming–Hsuan Yang"
+      ],
+      "published": "2026-12-02",
+      "venue": "IEEE TPAMI",
+      "venue_raw": "IEEE Transactions on Pattern Analysis and Machine Intelligence",
+      "provider": "OpenAlex",
+      "kind": "CCF-A",
+      "impact": "ccf_a",
+      "impact_label": "CCF-A",
+      "impact_weight": 80,
+      "primary_category": "",
+      "url": "https://doi.org/10.1109/tpami.2026.3758822",
+      "summary": "Recent work on image content manipulation based on vision-language pre-training models has been effectively extended to text-driven 3D scene editing. However, existing schemes for 3D scene editing still have certain shortcomings, hindering their further development as interactive design tools. Such schemes typically adhere to fixed input patterns, limiting flexibility in text input. Furthermore, their editing capabilities are constrained by a single or a few 2D visual models and require intricate pipeline design to integrate these models into 3D reconstruction processes. To address the aforementioned issues, we propose the Hash-Atlas network, which reformulates 3D scene editing as operations on 2D atlas images, thereby achieving a workflow decoupling of the 2D editing and 3D reconstruction processes. Building on this foundation, we introduce a dialogue-based 3D scene editing approach, termed CE3D++, which is centered on a large language model (LLM) that allows arbitrary textual input from users and interprets their intentions, subsequently facilitating the autonomous invocation of the corresponding visual models. Additionally, we extend CE3D++ to monocular 4D scenes by imposing motion constraints on moving objects and further fine-tuning the LLM by creating a trajectory dataset related to editing tasks, which enables the smaller LLM to schedule up to 30 different visual tools accurately. Experimental results demonstrate that CE3D++ effectively integrates multiple visual models to achieve diverse visual editing effects, possessing strong scene comprehension and multiround dialog capabilities.",
+      "summary_short": "Recent work on image content manipulation based on vision-language pre-training models has been effectively extended to text-driven 3D scene editing. However, existing schemes for 3D scene editing still have certain shortcomings, hindering their further development as interactive design tools.",
+      "tags": [
+        "LLM-Agent"
+      ],
+      "section": "LLM 多智能体与社会模拟",
+      "score": 8,
+      "rank": 141,
+      "sources": [
+        "ISSN-L·IEEE TPAMI"
+      ],
+      "alt": []
+    },
+    {
+      "id": "2612.10422",
+      "doi": "",
+      "is_new": false,
+      "title": "Distributed Natural Policy Gradient Primal-Dual Methods for Constrained Multi-Agent Reinforcement Learning",
+      "authors": [
+        "Chenhua Fan",
+        "Xuanyu Cao",
+        "Honghao Wei"
+      ],
+      "published": "2026-12-07",
+      "venue": "预印本",
+      "venue_raw": "arXiv",
+      "provider": "arXiv",
+      "kind": "预印本",
+      "impact": "preprint",
+      "impact_label": "预印本",
+      "impact_weight": 30,
+      "primary_category": "cs.LG",
+      "url": "https://arxiv.org/abs/2612.10422v1",
+      "summary": "Multi-agent systems arise in many real-world applications, including connected vehicles, robot teams, and wireless networks. Distributed reinforcement learning enables agents in these systems to learn coordinated policies using local observations and communication with their neighbors. In many applications, however, agents must also satisfy safety or resource constraints defined at the system level. Enforcing such constraints is challenging because no agent can evaluate the global cost from its local observations alone. Existing natural policy gradient primal-dual methods provide convergence guarantees for single-agent constrained Markov decision processes, whereas existing decentralized learning methods primarily address unconstrained objectives or agent-specific constraints. In this paper, we develop a distributed natural policy gradient primal-dual method for learning decentralized policies under a global cost constraint. Each agent updates its policy using the conditional advantages of the reward and constraint components affected by its actions and coordinates a Lagrange multiplier with its neighbors, without exchanging policy parameters or using gradient tracking. We further introduce an efficient event-triggered communication mechanism to reduce multiplier broadcasts. Under tabular softmax policies, self-local costs, and strict feasibility of a product policy, we establish $O(M^{-1/5})$ bounds for both the average squared primal Lagrangian stationarity residual and the constraint violation of the output mixture policy. Here, $M$ counts all rollouts under the specified conditional sampling oracle with a fixed batch size, excluding the cost of acquiring conditional initial states. Experiments on a cognitive-radio network illustrate the learning performance and communication savings of the proposed approach.",
+      "summary_short": "Multi-agent systems arise in many real-world applications, including connected vehicles, robot teams, and wireless networks. Distributed reinforcement learning enables agents in these systems to learn coordinated policies using local observations and communication with their neighbors.",
+      "tags": [
+        "MARL",
+        "LLM-Agent",
+        "AI安全"
+      ],
+      "section": "核心算法创新 · MARL",
+      "score": 32,
+      "rank": 140,
+      "sources": [
+        "分类·多智能体"
+      ],
+      "alt": []
+    },
+    {
+      "id": "10.1287/moor.2024.0730",
+      "doi": "10.1287/moor.2024.0730",
+      "is_new": false,
+      "title": "Pure-Strategy Equilibrium in the Generalized First-Price Auction",
+      "authors": [
+        "Michael Ostrovsky",
+        "Andrzej Skrzypacz"
+      ],
+      "published": "2026-11-10",
+      "venue": "Mathematics of Operations Research",
+      "venue_raw": "Mathematics of Operations Research",
+      "provider": "OpenAlex",
+      "kind": "CCF-A",
+      "impact": "ccf_a",
+      "impact_label": "CCF-A",
+      "impact_weight": 92,
+      "primary_category": "",
+      "url": "https://doi.org/10.1287/moor.2024.0730",
+      "summary": "We revisit the classic result on the (non-)existence of pure-strategy Nash equilibria in the generalized first-price auction for sponsored search advertising and show that the conclusion may be reversed when ads are ranked based on the product of stochastic quality scores and bid amounts rather than solely on the bids or on the product of bids and deterministic quality scores. Moreover, the expected revenue in the pure-strategy equilibrium of the generalized first-price auction may substantially exceed that of the generalized second-price auction, although under some conditions, the relation may also be reversed. History: This paper has been accepted for the Mathematics of Operations Research Special Issue on Market Design.",
+      "summary_short": "We revisit the classic result on the (non-)existence of pure-strategy Nash equilibria in the generalized first-price auction for sponsored search advertising and show that the conclusion may be reversed when ads are ranked based on the product of stochastic quality scores and bid amounts rather than…",
+      "tags": [
+        "拍卖机制"
+      ],
+      "section": "机制设计与市场",
+      "score": 16,
+      "rank": 139,
+      "sources": [
+        "ISSN-L·Mathematics of Operations Research"
+      ],
+      "alt": [
+        "Crossref:Mathematics of Operations Research"
+      ]
+    },
+    {
+      "id": "10.1287/moor.2025.1310",
+      "doi": "10.1287/moor.2025.1310",
+      "is_new": false,
+      "title": "Games Played by Exponential Weights Algorithms",
+      "authors": [
+        "Maurizio d'Andrea",
+        "Fabien Gensbittel",
+        "Jérôme Renault"
+      ],
+      "published": "2026-11-16",
+      "venue": "Mathematics of Operations Research",
+      "venue_raw": "Mathematics of Operations Research",
+      "provider": "OpenAlex",
+      "kind": "CCF-A",
+      "impact": "ccf_a",
+      "impact_label": "CCF-A",
+      "impact_weight": 92,
+      "primary_category": "",
+      "url": "https://pubsonline.informs.org/doi/pdf/10.1287/moor.2025.1310",
+      "summary": "This paper studies the last-iterate convergence properties of the exponential weights algorithm with constant learning rates. We consider a repeated interaction in discrete time, where each player uses an exponential weights algorithm characterized by an initial mixed action and a fixed learning rate so that the mixed action profile [Formula: see text] played at stage t follows an homogeneous Markov chain. At first, we show that the probability to play a strict Nash equilibrium at the next stage converges almost surely to zero or one. Second, we show that the limit of [Formula: see text], whenever it exists, belongs to the set of Nash equilibria with equalizing payoffs. Finally, we show that in strong coordination games, where the payoff of a player is positive on the diagonal and zero elsewhere, [Formula: see text] converges almost surely to one of the strict Nash equilibria. Funding: This research benefited from financial support from the AI Institute Artificial and Natural Intelligence Toulouse Institute (ANITI) [Grants ANR-19-PI3A-0004 and ANR-23-IACL-P0002] and the ANR Chess [Grant ANR-17-EURE-0010]. J. Renault acknowledges funding from the Agence nationale de la recherche (ANR) [Grant MaSDOL-19-CE23-0017-01].",
+      "summary_short": "This paper studies the last-iterate convergence properties of the exponential weights algorithm with constant learning rates. We consider a repeated interaction in discrete time, where each player uses an exponential weights algorithm characterized by an initial mixed action and a fixed learning rat…",
+      "tags": [
+        "博弈理论"
+      ],
+      "section": "博弈求解与理论",
+      "score": 10,
+      "rank": 139,
+      "sources": [
+        "主题·纳什均衡"
+      ],
+      "alt": [
+        "OpenAlex:Mathematics of Operations Research"
+      ]
+    },
+    {
+      "id": "10.1287/opre.2025.1639",
+      "doi": "10.1287/opre.2025.1639",
+      "is_new": false,
+      "title": "Statistical Efficiency of Distributional Temporal Difference Learning and Freedman’s Inequality in Hilbert Spaces",
+      "authors": [
+        "Peng Ling Yang",
+        "Liangyu Zhang",
+        "Zhihua Zhang"
+      ],
+      "published": "2026-11-20",
+      "venue": "Operations Research",
+      "venue_raw": "Operations Research",
+      "provider": "OpenAlex",
+      "kind": "CCF-A",
+      "impact": "ccf_a",
+      "impact_label": "CCF-A",
+      "impact_weight": 92,
+      "primary_category": "",
+      "url": "https://doi.org/10.1287/opre.2025.1639",
+      "summary": "Distributional reinforcement learning (DRL) has achieved empirical success in various domains. One core task in DRL is distributional policy evaluation, which involves estimating the return distribution η π for a given policy π. Distributional temporal difference (TD) learning has been accordingly proposed, which extends the classic TD learning in RL. In this paper, we focus on the non-asymptotic statistical rates of distributional TD learning. To facilitate theoretical analysis, we propose non-parametric distributional TD learning (NTD). For a γ-discounted tabular Markov decision process, we show that for NTD with a fixed-distribution generative model (at time t ∈ ℕ, sample one state s t ~ μ with μ min:= min s∈S μ(s) > 0 and observe a single transition from s t), we need Õ(ε −2 μ min −1 (1−γ) −3) interactions with the environment to achieve an ε-optimal estimator with high probability when the estimation error is measured by the supremum 1-Wasserstein distance. This sample complexity bound is minimax optimal up to logarithmic factors. In addition, we revisit categorical distributional TD learning (CTD), showing that the same non-asymptotic convergence bounds hold for CTD. We also extend our analysis to the more general setting where the data-generating process is Markovian. In the Markovian setting, we propose variance-reduced variants of NTD and CTD and show that both can achieve a sample complexity bound matching the state-of-the-art statistical results for classic policy evaluation. We validate our theoretical results through numerical experiments on an inventory management problem, illustrating the practical utility of distributional policy evaluation in risk-sensitive decision-making. To achieve the sharp statistical rates, we establish a novel Freedman’s inequality in Hilbert spaces. This new Freedman’s inequality would be of independent interest for statistical analysis of various infinite-dimensional online learning problems.",
+      "summary_short": "Distributional reinforcement learning (DRL) has achieved empirical success in various domains. One core task in DRL is distributional policy evaluation, which involves estimating the return distribution η π for a given policy π.",
+      "tags": [
+        "博弈理论"
+      ],
+      "section": "博弈求解与理论",
+      "score": 6,
+      "rank": 139,
+      "sources": [
+        "ISSN-L·Operations Research"
+      ],
+      "alt": []
+    },
+    {
+      "id": "10.1109/tpami.2026.3758756",
+      "doi": "10.1109/tpami.2026.3758756",
+      "is_new": false,
+      "title": "Improving Multimodal Alignment for Foundation Models Via Indra Representation",
+      "authors": [
+        "Jianglin Lu",
+        "Hailing Wang",
+        "Kuo Yang",
+        "Yitian Zhang",
+        "Yun Fu"
+      ],
+      "published": "2026-11-30",
+      "venue": "IEEE TPAMI",
+      "venue_raw": "IEEE Transactions on Pattern Analysis and Machine Intelligence",
+      "provider": "OpenAlex",
+      "kind": "CCF-A",
+      "impact": "ccf_a",
+      "impact_label": "CCF-A",
+      "impact_weight": 80,
+      "primary_category": "",
+      "url": "https://doi.org/10.1109/tpami.2026.3758756",
+      "summary": "Recent studies have observed that unimodal foundation models trained with different architectures, objectives, and data modalities often learn highly convergent representations. While conceptually appealing, the specific form of convergent representations, as well as their ultimate convergent targets, remains unclear. In this work, we propose a structural perspective on representation convergence inspired by the philosophical metaphor of Indra's Net, which views entities as mutually defined through their relationships. We formalize this intuition through the Indra Representation Hypothesis, positing that well-trained unimodal foundation models implicitly encode a common relational structure of reality. To operationalize this hypothesis, we introduce the Indra Representation, a principled framework grounded in $\\mathcal {V}$-enriched category theory. By modeling datasets as cost-enriched categories and constructing representations via the enriched Yoneda embedding, each sample is represented by its relational profile with respect to all others. We establish that the Indra Representation is faithful, complete, and structure-preserving. We further present a practical instantiation based on angular distances between foundation model embeddings, enabling dimension-free and model-agnostic alignment across modalities without joint training. A landmark-based approximation is introduced to improve scalability. Extensive experiments across unimodal, vision-language, and speech-language settings demonstrate consistent improvements on representation alignment, highlighting relational structure as the key invariant underlying representation convergence.",
+      "summary_short": "Recent studies have observed that unimodal foundation models trained with different architectures, objectives, and data modalities often learn highly convergent representations. While conceptually appealing, the specific form of convergent representations, as well as their ultimate convergent target…",
+      "tags": [
+        "AI安全"
+      ],
+      "section": "对抗、安全与鲁棒",
+      "score": 8,
+      "rank": 139,
+      "sources": [
+        "ISSN-L·IEEE TPAMI"
+      ],
+      "alt": []
+    },
+    {
+      "id": "10.1109/tpami.2026.3758364",
+      "doi": "10.1109/tpami.2026.3758364",
+      "is_new": false,
+      "title": "Deep Adversarial Domain Adaptation Imputation Networks for Missing-Caused Distribution Shift",
+      "authors": [
+        "Zuowei ZHANG",
+        "Rui Shen",
+        "Zhunga liu",
+        "Jiawei Niu",
+        "Quan Pan"
+      ],
+      "published": "2026-11-30",
+      "venue": "IEEE TPAMI",
+      "venue_raw": "IEEE Transactions on Pattern Analysis and Machine Intelligence",
+      "provider": "OpenAlex",
+      "kind": "CCF-A",
+      "impact": "ccf_a",
+      "impact_label": "CCF-A",
+      "impact_weight": 80,
+      "primary_category": "",
+      "url": "https://doi.org/10.1109/tpami.2026.3758364",
+      "summary": "In today's data-driven society, incomplete data classification still remains a challenging task. Existing methods tend to impute missing values before classification assuming that the imputed training and test sets are independent and identically distributed. However, this assumption may not hold when the training and test sets exhibit different missingness patterns, potentially degrading classification performance. To tackle this challenge, we propose a new Generative Adversarial Domain Adaptation Imputation Network (GADAIN) in this paper. The core is to align the distribution shift of the training and test sets into a new relevant common space during the imputation process, and make their distributions consistent in the given new space, thereby enhancing classification accuracy. First, we design a composite model with a dual-headed discriminator and a self-attention generator. The generator learns the new overall distribution of the data to impute missing values. The discriminator not only identifies generated samples to improve the imputation quality but also distinguishes whether the samples are from the training or the test sets to reduce the distributional difference. Second, we pre-train an auxiliary classifier by obtaining pseudo-labels through clustering low missing samples to fully exploit the class prior knowledge in the data. By doing this, we correct the bias of class attributes to further improve the accuracy after imputation. Experimental results on multiple datasets show that the proposed GADAIN outperforms other typical and state-of-the-art methods in terms of classification performance.",
+      "summary_short": "In today's data-driven society, incomplete data classification still remains a challenging task. Existing methods tend to impute missing values before classification assuming that the imputed training and test sets are independent and identically distributed.",
+      "tags": [
+        "对抗安全"
+      ],
+      "section": "对抗、安全与鲁棒",
+      "score": 8,
+      "rank": 139,
+      "sources": [
+        "ISSN-L·IEEE TPAMI"
+      ],
+      "alt": []
+    },
+    {
+      "id": "10.1007/s10462-026-11775-4",
+      "doi": "10.1007/s10462-026-11775-4",
+      "is_new": false,
+      "title": "Toward adaptable multi-agent reinforcement learning: an assumption-aware review",
+      "authors": [
+        "Siyi Hu",
+        "Mohamad Abdul Hady",
+        "Jianglin Qiao",
+        "Jimmy Cao",
+        "Mahardhika Pratama",
+        "Ryszard M. Kowalczyk"
+      ],
+      "published": "2026-12-02",
+      "venue": "Artificial Intelligence Review",
+      "venue_raw": "Artificial Intelligence Review",
+      "provider": "OpenAlex",
+      "kind": "期刊",
+      "impact": "journal",
+      "impact_label": "期刊",
+      "impact_weight": 55,
+      "primary_category": "",
+      "url": "https://doi.org/10.1007/s10462-026-11775-4",
+      "summary": "Multi-Agent Reinforcement Learning (MARL) has achieved strong performance in simulated benchmarks, yet real deployments often violate the assumptions under which algorithms are designed and evaluated. Agent populations may change, objectives may shift, centralized information may be unavailable, execution may become asynchronous, and partner policies may be unfamiliar. Existing surveys discuss related desiderata such as scalability, robustness, generalization, and transferability, but these terms often refer to different objects of analysis and different kinds of distributional or structural shift. This survey proposes adaptability as an assumption-aware taxonomy for organizing these shifts, rather than as a universal requirement that every MARL algorithm should succeed in every setting. We distinguish three complementary perspectives: learning adaptability, which concerns the applicability of learning paradigms under changed training or system assumptions; policy adaptability, which concerns the reuse or adaptation of learned policies under deployment-time changes; and scenario design for adaptability, which concerns how scenarios supply learning experience and expose controlled shifts for evaluation. By separating what changes, when the change occurs, what adaptation is allowed, and what success means, the framework clarifies how established concepts fit together and identifies where current MARL evaluation remains underspecified.",
+      "summary_short": "Multi-Agent Reinforcement Learning (MARL) has achieved strong performance in simulated benchmarks, yet real deployments often violate the assumptions under which algorithms are designed and evaluated.",
+      "tags": [
+        "MARL",
+        "对抗安全"
+      ],
+      "section": "核心算法创新 · MARL",
+      "score": 31,
+      "rank": 139,
+      "sources": [
+        "主题·MARL"
+      ],
+      "alt": [
+        "Crossref:Artificial Intelligence Review"
+      ]
+    },
+    {
+      "id": "10.1109/tpami.2026.3759829",
+      "doi": "10.1109/tpami.2026.3759829",
+      "is_new": false,
+      "title": "Adaptive Symbolic Gradient Fields: First-Order Optimization with Dynamic Constraint Enforcement",
+      "authors": [
+        "Mohamed S. Amer",
+        "Nada Essam",
+        "Yasmine Zeineldin",
+        "Ahmed Bayoumy Zaky"
+      ],
+      "published": "2026-12-02",
+      "venue": "IEEE TPAMI",
+      "venue_raw": "IEEE Transactions on Pattern Analysis and Machine Intelligence",
+      "provider": "OpenAlex",
+      "kind": "CCF-A",
+      "impact": "ccf_a",
+      "impact_label": "CCF-A",
+      "impact_weight": 80,
+      "primary_category": "",
+      "url": "https://doi.org/10.1109/tpami.2026.3759829",
+      "summary": "Structural constraints, such as physical laws, monotonicity, and Lipschitz bounds, are necessary for trustworthy machine learning in safety-critical settings, yet standard optimizers (Adam, AdamW, SGD, RMSprop) provide no intrinsic enforcement mechanism, and static penalty weights require per-task tuning that must be repeated whenever the loss landscape changes. We introduce Adaptive Symbolic Gradient Fields (ASGF), unifying augmented-Lagrangian dual ascent, symplectic Hamiltonian momentum, severity-scaled PCGrad conflict resolution, and curriculum constraint scheduling into one optimizer that eliminates fixed penalty sweeps. We evaluate ASGF under a 15-seed statistical protocol (Friedman and Wilcoxon tests with Holm correction, Wilson 95% CIs, matched-compute controls) across seven tasks spanning synthetic and real data, including California Housing, Auto-MPG, MNIST under a calibrated Lipschitz bound, a Burgers'-equation PINN, and adversarial vehicle-dynamics control. Against untuned adaptive baselines, ASGF reduces constraint violation by six orders of magnitude ($(1.80\\pm 2.80)\\times 10^{-8}$ vs. Adam's $0.1261\\pm 0.052$; Friedman $p=1.64\\times 10^{-13}$) while matching or improving task error ($p=4.54\\times 10^{-22}$). Against an exhaustively tuned static penalty baseline (AdamW+Penalty), ASGF is statistically indistinguishable in 40 of 62 task-metric comparisons, significantly superior in 18, and achieves worse task error in 4 cases (e.g., on Auto-MPG, where tuned static penalties attain lower error); ASGF's primary benefit lies in eliminating multi-parameter penalty sweeps and preserving stability under adversarial initializations and regime shifts rather than offering superior task accuracy over well-tuned baselines in stationary settings. Under adversarial initialization, ASGF achieves high physical validity across all configurations (14/15 valid, Wilson 95% CI [0.70,0.99]) while unconstrained baselines produce zero (0/15, $p=0.0006$). Under matched compute, classical baselines collapsed to no valid models while ASGF remained stable (15/15, $p=0.0003$). Theoretical bounds establish an $\\mathcal {O}(1/\\sqrt{T})$ rate to approximate KKT stationarity for the idealized dual-ascent core, while the full heuristic combination is validated empirically through systematic auditing.",
+      "summary_short": "Structural constraints, such as physical laws, monotonicity, and Lipschitz bounds, are necessary for trustworthy machine learning in safety-critical settings, yet standard optimizers (Adam, AdamW, SGD, RMSprop) provide no intrinsic enforcement mechanism, and static penalty weights require per-task t…",
+      "tags": [
+        "对抗安全",
+        "AI安全"
+      ],
+      "section": "对抗、安全与鲁棒",
+      "score": 6,
+      "rank": 139,
+      "sources": [
+        "ISSN-L·IEEE TPAMI"
+      ],
+      "alt": []
+    },
+    {
+      "id": "10.1287/mnsc.2023.02703",
+      "doi": "10.1287/mnsc.2023.02703",
+      "is_new": false,
+      "title": "Robust Auction Design with Support Information",
+      "authors": [
+        "Jerry Anunrojwong",
+        "Santiago R. Balseiro",
+        "Omar Besbes"
+      ],
+      "published": "2026-10-28",
+      "venue": "Management Science",
+      "venue_raw": "Management Science",
+      "provider": "Crossref",
+      "kind": "CCF-A",
+      "impact": "ccf_a",
+      "impact_label": "CCF-A",
+      "impact_weight": 88,
+      "primary_category": "",
+      "url": "https://doi.org/10.1287/mnsc.2023.02703",
+      "summary": "A seller wants to sell an item to n buyers. Buyer valuations are independent and identically distributed (i.i.d.) according to a distribution unknown to the seller; the seller only knows that the support is included in [a, b]. To be robust, the seller chooses a dominant strategy incentive compatible mechanism that optimizes the worst-case performance relative to the ideal expected revenue the seller could have collected with knowledge of buyers’ valuations. Our analysis unifies the regret and the ratio objectives. For these objectives, we derive an optimal mechanism and the corresponding performance in quasi-closed form, as a function of the support information [a, b] and the number of buyers n. Our analysis reveals three regimes of support information and a new class of robust mechanisms. (i) When a/b is below a threshold, the optimal mechanism is a second-price auction (SPA) with random reserve, a focal class in earlier literature. (ii) When a/b is above another threshold, SPAs are strictly suboptimal, and an optimal mechanism belongs to a class of mechanisms we introduce, which we call pooling auctions (POOL); whenever the highest value is above a threshold, the mechanism still allocates to the highest bidder, but otherwise the mechanism allocates to a uniformly random buyer, that is, pools low types. (iii) When a/b is between two thresholds, a randomization between SPA and POOL is optimal. We also characterize optimal mechanisms within nested central subclasses of mechanisms: standard mechanisms that only allocate to the highest bidder, SPA with random reserve, and SPA with no reserve. We show strict separations in terms of performance across classes, implying that deviating from standard mechanisms is necessary for robustness. Lastly, we show that the same results hold under other distribution classes that capture “positive dependence,” namely i.i.d., mixture of i.i.d., and exchangeable and affiliated distributions, as well as i.i.d. regular distributions. This paper was accepted by David Simchi-Levi, revenue management and market analytics. Supplemental Material: The online appendices are available at https://doi.org/10.1287/mnsc.2023.02703 .",
+      "summary_short": "A seller wants to sell an item to n buyers. Buyer valuations are independent and identically distributed (i.i.d.) according to a distribution unknown to the seller; the seller only knows that the support is included in [a, b].",
+      "tags": [
+        "拍卖机制",
+        "机制设计",
+        "博弈理论",
+        "对抗安全"
+      ],
+      "section": "博弈求解与理论",
+      "score": 32,
+      "rank": 138,
+      "sources": [
+        "主题·拍卖"
+      ],
+      "alt": []
+    },
+    {
+      "id": "10.29056/jncist.2026.11.08",
+      "doi": "10.29056/jncist.2026.11.08",
+      "is_new": false,
+      "title": "Application of Self-Play Multi-Agent Reinforcement Learning to a Two-on-Two Dodgeball Game and Analysis of Agent Behavior",
+      "authors": [
+        "Sung-Eun Park",
+        "Andrew Jaeyong Choi"
+      ],
+      "published": "2026-11-30",
+      "venue": "Journal of Next-generation Convergence Information Services Technology",
+      "venue_raw": "Journal of Next-generation Convergence Information Services Technology",
+      "provider": "OpenAlex",
+      "kind": "期刊",
+      "impact": "journal",
+      "impact_label": "期刊",
+      "impact_weight": 55,
+      "primary_category": "",
+      "url": "https://doi.org/10.29056/jncist.2026.11.08",
+      "summary": "This study analyzes the behavior of agents trained through self-play without imitation learning in a small-scale competitive team game and discusses the potential, limitations, and improvement directions of multi-agent reinforcement learning for game AI development. A two-on-two dodgeball environment was implemented using Unity ML-Agents. After designing the observation space, action space, and individual and team rewards, the agents were trained for approximately 100 million steps using MA-POCA, a multi-agent reinforcement learning algorithm, combined with self-play. The trained policy was fixed and",
+      "summary_short": "This study analyzes the behavior of agents trained through self-play without imitation learning in a small-scale competitive team game and discusses the potential, limitations, and improvement directions of multi-agent reinforcement learning for game AI development.",
+      "tags": [
+        "MARL",
+        "自博弈"
+      ],
+      "section": "核心算法创新 · MARL",
+      "score": 32,
+      "rank": 138,
+      "sources": [
+        "主题·MARL"
+      ],
+      "alt": []
+    },
+    {
+      "id": "2612.11418",
+      "doi": "",
+      "is_new": false,
+      "title": "A Square-Root Revenue Shortfall in First-Price Auctions",
+      "authors": [
+        "Matthias Chemla"
+      ],
+      "published": "2026-12-07",
+      "venue": "预印本",
+      "venue_raw": "arXiv",
+      "provider": "arXiv",
+      "kind": "预印本",
+      "impact": "preprint",
+      "impact_label": "预印本",
+      "impact_weight": 30,
+      "primary_category": "cs.GT",
+      "url": "https://arxiv.org/abs/2612.11418v1",
+      "summary": "Ipsen and Skoulakis (ICML 2026) conjecture a bound of $O(1/k+ε)$ on the expected revenue loss relative to the second-highest value in a first-price auction with known values, on the grid $\\{0,1/k,\\ldots,1\\}$ and with swap regret at most $ε$ per bidder. I give a counterexample with two bidders, both of value one. For $ε=1/k$, independent bids give an expected loss of at least $2\\sqrt{2/k}-4/k$. The largest loss in this case is $Θ(k^{-1/2})$. I also give a bound for any number of bidders. It uses only the gains of the two bidders with the highest values when they raise their bids to a fixed floor. With two bidders of value $M$ and continuous bids, the largest expected loss is $2\\sqrt{2Mε}-2ε$ for $0\\leε\\le M/2$, and $M$ for $ε\\ge M/2$. On a grid of step $η$ with at least two intervals up to $M$, this maximum changes by at most $2η$. At zero regret the difference is exactly $2η$. The maximum on the grid is therefore of order $\\min\\{M,η+\\sqrt{Mε}\\}$, uniformly in $ε$.",
+      "summary_short": "Ipsen and Skoulakis (ICML 2026) conjecture a bound of $O(1/k+ε)$ on the expected revenue loss relative to the second-highest value in a first-price auction with known values, on the grid $\\{0,1/k,\\ldots,1\\}$ and with swap regret at most $ε$ per bidder.",
+      "tags": [
+        "博弈理论",
+        "拍卖机制"
+      ],
+      "section": "博弈求解与理论",
+      "score": 30,
+      "rank": 138,
+      "sources": [
+        "分类·博弈论"
+      ],
+      "alt": []
+    },
+    {
+      "id": "10.1109/tpami.2026.3756943",
+      "doi": "10.1109/tpami.2026.3756943",
+      "is_new": false,
+      "title": "Q-Zoom: Query-Aware Adaptive Perception for Efficient Multimodal Large Language Models",
+      "authors": [
+        "Yuheng Shi",
+        "Xiaohuan Pei",
+        "Linfeng Wen",
+        "Minjing Dong",
+        "Chang Xu"
+      ],
+      "published": "2026-11-24",
+      "venue": "IEEE TPAMI",
+      "venue_raw": "IEEE Transactions on Pattern Analysis and Machine Intelligence",
+      "provider": "OpenAlex",
+      "kind": "CCF-A",
+      "impact": "ccf_a",
+      "impact_label": "CCF-A",
+      "impact_weight": 80,
+      "primary_category": "",
+      "url": "https://doi.org/10.1109/tpami.2026.3756943",
+      "summary": "Multimodal Large Language Models (MLLMs) require high-resolution visual inputs for fine-grained tasks like document understanding and dense scene perception. However, current global resolution scaling paradigms indiscriminately flood the quadratic self-attention mechanism with visually redundant tokens, severely bottlenecking inference throughput while ignoring spatial sparsity and query intent. To overcome this, we propose Q-Zoom, a query-aware adaptive high-resolution perception framework that operates in an efficient coarse-to-fine manner. First, a lightweight Dynamic Gating Network adaptively bypasses high-resolution processing when coarse global features suffice. Second, for queries demanding fine-grained perception, a Self-Distilled Region Proposal Network (SD-RPN) localizes the task-relevant Region-of-Interest (RoI) directly from intermediate feature spaces. To optimize these modules efficiently, the gating network uses a consistency-aware generation strategy to derive routing labels, while the SD-RPN employs a fully self-supervised distillation paradigm. A continuous spatio-temporal alignment scheme and targeted fine-tuning then fuse the dense local RoI with the coarse global layout. Extensive experiments demonstrate that Q-Zoom establishes a new Pareto frontier. Using Qwen2.5-VL-7B as a primary testbed, Q-Zoom accelerates inference by $2.5\\times$ on Document & OCR benchmarks and $4.7\\times$ in High-Resolution scenarios in accuracy-matched comparisons against the baseline's peak-accuracy token budget. Furthermore, at its largest visual-token budget, Q-Zoom surpasses the baseline's peak performance by 1.1% and 8.1% on these respective benchmarks, while keeping about $0.8\\times$ of the base model's throughput at a matched token budget. These robust improvements transfer consistently to LLaVA, Qwen3-VL, encoder-free Gemma-4, and RL-based thinking-with-image models.",
+      "summary_short": "Multimodal Large Language Models (MLLMs) require high-resolution visual inputs for fine-grained tasks like document understanding and dense scene perception. However, current global resolution scaling paradigms indiscriminately flood the quadratic self-attention mechanism with visually redundant tok…",
+      "tags": [
+        "LLM-Agent",
+        "AI安全"
+      ],
+      "section": "LLM 多智能体与社会模拟",
+      "score": 12,
+      "rank": 137,
+      "sources": [
+        "ISSN-L·IEEE TPAMI"
+      ],
+      "alt": []
+    },
+    {
+      "id": "2612.12716",
+      "doi": "",
+      "is_new": true,
+      "title": "Coordinated Bidding Mechanism for Value Maximizers with Budget and ROI Constraints in Second Price Auctions",
+      "authors": [
+        "Xiaodong Liu",
+        "Yuan Guo",
+        "Yuanze Chen",
+        "Lihua Zhang",
+        "Jian Wu",
+        "Weiran Shen"
+      ],
+      "published": "2026-12-08",
+      "venue": "预印本",
+      "venue_raw": "arXiv",
+      "provider": "arXiv",
+      "kind": "预印本",
+      "impact": "preprint",
+      "impact_label": "预印本",
+      "impact_weight": 30,
+      "primary_category": "cs.GT",
+      "url": "https://arxiv.org/abs/2612.12716v1",
+      "summary": "We study coordinated auto-bidding for buyers with individual budgets and return-on-investment (ROI) constraints in repeated second-price auctions. When several buyers are managed by the same auto-bidder, independent bidding can cause a losing buyer's bid to raise the winner's payment without changing the winner. To solve this problem, we construct a coordinated bidding mechanism. Our mechanism submits only the highest bid among the managed buyers and allocates the resulting payment saving using a Shapley-value rule based on each buyer's contribution. To prevent credits generated by current bids from affecting those same bids, we divide the auction horizon into consecutive blocks. Each buyer's allocated share is recorded as credit that becomes available in the next block and can offset future cash payments. We then extend the mechanism to an online setting with a pacing policy that uses available credit and actual cash payments to update subsequent bids. The online mechanism ensures each buyer's budgets on every realized sequence and have a guarantee of cumulative ROI violation. In synthetic experiments, the mechanism raises mean value for the managed buyers by 7.611% relative to independent bidding. A 17-day A/B test at a major advertising platform shows a 2.2% increase in advertiser value under coordinated bidding.",
+      "summary_short": "We study coordinated auto-bidding for buyers with individual budgets and return-on-investment (ROI) constraints in repeated second-price auctions. When several buyers are managed by the same auto-bidder, independent bidding can cause a losing buyer's bid to raise the winner's payment without changin…",
+      "tags": [
+        "拍卖机制"
+      ],
+      "section": "机制设计与市场",
+      "score": 28,
+      "rank": 137,
+      "sources": [
+        "分类·博弈论"
+      ],
+      "alt": []
+    },
+    {
+      "id": "10.1038/s41467-026-78717-0",
+      "doi": "10.1038/s41467-026-78717-0",
+      "is_new": false,
+      "title": "Tensor-space joint optimisation of topology-role configuration in multi-agent systems",
+      "authors": [
+        "Changping Yu",
+        "Jiaming Zhang",
+        "Yang Liu",
+        "Yingmin Jia"
+      ],
+      "published": "2026-10-21",
+      "venue": "Nature Communications",
+      "venue_raw": "Nature Communications",
+      "provider": "Crossref",
+      "kind": "顶刊",
+      "impact": "top",
+      "impact_label": "顶刊",
+      "impact_weight": 115,
+      "primary_category": "",
+      "url": "https://doi.org/10.1038/s41467-026-78717-0",
+      "summary": "",
+      "summary_short": "",
+      "tags": [
+        "LLM-Agent"
+      ],
+      "section": "LLM 多智能体与社会模拟",
+      "score": 10,
+      "rank": 136,
+      "sources": [
+        "ISSN·Nature Communications"
+      ],
+      "alt": []
+    },
+    {
+      "id": "10.1109/tpami.2026.3758221",
+      "doi": "10.1109/tpami.2026.3758221",
+      "is_new": false,
+      "title": "DEEMO-R1: De-identity Multimodal Emotion Recognition and Reasoning with Reinforcement Learning",
+      "authors": [
+        "Deng Li",
+        "Bohao Xing",
+        "Xin Liu",
+        "Xiaolan Fu",
+        "Xiang Su",
+        "Guoying Zhao",
+        "Heikki A. Kalviainen"
+      ],
+      "published": "2026-11-27",
+      "venue": "IEEE TPAMI",
+      "venue_raw": "IEEE Transactions on Pattern Analysis and Machine Intelligence",
+      "provider": "OpenAlex",
+      "kind": "CCF-A",
+      "impact": "ccf_a",
+      "impact_label": "CCF-A",
+      "impact_weight": 80,
+      "primary_category": "",
+      "url": "https://doi.org/10.1109/tpami.2026.3758221",
+      "summary": "Privacy-preserving affective computing requires models to recognize and explain human emotions from de identified visual, acoustic, and textual inputs. Our prior work introduced De-identity Multimodal Emotion Recognition and Reasoning (D-MERR) and the DEEMO dataset. In this pa per, we show that Supervised Fine-Tuning (SFT) is insufficient for D-MERR: the predictions and reasoning of SFT trained Multimodal Large Language Models (MLLMs) remain weakly grounded in identity-free evidence, such as Non-Facial Body Language (NFBL). Reinforcement Learning with Verifiable Rewards (RLVR) can optimize beyond imitation, but existing reward designs remain inadequate: 1) vanilla accuracy rewards supervise only the final emotion label and can cause answer reasoning inconsistency; 2) category-level alignment rewards provide only coarse evidence supervision and can overlook event level NFBL mismatches. Therefore, we propose DEEMO-R1, a two-stage reward-driven framework that applies Group Relative Policy Optimization (GRPO) with two new verifiable rewards after an SFT cold start: 1) an answer-reasoning consistency reward that couples the polarity stated in the reasoning with the final prediction; and 2) an event-level NFBL alignment reward that matches the body-language cues cited in the reasoning to annotated NFBL events in class, count, and order. For reward driven training, we construct DEEMO-RL, a subset of 2,956 new clips annotated with emotion labels and NFBL events, extending DEEMO into DEEMO+. On DEEMO+, DEEMO-R1 improves recognition accuracy from 76.43% to 87.50% and average Clue Overlap from 6.02/10 to 6.64/10 over the SFT baseline, and reduces the answer-reasoning decoupling rate from 30.41% under a vanilla accuracy reward to 2.39%. The code and dataset will be publicly released.",
+      "summary_short": "Privacy-preserving affective computing requires models to recognize and explain human emotions from de identified visual, acoustic, and textual inputs. Our prior work introduced De-identity Multimodal Emotion Recognition and Reasoning (D-MERR) and the DEEMO dataset.",
+      "tags": [
+        "LLM-Agent",
+        "AI安全"
+      ],
+      "section": "LLM 多智能体与社会模拟",
+      "score": 8,
+      "rank": 136,
+      "sources": [
+        "ISSN-L·IEEE TPAMI"
+      ],
+      "alt": []
+    },
+    {
+      "id": "10.1109/tpami.2026.3757876",
+      "doi": "10.1109/tpami.2026.3757876",
+      "is_new": false,
+      "title": "KTSE+: Simulated Inter-Image Erasing and Activation Leakage Suppression for Weakly Supervised Semantic Segmentation",
+      "authors": [
+        "Yazhou Yao",
+        "Tao Chen",
+        "Xiruo Jiang",
+        "Wenguan Wang",
+        "Xingguo Huang",
+        "Fumin Shen",
+        "Heng-Tao Shen"
+      ],
+      "published": "2026-11-27",
+      "venue": "IEEE TPAMI",
+      "venue_raw": "IEEE Transactions on Pattern Analysis and Machine Intelligence",
+      "provider": "OpenAlex",
+      "kind": "CCF-A",
+      "impact": "ccf_a",
+      "impact_label": "CCF-A",
+      "impact_weight": 80,
+      "primary_category": "",
+      "url": "https://doi.org/10.1109/tpami.2026.3757876",
+      "summary": "Though adversarial erasing has prevailed in weakly supervised semantic segmentation to help activate integral object regions, existing approaches still suffer from the dilemma of under-activation and over-expansion due to the difficulty in determining when to stop erasing. In this paper, we propose a Simulated Inter-Image Erasing and Activation Leakage Suppression approach for weakly supervised semantic segmentation to alleviate the above problem. In contrast to existing erasing-based methods that remove the discriminative part for more object discovery, we propose a simulated inter-image erasing scenario to weaken the original activation by introducing extra object information. Then, object knowledge is transferred from the anchor CAM to the consequent less activated one to strengthen network localization ability. To better exploit the introduced common object information, we further optimize the anchor branch activation via differential cross-image attention, which models pixel-wise correspondences across images and highlights shared semantic patterns. Considering the adopted bidirectional alignment will also weaken the anchor image activation if appropriate constraints are missing, we propose a self-supervised regularization module to maintain the reliable activation in discriminative regions and improve the inter-class object boundary recognition for complex images with multiple categories of objects. In addition, we resort to intra-image erasing and propose a multi-granularity alignment module to gently enlarge the object activation to boost the object knowledge transfer. Moreover, we propose an erasure-guided inter-category pasting strategy to alleviate the activation leakage problem in naive intra-image erasing. Through blocking the attention on the erased area, we explicitly force the model to reallocate its activation to the unexploited complementary regions. Extensive experiments and ablation studies on PASCAL VOC 2012 and COCO datasets demonstrate the superiority of our proposed approach.",
+      "summary_short": "Though adversarial erasing has prevailed in weakly supervised semantic segmentation to help activate integral object regions, existing approaches still suffer from the dilemma of under-activation and over-expansion due to the difficulty in determining when to stop erasing.",
+      "tags": [
+        "对抗安全",
+        "AI安全"
+      ],
+      "section": "对抗、安全与鲁棒",
+      "score": 8,
+      "rank": 136,
+      "sources": [
+        "ISSN-L·IEEE TPAMI"
+      ],
+      "alt": []
+    }
+  ]
+}

@@ -1,0 +1,71 @@
+===== run @ 2026-12-13T00:42:42Z =====
+[00:41:34] 目标日期 2026-12-13 · arXiv 7 天 / 期刊会议 90 天
+[00:41:34] arXiv [分类·多智能体] 返回 150，窗口内保留 46
+[00:41:38] arXiv [分类·博弈论] 返回 150，窗口内保留 43
+[00:41:41] arXiv [主题·MARL] 返回 150，窗口内保留 9
+[00:41:45] arXiv [主题·纳什均衡] 返回 150，窗口内保留 5
+[00:41:49] arXiv [主题·机制设计] 返回 150，窗口内保留 2
+[00:41:54] arXiv [主题·LLM多智能体] 返回 150，窗口内保留 17
+[00:41:57] OpenAlex [主题·MARL] 返回 100，纳入 100
+[00:42:02] OpenAlex [主题·纳什均衡] 返回 100，纳入 100
+[00:42:03] OpenAlex [主题·机制设计] 返回 100，纳入 100
+[00:42:04] OpenAlex [主题·博弈理论] 返回 100，纳入 100
+[00:42:05] OpenAlex [主题·拍卖] 返回 35，纳入 35
+[00:42:06] OpenAlex [主题·LLM多智能体] 返回 100，纳入 100
+[00:42:07] OpenAlex [顶刊 Artificial Intelligence] 返回 33，纳入 33
+[00:42:07] OpenAlex [顶刊 Econometrica] 返回 0，纳入 0
+[00:42:08] OpenAlex [顶刊 Journal of Economic Theory] 返回 30，纳入 30
+[00:42:08] OpenAlex [顶刊 Management Science] 返回 50，纳入 50
+[00:42:09] OpenAlex [顶刊 Operations Research] 返回 50，纳入 50
+[00:42:10] OpenAlex [顶刊 IEEE TPAMI] 返回 50，纳入 50
+[00:42:10] OpenAlex [顶刊 Mathematics of Operations Research] 返回 35，纳入 35
+[00:42:11] OpenAlex [顶刊 Games and Economic Behavior] 返回 39，纳入 39
+[00:42:12] OpenAlex [顶刊 JMLR] 返回 1，纳入 1
+[00:42:12] OpenAlex [顶刊 Theoretical Economics] 返回 0，纳入 0
+[00:42:31] Crossref [主题·MARL] 返回 100，纳入 100
+[00:42:37] Crossref [主题·纳什均衡] 返回 100，纳入 100
+[00:42:38] Crossref [主题·机制设计] 返回 100，纳入 100
+[00:42:39] Crossref [主题·博弈理论] 返回 100，纳入 100
+[00:42:40] Crossref [主题·拍卖] 返回 100，纳入 100
+[00:42:41] Crossref [主题·LLM多智能体] 返回 100，纳入 100
+[00:42:42] 各来源纳入：{"arXiv": 108, "OpenAlex": 823, "Crossref": 697}
+[00:42:42] 去重后 1551 篇，按相关性过滤后 289 篇
+[daily] 目标日期 2026-12-13 · arXiv 7 天 / 期刊会议 90 天
+[daily] arXiv [分类·多智能体] 返回 150，窗口内保留 46
+[daily] arXiv [分类·博弈论] 返回 150，窗口内保留 43
+[daily] arXiv [主题·MARL] 返回 150，窗口内保留 9
+[daily] arXiv [主题·纳什均衡] 返回 150，窗口内保留 5
+[daily] arXiv [主题·机制设计] 返回 150，窗口内保留 2
+[daily] arXiv [主题·LLM多智能体] 返回 150，窗口内保留 17
+[daily] OpenAlex [主题·MARL] 返回 100，纳入 100
+[fetch] 请求失败（第 1 次，UA=all-game-radar/1.0 (Game Int…）：HTTP Error 429: Too Many Requests，3s 后重试
+[daily] OpenAlex [主题·纳什均衡] 返回 100，纳入 100
+[daily] OpenAlex [主题·机制设计] 返回 100，纳入 100
+[daily] OpenAlex [主题·博弈理论] 返回 100，纳入 100
+[daily] OpenAlex [主题·拍卖] 返回 35，纳入 35
+[daily] OpenAlex [主题·LLM多智能体] 返回 100，纳入 100
+[daily] OpenAlex [顶刊 Artificial Intelligence] 返回 33，纳入 33
+[daily] OpenAlex [顶刊 Econometrica] 返回 0，纳入 0
+[daily] OpenAlex [顶刊 Journal of Economic Theory] 返回 30，纳入 30
+[daily] OpenAlex [顶刊 Management Science] 返回 50，纳入 50
+[daily] OpenAlex [顶刊 Operations Research] 返回 50，纳入 50
+[daily] OpenAlex [顶刊 IEEE TPAMI] 返回 50，纳入 50
+[daily] OpenAlex [顶刊 Mathematics of Operations Research] 返回 35，纳入 35
+[daily] OpenAlex [顶刊 Games and Economic Behavior] 返回 39，纳入 39
+[daily] OpenAlex [顶刊 JMLR] 返回 1，纳入 1
+[daily] OpenAlex [顶刊 Theoretical Economics] 返回 0，纳入 0
+[fetch] 请求失败（第 1 次，UA=all-game-radar/1.0 (Game Int…）：HTTP Error 429: Too Many Requests，3s 后重试
+[fetch] 请求失败（第 1 次，UA=all-game-radar/1.0 (Game Int…）：HTTP Error 429: Too Many Requests，3s 后重试
+[fetch] 请求失败（第 1 次，UA=all-game-radar/1.0 (Game Int…）：HTTP Error 429: Too Many Requests，3s 后重试
+[fetch] 请求失败（第 1 次，UA=all-game-radar/1.0 (Game Int…）：HTTP Error 429: Too Many Requests，3s 后重试
+[daily] Crossref [主题·MARL] 返回 100，纳入 100
+[fetch] 请求失败（第 1 次，UA=all-game-radar/1.0 (Game Int…）：HTTP Error 429: Too Many Requests，3s 后重试
+[daily] Crossref [主题·纳什均衡] 返回 100，纳入 100
+[daily] Crossref [主题·机制设计] 返回 100，纳入 100
+[daily] Crossref [主题·博弈理论] 返回 100，纳入 100
+[daily] Crossref [主题·拍卖] 返回 100，纳入 100
+[daily] Crossref [主题·LLM多智能体] 返回 100，纳入 100
+[daily] 各来源纳入：{"arXiv": 108, "OpenAlex": 823, "Crossref": 697}
+[daily] 去重后 1551 篇，按相关性过滤后 289 篇
+[daily] 写入 data/daily/2026-12-13.json（radar 60 条，精读 0 条）
+[daily] 写入 digests/2026-12-13.md、logs/2026-12-13.log、data/runs.json

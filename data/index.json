@@ -1,6 +1,13 @@
 {
   "days": [
     {
+      "date": "2026-12-22",
+      "radar_count": 60,
+      "highlight_count": 0,
+      "new_count": 9,
+      "total_hits": 2410
+    },
+    {
       "date": "2026-12-21",
       "radar_count": 60,
       "highlight_count": 0,
@@ -652,5 +659,5 @@
       "total_hits": 2347
     }
   ],
-  "updated_at": "2026-12-21T07:06:27Z"
+  "updated_at": "2026-12-22T07:29:59Z"
 }

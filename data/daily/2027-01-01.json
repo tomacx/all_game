@@ -1,0 +1,2141 @@
+{
+  "date": "2027-01-01",
+  "generated_at": "2027-01-01T07:59:44Z",
+  "source": {
+    "window": "arXiv 2026-12-25 ~ 2027-01-01 ／ 期刊会议 2026-10-03 ~ 2027-01-01",
+    "arxiv_days": 7,
+    "venue_days": 90,
+    "total_raw": 2411,
+    "unique": 1571,
+    "by_source": {
+      "arXiv": 149,
+      "OpenAlex": 816,
+      "Crossref": 695
+    },
+    "by_impact": {
+      "顶刊": 10,
+      "期刊": 10,
+      "CCF-A": 17,
+      "其他": 12,
+      "预印本": 11
+    },
+    "new_count": 4,
+    "seen_before": 2243
+  },
+  "highlights": [],
+  "trends": [],
+  "note": "",
+  "learning": {},
+  "radar": [
+    {
+      "id": "10.1038/s41467-026-79569-4",
+      "doi": "10.1038/s41467-026-79569-4",
+      "is_new": false,
+      "title": "Emergent mesoscale nanoparticle patterns from a non-equilibrium liquid lens",
+      "authors": [
+        "Jonathan Palumbo",
+        "Anjali Asthagiri",
+        "Tobias Hanrath"
+      ],
+      "published": "2026-12-30",
+      "venue": "Nature Communications",
+      "venue_raw": "Nature Communications",
+      "provider": "Crossref",
+      "kind": "顶刊",
+      "impact": "top",
+      "impact_label": "顶刊",
+      "impact_weight": 115,
+      "primary_category": "",
+      "url": "https://doi.org/10.1038/s41467-026-79569-4",
+      "summary": "",
+      "summary_short": "",
+      "tags": [
+        "涌现行为"
+      ],
+      "section": "LLM 多智能体与社会模拟",
+      "score": 10,
+      "rank": 203,
+      "sources": [
+        "ISSN·Nature Communications"
+      ],
+      "alt": []
+    },
+    {
+      "id": "10.1038/s41467-026-79242-w",
+      "doi": "10.1038/s41467-026-79242-w",
+      "is_new": false,
+      "title": "LitMOF: An LLM Multi-Agent for Literature-Validated Metal-Organic Frameworks Database Correction and Expansion",
+      "authors": [
+        "Honghui Kim",
+        "Dohoon Kim",
+        "Jihan Kim"
+      ],
+      "published": "2026-12-30",
+      "venue": "Nature Communications",
+      "venue_raw": "Nature Communications",
+      "provider": "OpenAlex",
+      "kind": "顶刊",
+      "impact": "top",
+      "impact_label": "顶刊",
+      "impact_weight": 115,
+      "primary_category": "",
+      "url": "https://doi.org/10.1038/s41467-026-79242-w",
+      "summary": "Metal–organic framework databases have grown rapidly through experimental deposition and large-scale literature extraction, yet recent analyses indicate that nearly half of their entries contain substantial structural errors. These errors propagate through high-throughput screening and machine-learning workflows, limiting the reliability of data-driven materials discovery. Repairing them is difficult because the necessary evidence is scattered across crystallographic files, synthesis descriptions, and the primary literature. Here we present LitMOF, a multi-agent framework driven by large language models that reads the original publication for each structure and cross-validates it against the deposited entry to repair errors. Applying LitMOF to the metal–organic framework subset of the Cambridge Structural Database, we assembled LitMOF-DB, a curated set of 189,567 computation-ready structures that includes 9,277 repaired entries, or 69.1% of the not-computation-ready structures in the latest CoRE MOF database. The system also recovered 8,771 synthesized but undeposited frameworks missing from existing resources. Using direct air capture screening as a case study, we show that structural errors distort predicted adsorption energies and CO 2 /H 2 O selectivity, which misranks materials, produces false positives, and omits high-performing candidates. This work offers a route toward self-correcting scientific databases and toward database curation driven by large language models.",
+      "summary_short": "Metal–organic framework databases have grown rapidly through experimental deposition and large-scale literature extraction, yet recent analyses indicate that nearly half of their entries contain substantial structural errors.",
+      "tags": [
+        "LLM-Agent"
+      ],
+      "section": "LLM 多智能体与社会模拟",
+      "score": 4,
+      "rank": 197,
+      "sources": [
+        "主题·LLM多智能体"
+      ],
+      "alt": [
+        "Crossref:Nature Communications"
+      ]
+    },
+    {
+      "id": "10.1038/s41467-026-79243-9",
+      "doi": "10.1038/s41467-026-79243-9",
+      "is_new": false,
+      "title": "Accelerating high-throughput catalyst screening by direct generation of equilibrium adsorption structures",
+      "authors": [
+        "Songze Huo",
+        "Xiao-Ming Cao"
+      ],
+      "published": "2026-12-30",
+      "venue": "Nature Communications",
+      "venue_raw": "Nature Communications",
+      "provider": "Crossref",
+      "kind": "顶刊",
+      "impact": "top",
+      "impact_label": "顶刊",
+      "impact_weight": 115,
+      "primary_category": "",
+      "url": "https://doi.org/10.1038/s41467-026-79243-9",
+      "summary": "Abstract The adsorption energy serves as a crucial descriptor for the large-scale screening of catalysts. Nevertheless, the limited distribution of training data for the extensively utilised machine learning interatomic potential, predominantly sourced from near-equilibrium structures, results in unreliable adsorption structures and consequent adsorption energy predictions. In this context, we present DBCata, a deep generative model that integrates a periodic Brownian-bridge framework with an equivariant graph neural network to establish a low-dimensional transition manifold between unrelaxed and DFT-relaxed structures, without requiring explicit energy or force information. Upon training, DBCata effectively generates high-fidelity adsorption geometries, achieving an interatomic distance mean absolute error of 0.035 Å on the dataset from Catalysis-Hub, which is approximately 70% lower than that of the current state-of-the-art machine learning potential models. Moreover, the corresponding DFT accuracy can be improved within 0.1 eV in 94% of instances by identifying and refining anomalous predictions through a hybrid chemical-heuristic and self-supervised outlier detection approach. We demonstrate that DBCata enables accelerated high-throughput computational screening for alloy catalysts in the oxygen reduction reaction, highlighting the potential of DBCata as a powerful tool for catalyst design and optimisation.",
+      "summary_short": "Abstract The adsorption energy serves as a crucial descriptor for the large-scale screening of catalysts. Nevertheless, the limited distribution of training data for the extensively utilised machine learning interatomic potential, predominantly sourced from near-equilibrium structures, results in un…",
+      "tags": [],
+      "section": "其他交叉方向",
+      "score": 0,
+      "rank": 193,
+      "sources": [
+        "ISSN·Nature Communications"
+      ],
+      "alt": []
+    },
+    {
+      "id": "10.1038/s41467-026-79395-8",
+      "doi": "10.1038/s41467-026-79395-8",
+      "is_new": false,
+      "title": "Kinetic balancing for near-equilibrium growth of defect-suppressed lead bromide perovskite single crystals",
+      "authors": [
+        "Xiao Zhao",
+        "Ziqing Li",
+        "Tao Zhou",
+        "Yingying Hao",
+        "Shimao Wang",
+        "Gang Meng",
+        "Yadong Xu",
+        "Xiaosheng Fang"
+      ],
+      "published": "2026-12-30",
+      "venue": "Nature Communications",
+      "venue_raw": "Nature Communications",
+      "provider": "Crossref",
+      "kind": "顶刊",
+      "impact": "top",
+      "impact_label": "顶刊",
+      "impact_weight": 115,
+      "primary_category": "",
+      "url": "https://doi.org/10.1038/s41467-026-79395-8",
+      "summary": "",
+      "summary_short": "",
+      "tags": [],
+      "section": "其他交叉方向",
+      "score": 0,
+      "rank": 193,
+      "sources": [
+        "ISSN·Nature Communications"
+      ],
+      "alt": []
+    },
+    {
+      "id": "10.1038/s41467-026-79555-w",
+      "doi": "10.1038/s41467-026-79555-w",
+      "is_new": false,
+      "title": "Non-equilibrium resonance scattering in intramolecular charge transport drives conformational changes",
+      "authors": [
+        "YoungJu Park",
+        "Taegil Kim",
+        "Jonghyeok Baek",
+        "Seongbin Park",
+        "Daeho Kim",
+        "ChaeHo Shin",
+        "Sokhuoy Sam",
+        "Wonyoung Kim",
+        "Sun Dongbang",
+        "Doseok Kim",
+        "Young Woo Choi",
+        "Junwoo Park"
+      ],
+      "published": "2026-12-30",
+      "venue": "Nature Communications",
+      "venue_raw": "Nature Communications",
+      "provider": "Crossref",
+      "kind": "顶刊",
+      "impact": "top",
+      "impact_label": "顶刊",
+      "impact_weight": 115,
+      "primary_category": "",
+      "url": "https://doi.org/10.1038/s41467-026-79555-w",
+      "summary": "Abstract Intramolecular charge transport is conventionally described as proceeding along a static ground-state potential, with the carrier acting as a passive probe of a fixed electronic landscape. Here, using alkanethiolate-based molecular junctions, we show that the carrier itself can drive conformational reorganization once the applied bias brings backbone-delocalized molecular orbitals into the transmission window. Combined electrical and in situ structural measurements resolve a threshold-activated transition to a gauche-defect state coincident with the onset of orbital-mediated transport. We rationalize this coupling through a quantum resonance scattering framework in which accessible orbitals act as scattering potentials that transiently host the injected charge, depositing energy into nuclear motion with an efficiency set by molecule–electrode coupling and Franck–Condon overlap. The framework quantitatively reproduces the measured response and predicts the enhanced behavior of amide-containing junctions. Together, these results suggest that charge-transport–structure feedback can be understood in terms of microscopic parameters governing resonance-mediated energy transfer, and that these parameters may be tuned through chemical design.",
+      "summary_short": "Abstract Intramolecular charge transport is conventionally described as proceeding along a static ground-state potential, with the carrier acting as a passive probe of a fixed electronic landscape.",
+      "tags": [],
+      "section": "其他交叉方向",
+      "score": 0,
+      "rank": 193,
+      "sources": [
+        "ISSN·Nature Communications"
+      ],
+      "alt": []
+    },
+    {
+      "id": "10.1038/s43588-026-01102-w",
+      "doi": "10.1038/s43588-026-01102-w",
+      "is_new": false,
+      "title": "Using multi-agent reinforcement learning to infer virtual cell models representing cell dynamics and interactions with CellTRIP",
+      "authors": [
+        "Noah Cohen Kalafut",
+        "Chenfeng He",
+        "Jie Sheng",
+        "Pramod Bharadwaj Chandrashekar",
+        "Jerome J. Choi",
+        "Daifeng Wang"
+      ],
+      "published": "2026-12-21",
+      "venue": "Nature Computational Science",
+      "venue_raw": "Nature Computational Science",
+      "provider": "OpenAlex",
+      "kind": "顶刊",
+      "impact": "top",
+      "impact_label": "顶刊",
+      "impact_weight": 115,
+      "primary_category": "",
+      "url": "https://doi.org/10.1038/s43588-026-01102-w",
+      "summary": "",
+      "summary_short": "",
+      "tags": [
+        "MARL"
+      ],
+      "section": "核心算法创新 · MARL",
+      "score": 20,
+      "rank": 184,
+      "sources": [
+        "主题·MARL"
+      ],
+      "alt": [
+        "Crossref:Nature Computational Science"
+      ]
+    },
+    {
+      "id": "10.62527/joiv.10.6-2.7104",
+      "doi": "10.62527/joiv.10.6-2.7104",
+      "is_new": false,
+      "title": "Physics-Informed and Safety-Constrained Multi-Agent Reinforcement Learning for Real-Time Voltage–Frequency Regulation in Converter-Dominated Grids",
+      "authors": [
+        "Mrutyunjay Senapati",
+        "Asit Mohanty",
+        "Pratap Panigrahi",
+        "Muhammad Aqeel Ashraf",
+        "Abhaya Sanatan Satpathy",
+        "Agileswari Ramasamy"
+      ],
+      "published": "2026-12-30",
+      "venue": "JOIV: International Journal on Informatics Visualization",
+      "venue_raw": "JOIV: International Journal on Informatics Visualization",
+      "provider": "OpenAlex",
+      "kind": "期刊",
+      "impact": "journal",
+      "impact_label": "期刊",
+      "impact_weight": 55,
+      "primary_category": "",
+      "url": "https://doi.org/10.62527/joiv.10.6-2.7104",
+      "summary": "The growing integration of inverter-based renewable resources is fundamentally altering modern power systems from synchronous-machine-dominated infrastructures to converter-dominated grids, featuring low inertia, weak grid conditions, and quick electromagnetic dynamics. The extremely dynamic operating conditions and communication uncertainties make the conventional centralized control schemes incapable of providing sufficient voltage and frequency support. To address these limitations, this paper proposes a physics-informed, safety-constrained multi-agent reinforcement learning (MARL) framework for coordinated, real-time voltage and frequency regulation in converter-dominated grids. In the proposed architecture, distributed generation units, grid-forming inverters, battery energy storage systems, and flexible loads are modeled as intelligent agents that learn cooperative control strategies through their ongoing contact with the grid environment. We propose a hierarchical incentive mechanism to minimize voltage deviations, frequency excursions, control effort, and energy imbalance, and to enhance system robustness against renewable intermittency and load disruptions. The system enables decentralized decision-making and local observations, supporting scalable implementation without a centralized coordinator. We conduct extensive simulations under renewable variability, sudden load changes, communication delays, and contingency events. Simulation results show that the proposed MARL strategy achieves faster dynamic recovery, smaller steady-state errors, and larger stability margins than conventional droop control, model predictive control, and single-agent reinforcement learning approaches. The results show the promise of cooperative intelligence for autonomous, robust, and sustainable functioning of future converter-dominated power grids.",
+      "summary_short": "The growing integration of inverter-based renewable resources is fundamentally altering modern power systems from synchronous-machine-dominated infrastructures to converter-dominated grids, featuring low inertia, weak grid conditions, and quick electromagnetic dynamics.",
+      "tags": [
+        "MARL",
+        "对抗安全",
+        "AI安全"
+      ],
+      "section": "核心算法创新 · MARL",
+      "score": 44,
+      "rank": 177,
+      "sources": [
+        "主题·MARL"
+      ],
+      "alt": []
+    },
+    {
+      "id": "10.1016/j.geb.2026.104102",
+      "doi": "10.1016/j.geb.2026.104102",
+      "is_new": false,
+      "title": "A choice-based axiomatization of Nash equilibrium",
+      "authors": [
+        "Michele Crescenzi"
+      ],
+      "published": "2026-12-23",
+      "venue": "Games and Economic Behavior",
+      "venue_raw": "Games and Economic Behavior",
+      "provider": "OpenAlex",
+      "kind": "CCF-A",
+      "impact": "ccf_a",
+      "impact_label": "CCF-A",
+      "impact_weight": 95,
+      "primary_category": "",
+      "url": "https://doi.org/10.1016/j.geb.2026.104102",
+      "summary": "An axiomatization of Nash equilibrium is provided for games of complete information in normal form. The Nash equilibrium correspondence is shown to be the unique solution concept that satisfies four simple and intuitive axioms. Two axioms reflect a mild form of individual rationality: one states that any profile of dominant strategies in a game must be a solution, whereas the other says that any solution to a game should not depend on strictly dominated strategies. The remaining two axioms are adaptations to non-cooperative games of standard choice-theoretic axioms about contraction and expansion consistency.",
+      "summary_short": "An axiomatization of Nash equilibrium is provided for games of complete information in normal form. The Nash equilibrium correspondence is shown to be the unique solution concept that satisfies four simple and intuitive axioms.",
+      "tags": [
+        "博弈理论",
+        "MARL",
+        "机制设计"
+      ],
+      "section": "核心算法创新 · MARL",
+      "score": 28,
+      "rank": 174,
+      "sources": [
+        "主题·纳什均衡"
+      ],
+      "alt": [
+        "OpenAlex:Games and Economic Behavior",
+        "Crossref:Games and Economic Behavior"
+      ]
+    },
+    {
+      "id": "10.58346/jowua.2026.i4.396",
+      "doi": "10.58346/jowua.2026.i4.396",
+      "is_new": false,
+      "title": "A Multi-Agent Reinforcement Learning Algorithm for Dynamic Spectrum Management in Cognitive Radio Networks",
+      "authors": [
+        "Mohammed Mateen Ahmmed",
+        "K. Pradeep",
+        "A Reema Mathew",
+        "Namrata Gain",
+        "D.I. Nigmatova",
+        "Mary Rexcy Asha"
+      ],
+      "published": "2026-12-30",
+      "venue": "Journal of Wireless Mobile Networks, Ubiquitous Computing, and Dependable Applic",
+      "venue_raw": "Journal of Wireless Mobile Networks, Ubiquitous Computing, and Dependable Applications",
+      "provider": "OpenAlex",
+      "kind": "期刊",
+      "impact": "journal",
+      "impact_label": "期刊",
+      "impact_weight": 55,
+      "primary_category": "",
+      "url": "https://doi.org/10.58346/jowua.2026.i4.396",
+      "summary": "The exponential growth in the number of mobile wireless devices and high bandwidth demanding ubiquitous services has resulted in an increasing shortage of spectrum resources due to the existing static frequency allocation policies. Cognitive radio network is a promising solution for this problem, which allows unlicensed secondary users to use idle licensed spectrum bands without affecting the performance of incumbent primary users through interfering. Nonetheless, spectrum coordination in distributed cognitive radio networks is difficult owing to limited observation, non-stationarity of the environment, and lack of any signaling overhead among users. In this paper, we propose a decentralized Multi-Agent Reinforcement Learning (MARL) scheme for spectrum cooperation in cognitive radio networks. The proposed method utilizes the CTDE MARL algorithm in the POMG setting where both actors and the critic employ the monotonic value-decomposition technique. In offline learning, the centralized critic uses global environmental states to solve credit assignment among multiple agents and stabilization of policy updates, while in online operation, each secondary transceiver performs spectrum selection and power control using their own sensing history. Extensive simulations performed on an 8-channel and 20-user Rayleigh fading testbed show that the algorithm attains a sum throughput of 45.1 Mbps, restricts the probability of primary users'",
+      "summary_short": "The exponential growth in the number of mobile wireless devices and high bandwidth demanding ubiquitous services has resulted in an increasing shortage of spectrum resources due to the existing static frequency allocation policies.",
+      "tags": [
+        "MARL",
+        "资源博弈"
+      ],
+      "section": "核心算法创新 · MARL",
+      "score": 41,
+      "rank": 174,
+      "sources": [
+        "主题·MARL"
+      ],
+      "alt": []
+    },
+    {
+      "id": "10.22266/ijies2026.1231.63",
+      "doi": "10.22266/ijies2026.1231.63",
+      "is_new": false,
+      "title": "Enhancing throughput and Fairness in Dense WLANs Using Graph Neural Network-driven Multi-agent Reinforcement Learning",
+      "authors": [
+        "Mahmoud Gamal",
+        "Mennat Allah Mohamed Ahmed",
+        "Eman Mohamed Ahmed Hamdallah",
+        "Nermeen Mahmoud Kashef"
+      ],
+      "published": "2026-12-31",
+      "venue": "International journal of intelligent engineering and systems",
+      "venue_raw": "International journal of intelligent engineering and systems",
+      "provider": "OpenAlex",
+      "kind": "期刊",
+      "impact": "journal",
+      "impact_label": "期刊",
+      "impact_weight": 55,
+      "primary_category": "",
+      "url": "https://doi.org/10.22266/ijies2026.1231.63",
+      "summary": "Wireless local area networks (WLANs) must be optimized for reliable and efficient communication in the presence of contention and interference from dense wireless deployments. We propose a novel cooperative graph-based multi-agent reinforcement learning framework for intelligent channel selection in IEEE 802.11 networks. The framework combines cooperative multi-agent reinforcement learning with graph neural networks (GNNs) to form a model that captures interference-aware interactions between access points (APs) for adaptive optimization in dynamic WLAN environments. The authors explicitly model all transmission parameters for each AP as independent agent systems that choose their transmissions based on local observations that use graph representations of interference. GNNs provide a model of dynamic interference between nearby APs, allowing implicit coordination through local observations of neighbours rather than through explicit messaging. Proximal Policy Optimization (PPO) is utilized as the learning rule to provide stable and scalable learning in multi-agent scenarios. The overall framework is implemented under a centralized training/decentralized execution (CTDE) paradigm, where global network information is available only during training, while each access point executes its policy independently using local observations during deployment. Our evaluation using a realistic WLAN emulator showed that our framework produced an increase in throughput stability and a decrease in interference and collision rates relative to the random-policy and MAPPO-without-GNN baselines implemented in this study. A matched-setting comparison against QMIX, a representative value-decomposition MARL baseline, is also reported, showing comparable throughput with a consistent latency advantage for the proposed framework. Our empirical results demonstrate a 55.5% throughput improvement of the full GNN-MAPPO model over the MAPPO variant without graph-based processing under the same training and execution settings. This improvement is accompanied by a 33.0% increase in average latency, while fairness improves by 21.7% and the collision rate is reduced by 52.4%. These results demonstrate that cooperative, graph-based reinforcement learning provides an effective mechanism for optimizing WLANs operating under complex, interference-driven conditions, while highlighting an explicit throughput–latency trade-off.",
+      "summary_short": "Wireless local area networks (WLANs) must be optimized for reliable and efficient communication in the presence of contention and interference from dense wireless deployments. We propose a novel cooperative graph-based multi-agent reinforcement learning framework for intelligent channel selection in…",
+      "tags": [
+        "MARL"
+      ],
+      "section": "核心算法创新 · MARL",
+      "score": 37,
+      "rank": 171,
+      "sources": [
+        "主题·MARL"
+      ],
+      "alt": []
+    },
+    {
+      "id": "10.31861/bmj2026.02.17",
+      "doi": "10.31861/bmj2026.02.17",
+      "is_new": false,
+      "title": "Symmetric Bayes-Nash equilibrium in a first-price sealed-bid auction with bid-dependent execution probability",
+      "authors": [
+        "Dmytrii Oleksandrovych Lekhovitskyi",
+        "Antonina Rybalko"
+      ],
+      "published": "2026-12-31",
+      "venue": "Bukovinian Mathematical Journal",
+      "venue_raw": "Bukovinian Mathematical Journal",
+      "provider": "OpenAlex",
+      "kind": "期刊",
+      "impact": "journal",
+      "impact_label": "期刊",
+      "impact_weight": 55,
+      "primary_category": "",
+      "url": "https://doi.org/10.31861/bmj2026.02.17",
+      "summary": "Classical auction theory assumes that the winner's deal is executed with certainty, so that the bid determines only the size of the payment. In Ethereum block building, however, a searcher's payment is added to the value of the builder's block, so the bid also determines whether the transaction bundle gets into the block. The aim is to study symmetric Bayes--Nash equilibria in pure strategies of a first-price sealed-bid auction without a reserve price in which the winner pays its own bid only if the deal is executed and the execution probability is a nondecreasing log-concave function of the bid, and to compare this equilibrium quantitatively with the classical one and with the second-price auction. Using the envelope theorem and a singular initial-value problem, existence and uniqueness of the equilibrium are proved without a priori assumptions of monotonicity or differentiability of the strategy. An exact integral formula for the excess of equilibrium bids over the classical ones is obtained, and for an arbitrary distribution of values with a positive continuous density this excess is uniformly $O(n^{-2})$, where $n$ is the number of bidders, with a sharp rate for its supremum when the execution probability is nonconstant on the value range; the limit of the excess multiplied by $n^2$ is found. Unlike in the classical model, a bidder without competitors pays a positive amount if its value is large enough. Exact formulas for the differences of the expected executed payment and of the execution probability relative to the second-price auction are derived; they refine the known advantage of the sealed-bid auction under endogenous quantity. In the block-building model, the sealed-bid auction also yields at least as high an expected combined value of the selected block and the searcher's deal. The results may be useful for estimating searchers' payments and for choosing the auction format in the Ethereum network.",
+      "summary_short": "Classical auction theory assumes that the winner's deal is executed with certainty, so that the bid determines only the size of the payment. In Ethereum block building, however, a searcher's payment is added to the value of the builder's block, so the bid also determines whether the transaction bund…",
+      "tags": [
+        "博弈理论",
+        "拍卖机制"
+      ],
+      "section": "博弈求解与理论",
+      "score": 36,
+      "rank": 170,
+      "sources": [
+        "主题·纳什均衡"
+      ],
+      "alt": [
+        "OpenAlex:Bukovinian Mathematical Journal",
+        "Crossref:Bukovinian Mathematical Journal"
+      ]
+    },
+    {
+      "id": "10.1016/j.geb.2026.104091",
+      "doi": "10.1016/j.geb.2026.104091",
+      "is_new": false,
+      "title": "Information and mechanism design by an informed seller",
+      "authors": [
+        "Yanlin Chen",
+        "Jun Zhang"
+      ],
+      "published": "2026-12-25",
+      "venue": "Games and Economic Behavior",
+      "venue_raw": "Games and Economic Behavior",
+      "provider": "OpenAlex",
+      "kind": "CCF-A",
+      "impact": "ccf_a",
+      "impact_label": "CCF-A",
+      "impact_weight": 95,
+      "primary_category": "",
+      "url": "https://doi.org/10.1016/j.geb.2026.104091",
+      "summary": "",
+      "summary_short": "",
+      "tags": [
+        "机制设计"
+      ],
+      "section": "机制设计与市场",
+      "score": 20,
+      "rank": 168,
+      "sources": [
+        "ISSN-L·Games and Economic Behavior"
+      ],
+      "alt": [
+        "Crossref:Games and Economic Behavior"
+      ]
+    },
+    {
+      "id": "10.32604/cmc.2026.089546",
+      "doi": "10.32604/cmc.2026.089546",
+      "is_new": false,
+      "title": "Mitigating DDoS TCP Flooding Attacks in IoT and Computer Networks at Packet-Level Using Flow-Level Classification and Multiagent Reinforcement Learning",
+      "authors": [
+        "Cesar Rodriguez-Villagra",
+        "Sergio Martin-Reizabal",
+        "Ruben Ruiz-Gonzalez",
+        "Nuño Basurto",
+        "Álvaro Herrero"
+      ],
+      "published": "2027-01-01",
+      "venue": "Computers, Materials & Continua",
+      "venue_raw": "Computers, Materials & Continua",
+      "provider": "OpenAlex",
+      "kind": "会议/其他",
+      "impact": "other",
+      "impact_label": "其他",
+      "impact_weight": 45,
+      "primary_category": "",
+      "url": "https://doi.org/10.32604/cmc.2026.089546",
+      "summary": "The proliferation of Internet of Things (IoT) devices has expanded the attack surface for Distributed Denial of Service (DDoS) attacks, which often exhaust network buffers. Most AI-based defenses detect attacks first and then apply static mitigation rules that are not adapted to the state of each device. This study presents a multi-agent reinforcement learning (MARL) framework that learns packet-level mitigation of DDoS Transmission Control Protocol (TCP) flooding attacks. Each network device runs an independent Proximal Policy Optimization (PPO) agent that decides whether to allow or drop every incoming packet, using only local information: its input-queue occupancy, the malicious probability of the packet’s flow estimated by a flow classifier, and the normalized packet size. The reward combines classification outcomes, a congestion-dependent cost, and a queue-overflow penalty, and never uses ground-truth labels. Agents are trained in a custom PettingZoo environment driven by realistic traffic traces from the Canadian Institute for Cybersecurity (CIC) IoT Dataset 2023. To assess robustness to detection errors, the classifier output is emulated by a Gaussian-noise scorer calibrated to ≈95% flow-level accuracy. On a four-device topology with a bottleneck, and over ten evaluation seeds, the MARL policy accepts 98.8% of benign packets and rejects 89.9% of attack packets, with an average queue occupancy of 0.095, i.e., about 78% and 75% lower than Only-Allow and Random Early Detection (RED), which show lower benign acceptance and much lower attack rejection. Compared with using the classifier alone, MARL loses fewer benign packets (1.2% vs. 4.4%) but rejects less attack traffic (89.9% vs. 95.6%) and keeps queues fuller; only the attack-rejection and occupancy differences remain significant after multiple-comparison correction, and no significant difference was found in end-to-end delay. The learned policy therefore offers a different, benign-favoring operating point rather than a uniform improvement. These results, obtained on a single attack type and a simplified topology, support decentralized, queue-aware learning as a promising basis for IoT DDoS mitigation and motivate validation on larger networks and under varying classifier quality.",
+      "summary_short": "The proliferation of Internet of Things (IoT) devices has expanded the attack surface for Distributed Denial of Service (DDoS) attacks, which often exhaust network buffers. Most AI-based defenses detect attacks first and then apply static mitigation rules that are not adapted to the state of each de…",
+      "tags": [
+        "MARL",
+        "安全博弈",
+        "对抗安全"
+      ],
+      "section": "核心算法创新 · MARL",
+      "score": 43,
+      "rank": 168,
+      "sources": [
+        "主题·MARL"
+      ],
+      "alt": []
+    },
+    {
+      "id": "10.1287/opre.2024.1390",
+      "doi": "10.1287/opre.2024.1390",
+      "is_new": false,
+      "title": "Online Mechanism Design with Predictions: Maximizing Revenue from a Dynamic Set of Buyers",
+      "authors": [
+        "Eric Balkanski",
+        "Vasilis Gkatzelis",
+        "Xizhi Tan",
+        "Cherlin Zhu"
+      ],
+      "published": "2026-12-16",
+      "venue": "Operations Research",
+      "venue_raw": "Operations Research",
+      "provider": "OpenAlex",
+      "kind": "CCF-A",
+      "impact": "ccf_a",
+      "impact_label": "CCF-A",
+      "impact_weight": 92,
+      "primary_category": "",
+      "url": "https://doi.org/10.1287/opre.2024.1390",
+      "summary": "In the framework of “algorithms with predictions”, algorithms are augmented with a machine-learned prediction and the goal is to obtain improved guarantees when the prediction is correct (consistency), while simultaneously guaranteeing some worst-case bounds when the prediction is arbitrarily wrong (robustness). The majority of the work on this framework has focused on online algorithms with predictions regarding the future input. A subsequent line of work has focused on mechanism design, where the prediction is regarding the private information of strategic agents. In this paper, we initiate the study of online mechanism design with predictions, which combines the challenges of online algorithms with predictions and mechanism design with predictions. We consider the well-studied problem of designing a revenue-maximizing auction to sell a single item to strategic bidders who arrive and depart over time. We study the learning-augmented version of this problem where the auction designer is given a prediction regarding the maximum value over all agents. Our main result is a strategyproof mechanism whose revenue guarantees are α-consistent with respect to the highest value and (1-α2)/4-robust with respect to the second-highest value, for α ∈ [0,1]. We show that this trade-off is optimal within a broad family of auctions.",
+      "summary_short": "In the framework of “algorithms with predictions”, algorithms are augmented with a machine-learned prediction and the goal is to obtain improved guarantees when the prediction is correct (consistency), while simultaneously guaranteeing some worst-case bounds when the prediction is arbitrarily wrong…",
+      "tags": [
+        "机制设计",
+        "拍卖机制",
+        "对抗安全"
+      ],
+      "section": "机制设计与市场",
+      "score": 31,
+      "rank": 167,
+      "sources": [
+        "ISSN-L·Operations Research"
+      ],
+      "alt": [
+        "Crossref:Operations Research"
+      ]
+    },
+    {
+      "id": "10.1109/tpami.2026.3769317",
+      "doi": "10.1109/tpami.2026.3769317",
+      "is_new": true,
+      "title": "3D Object Detection for Autonomous Driving under Adverse Weather Conditions: A Review and Outlook",
+      "authors": [
+        "Xun Huang",
+        "Xiaolu Chen",
+        "Hongwei Lin",
+        "Chenghao Qian",
+        "Qiming Xia",
+        "Shijia Zhao",
+        "Weixin Li",
+        "Chenglu Wen",
+        "Cheng Wang"
+      ],
+      "published": "2026-12-29",
+      "venue": "IEEE TPAMI",
+      "venue_raw": "IEEE Transactions on Pattern Analysis and Machine Intelligence",
+      "provider": "OpenAlex",
+      "kind": "CCF-A",
+      "impact": "ccf_a",
+      "impact_label": "CCF-A",
+      "impact_weight": 80,
+      "primary_category": "",
+      "url": "https://doi.org/10.1109/tpami.2026.3769317",
+      "summary": "Robust 3D perception is essential for autonomous driving in complex environments. As a core 3D vision task, 3D object detection localizes and recognizes safety-critical objects such as vehicles and pedestrians. Although current 3D detectors perform well under favorable conditions, their performance deteriorates markedly in adverse weather such as rain, snow, and fog. This degradation stems primarily from corrupted sensor data: atmospheric particles reduce visibility, introduce noise, and shorten the effective sensing range of cameras and LiDAR. Consequently, weather-robust 3D object detection has emerged as an active yet fragmented research area. This paper presents a systematic survey of this area along three core dimensions that follow the sensor-data-model pipeline: sensor degradation physics, dataset evolution, and weather-robust detection methods. For each dimension, we review representative approaches and assess their capabilities and limitations. We further compare state-of-the-art detectors on public benchmarks, and distill emerging trends and future directions toward reliable perception under varying weather conditions and sensor configurations. We hope this survey serves as a useful reference for the research community. A continuously updated project is available here.",
+      "summary_short": "Robust 3D perception is essential for autonomous driving in complex environments. As a core 3D vision task, 3D object detection localizes and recognizes safety-critical objects such as vehicles and pedestrians.",
+      "tags": [
+        "自动驾驶",
+        "AI安全"
+      ],
+      "section": "对抗、安全与鲁棒",
+      "score": 10,
+      "rank": 167,
+      "sources": [
+        "ISSN-L·IEEE TPAMI"
+      ],
+      "alt": []
+    },
+    {
+      "id": "10.32604/cmes.2027.091592",
+      "doi": "10.32604/cmes.2027.091592",
+      "is_new": false,
+      "title": "A Representation-Level Analysis of Why Simple-Transformation Jailbreaks Bypass the Safety Boundary in the Reasoning Core of LLM Agents",
+      "authors": [
+        "Chanbin Moon",
+        "Changhoon Lim",
+        "Minyeong Choe",
+        "Seunghan Kim",
+        "Haehyun Cho",
+        "Hyunil Kim"
+      ],
+      "published": "2027-01-01",
+      "venue": "Computer Modeling in Engineering & Sciences",
+      "venue_raw": "Computer Modeling in Engineering & Sciences",
+      "provider": "OpenAlex",
+      "kind": "会议/其他",
+      "impact": "other",
+      "impact_label": "其他",
+      "impact_weight": 45,
+      "primary_category": "",
+      "url": "https://doi.org/10.32604/cmes.2027.091592",
+      "summary": "In agentic AI systems built on large language models (LLMs), the safety alignment of the reasoning core serves as a critical security boundary and a key consideration for security-by-design in agent modeling. Jailbreak attacks targeting this reasoning core can exploit mismatched generalization—the gap between broad pretraining capabilities and narrow safety alignment coverage—yet are typically evaluated by attack success rate (ASR) alone, leaving open where inside the model the boundary fails. To understand how and why the security boundary of the LLM reasoning core can fail under specific linguistic conditions, we investigate how simple surface-level reformulations of harmful requests are reflected in the internal representations of safety-aligned LLMs, particularly in relation to refusal failures. Motivated by the prevalence of passive voice in academic prose and psychological research suggesting that passive framing increases psychological distance, we hypothesize that LLM safety mechanisms may be less effective when harmful requests are expressed in the passive voice. We confirm that a simple active-to-passive transformation, without any iterative optimization, can bypass refusal: under a stricter controlled setting (single query, T = 0 ), passive transformation yields consistently higher ASR than past-tense rewriting across six instruction-tuned models, and reaches up to 90% ASR for LLaMA 3.1-70B-Instruct on the JailbreakBench (JBB) benchmark (20 attempts per behavior) under multi-query evaluation. Using this transformation as a controlled probe, our representation-level analysis shows that passive prompts retain comparable alignment with the harmfulness direction while exhibiting reduced alignment with the refusal direction. This pattern suggests a potential disconnect between harmfulness recognition and refusal execution, rather than establishing a causal mechanism for the observed refusal failures. Our findings highlight that such mismatched generalization can arise from naturally occurring distributional imbalances in human-generated data and characterize the resulting attack surface as a gap between harmfulness recognition and refusal execution that surface-level filtering may not fully address. While our analysis focuses on the safety-aligned LLM reasoning core rather than directly evaluating broader agentic workflows, these findings highlight a reasoning-core-level vulnerability that must also be considered in security-by-design for agentic AI systems.",
+      "summary_short": "In agentic AI systems built on large language models (LLMs), the safety alignment of the reasoning core serves as a critical security boundary and a key consideration for security-by-design in agent modeling.",
+      "tags": [
+        "LLM-Agent",
+        "AI安全",
+        "对抗安全"
+      ],
+      "section": "LLM 多智能体与社会模拟",
+      "score": 41,
+      "rank": 166,
+      "sources": [
+        "主题·LLM多智能体"
+      ],
+      "alt": []
+    },
+    {
+      "id": "10.1061/jleed9.eyeng-6890",
+      "doi": "10.1061/jleed9.eyeng-6890",
+      "is_new": false,
+      "title": "Financial Analysis and Auction-Based Congestion Management of Electrified Highways: A Case Study of Interstate 70 in the US",
+      "authors": [
+        "Chen Feng",
+        "Diala Haddad",
+        "Dionysios Aliprantis",
+        "Andrew L. Liu"
+      ],
+      "published": "2027-02-01",
+      "venue": "Journal of Energy Engineering",
+      "venue_raw": "Journal of Energy Engineering",
+      "provider": "Crossref",
+      "kind": "期刊",
+      "impact": "journal",
+      "impact_label": "期刊",
+      "impact_weight": 55,
+      "primary_category": "",
+      "url": "https://doi.org/10.1061/jleed9.eyeng-6890",
+      "summary": "Abstract As the adoption of electric vehicles (EVs) accelerates, innovative charging solutions are needed to address range anxiety and infrastructure constraints. Dynamic wireless power transfer (DWPT) offers the potential to extend EV range while driving, enabling new forms of electrified roadways, but at substantial construction and operating costs. This study evaluates the financial viability of DWPT-enabled highways through a case study of a segment of Interstate 70 (I-70) in the US, with a focus on electric trucks. We propose a three-part fee structure consisting of a base fee for cost recovery, an energy fee for electricity consumption, and a congestion fee determined through a novel auction mechanism designed to regulate peak-hour access and improve social welfare. Extensive Monte Carlo simulations are conducted to account for uncertainty in cost and demand conditions. We further compare the total operating costs of conventional trucks and electric trucks using DWPT lanes across a wide range of scenarios. Results identify a traffic volume threshold on electrified lanes that governs economic viability. Below this threshold, electric trucks using DWPT roadways are more cost-effective in most scenarios, yielding mutual benefits for infrastructure developers and fleet operators. Above this threshold, the economic advantage diminishes rapidly with increasing congestion but can be mitigated through lower electricity prices or restrictions on non-EV traffic.",
+      "summary_short": "Abstract As the adoption of electric vehicles (EVs) accelerates, innovative charging solutions are needed to address range anxiety and infrastructure constraints. Dynamic wireless power transfer (DWPT) offers the potential to extend EV range while driving, enabling new forms of electrified roadways,…",
+      "tags": [
+        "机制设计",
+        "拍卖机制"
+      ],
+      "section": "机制设计与市场",
+      "score": 31,
+      "rank": 166,
+      "sources": [
+        "主题·拍卖"
+      ],
+      "alt": []
+    },
+    {
+      "id": "10.1177/09544070261519029",
+      "doi": "10.1177/09544070261519029",
+      "is_new": true,
+      "title": "A risk-aware and conflict-coordinated multi-agent reinforcement learning method for cooperative ramp merging in mixed traffic",
+      "authors": [
+        "Xiaofeng Yang",
+        "Shengyan Li",
+        "Miao Xu",
+        "Zhaowen Deng",
+        "Hongbo Yang",
+        "Bingyi Wang",
+        "Yujie Shen"
+      ],
+      "published": "2026-12-31",
+      "venue": "Proceedings of the Institution of Mechanical Engineers, Part D: Journal of Autom",
+      "venue_raw": "Proceedings of the Institution of Mechanical Engineers, Part D: Journal of Automobile Engineering",
+      "provider": "OpenAlex",
+      "kind": "期刊",
+      "impact": "journal",
+      "impact_label": "期刊",
+      "impact_weight": 55,
+      "primary_category": "",
+      "url": "https://doi.org/10.1177/09544070261519029",
+      "summary": "Freeway ramp merging in mixed traffic is a highly interactive and safety-critical process, where limited merging space and heterogeneous vehicle behaviors introduce significant challenges for cooperative decision-making. Although multi-agent reinforcement learning has shown potential for cooperative merging control, existing methods still lack explicit risk representation and effective conflict coordination under complex multi-vehicle interactions. To address these issues, this study proposes SISQ-MAPPO, a risk-aware multi-agent reinforcement learning framework for cooperative ramp merging in mixed traffic. Unlike methods using a single risk indicator, the proposed Spatial-Interaction Safety Quantification (SISQ) model combines front–rear temporal and spatial risks with merging urgency. This representation is embedded into the local observations and reward function of Multi-Agent Proximal Policy Optimization (MAPPO), enabling risk-aware cooperative policy learning. A priority-based coordination mechanism further resolves conflicting actions among vehicles competing for limited merging opportunities, linking risk-aware learning with execution-level conflict resolution. The proposed framework is evaluated in a SUMO-based freeway ramp merging scenario under different traffic demand levels, five random seeds, and various CAV penetration rates. Comparative and ablation experiments demonstrate that SISQ-MAPPO achieves higher merging efficiency and lower safety risks than MAPPO, IPPO, and rule-based methods under the tested conditions. The ablation results further support the effectiveness of the SISQ risk quantification module and priority-based coordination mechanism. These results indicate that integrating risk-aware policy learning with execution-level conflict resolution can improve cooperative ramp merging performance in mixed traffic environments.",
+      "summary_short": "Freeway ramp merging in mixed traffic is a highly interactive and safety-critical process, where limited merging space and heterogeneous vehicle behaviors introduce significant challenges for cooperative decision-making.",
+      "tags": [
+        "MARL",
+        "AI安全"
+      ],
+      "section": "核心算法创新 · MARL",
+      "score": 30,
+      "rank": 164,
+      "sources": [
+        "主题·MARL"
+      ],
+      "alt": []
+    },
+    {
+      "id": "10.58346/jowua.2026.i4.372",
+      "doi": "10.58346/jowua.2026.i4.372",
+      "is_new": false,
+      "title": "Agentic AI with Execution Feedback for Repairing Cross-Module Dependencies in Large Language Model Generated Software",
+      "authors": [
+        "D. Sridhar",
+        "Jayashree Nair",
+        "S.N. Rekha",
+        "K.V.M. Raghu Babu",
+        "L. Lakshmaiah",
+        "J. Narendra Babu",
+        "T.V. Manohar"
+      ],
+      "published": "2026-12-30",
+      "venue": "Journal of Wireless Mobile Networks, Ubiquitous Computing, and Dependable Applic",
+      "venue_raw": "Journal of Wireless Mobile Networks, Ubiquitous Computing, and Dependable Applications",
+      "provider": "OpenAlex",
+      "kind": "期刊",
+      "impact": "journal",
+      "impact_label": "期刊",
+      "impact_weight": 55,
+      "primary_category": "",
+      "url": "https://doi.org/10.58346/jowua.2026.i4.372",
+      "summary": "While large language models (LLMs) are capable of creating entire multi-file software projects from natural language requirements, most of the generated projects do not work well at the interface boundaries between modules. The common issues range from failed imports, signature mismatches, schema inconsistencies, circular dependencies to conflicting values within the configuration parameters. Such flaws are challenging to fix due to the nature of their existence — while the observed error can manifest itself at one point, the root cause of it lies elsewhere and may cause other issues when fixing locally. This paper introduces DepFix-Agent, an agentic repair system based on a typed dependency contract graph with structured execution feedback. In this setup, first determine the set of obligations placed by each module on other modules, then execute the project in isolation and map the runtime observations onto the graph. The ranking of root causes is performed using a feedback-driven localization technique, the LLM agent plans a set of coordinated modifications on the affected sub-graph, and the validator approves of the patch only upon passing of static, integration, and regression tests. An evaluation methodology is established based on five types of cross-module faults and four baselines. In the described experimental setup, the repair success rate achieved by DepFix-Agent is 80.0% versus 63.5% for a general-purpose software agent, with the regression rate reduced from 12.6% to 4.8%.",
+      "summary_short": "While large language models (LLMs) are capable of creating entire multi-file software projects from natural language requirements, most of the generated projects do not work well at the interface boundaries between modules.",
+      "tags": [
+        "LLM-Agent",
+        "机制设计"
+      ],
+      "section": "机制设计与市场",
+      "score": 30,
+      "rank": 163,
+      "sources": [
+        "主题·LLM多智能体"
+      ],
+      "alt": []
+    },
+    {
+      "id": "10.1145/3877894",
+      "doi": "10.1145/3877894",
+      "is_new": false,
+      "title": "Optimizing Communication Efficiency in Federated Security via Non-cooperative Game",
+      "authors": [
+        "Yingpu Nian",
+        "Zheng Wang",
+        "Bo Yi",
+        "Xingsi Xue",
+        "Xingwang Li",
+        "Keqin Li",
+        "Jianhui Lv"
+      ],
+      "published": "2026-12-29",
+      "venue": "ACM Transactions on Internet Technology",
+      "venue_raw": "ACM Transactions on Internet Technology",
+      "provider": "OpenAlex",
+      "kind": "期刊",
+      "impact": "journal",
+      "impact_label": "期刊",
+      "impact_weight": 55,
+      "primary_category": "",
+      "url": "https://doi.org/10.1145/3877894",
+      "summary": "With the increasing complexity and dynamism of cyber security threats, the Security Operations Centre (SOC), as the core hub of modern cyber security systems, is facing the dual challenges of communication bottlenecks and human-AI collaboration conflicts: on the one hand, the communication load between edge nodes and central servers limits real time response capabilities; on the other hand, the lack of theoretical modeling of dynamic decision making weights between human analysts and AI models makes them prone to strategy conflicts in adversarial scenarios. This paper proposes a non-cooperative game based federated security collaboration framework to solve the collaborative optimization problem of communication efficiency and strategy equilibrium. By modeling edge nodes, central servers, and human analysts as tripartite game participants, and formally defining strategy spaces and utility functions, a joint optimization model of communication and decision making is constructed. Specifically, edge devices autonomously adjust the degree of gradient sparsification based on local data distribution and channel state, central servers dynamically optimize parameter aggregation weight coefficients according to the global model convergence trend, and human analysts calibrate the confidence of automated decision making through a priori knowledge base. To overcome the computational complexity problem of high dimensional strategy space search, a distributed progressive equilibrium algorithm based on sparse projection is designed, which introduces adaptive step size adjustment and gradient delay compensation strategies to reduce the number of iterations to an engineering feasible level and ensure the existence of the Nash equilibrium. Experimental results have verified the effectiveness of the proposed framework in improving the overall efficiency and accuracy of the SOC while maintaining robustness against various cyber security threats.",
+      "summary_short": "With the increasing complexity and dynamism of cyber security threats, the Security Operations Centre (SOC), as the core hub of modern cyber security systems, is facing the dual challenges of communication bottlenecks and human-AI collaboration conflicts: on the one hand, the communication load betw…",
+      "tags": [
+        "博弈理论",
+        "对抗安全",
+        "安全博弈",
+        "MARL"
+      ],
+      "section": "核心算法创新 · MARL",
+      "score": 30,
+      "rank": 162,
+      "sources": [
+        "主题·纳什均衡"
+      ],
+      "alt": []
+    },
+    {
+      "id": "10.32604/cmes.2027.090393",
+      "doi": "10.32604/cmes.2027.090393",
+      "is_new": false,
+      "title": "Belief Reconstruction under Intermittent Communication with Adaptive Decision for Multi-Agent Reinforcement Learning",
+      "authors": [
+        "Yun Li",
+        "Zhimin Zhang",
+        "Jiao Wang"
+      ],
+      "published": "2027-01-01",
+      "venue": "Computer Modeling in Engineering & Sciences",
+      "venue_raw": "Computer Modeling in Engineering & Sciences",
+      "provider": "OpenAlex",
+      "kind": "会议/其他",
+      "impact": "other",
+      "impact_label": "其他",
+      "impact_weight": 45,
+      "primary_category": "",
+      "url": "https://doi.org/10.32604/cmes.2027.090393",
+      "summary": "Reliable cooperation in multi-agent reinforcement learning (MARL) remains challenging under partial observability and intermittent communication, where exogenous link failures prevent agents from receiving current teammate information despite intended message transmission. These coupled information constraints lead to missing or outdated teammate representations, uncertain reconstructions, and insufficient reliability-aware information utilization, which can degrade coordinated decision making. Unlike communication sparsification, which primarily optimizes message transmission decisions, intermittent communication requires agents to maintain effective cooperation when intended messages become unavailable. To address these challenges, we propose BRICA (Belief Reconstruction under Intermittent Communication with Adaptive Decision), a unified framework that integrates probabilistic belief reconstruction, reliability-aware information aggregation, and adaptive temporal decision making through communication reliability. Specifically, Probabilistic Global Belief Reconstruction (PGBR) estimates missing teammate representations and their predictive uncertainty using successfully received communication history, local observations, and communication age. Predictive uncertainty and communication-induced staleness are jointly mapped into link reliability, which is incorporated into graph attention through Reliability-Aware Graph Attention (RAGA) to suppress unreliable information and construct reliability-aware global belief representations. Building upon these representations, Multi-Timescale Belief Decision (MTBD) adaptively integrates instantaneous, short-term, and long-term temporal information, with communication reliability guiding temporal fusion to improve the stability and adaptability of decentralized decision making. Experiments on multiple StarCraft Multi-Agent Challenge (SMAC) scenarios under varying communication interruption rates demonstrate that BRICA achieves superior cooperative performance and learning efficiency compared with representative baselines, particularly under severe communication interruptions. Further reconstruction analyses, uncertainty evaluations, temporal-horizon experiments, and ablation studies validate the effectiveness of the proposed reliability-mediated reconstruction and adaptive decision mechanisms. These results demonstrate the potential of explicitly coupling belief reconstruction, information reliability, and adaptive temporal decision making to enhance robust multi-agent cooperation under intermittent communication.",
+      "summary_short": "Reliable cooperation in multi-agent reinforcement learning (MARL) remains challenging under partial observability and intermittent communication, where exogenous link failures prevent agents from receiving current teammate information despite intended message transmission.",
+      "tags": [
+        "MARL"
+      ],
+      "section": "核心算法创新 · MARL",
+      "score": 37,
+      "rank": 162,
+      "sources": [
+        "主题·MARL"
+      ],
+      "alt": [
+        "Crossref:Computer Modeling in Engineering &amp; Sciences"
+      ]
+    },
+    {
+      "id": "10.1016/j.eswa.2026.135653",
+      "doi": "10.1016/j.eswa.2026.135653",
+      "is_new": true,
+      "title": "Counterfactual externality-guided graph multi-agent reinforcement learning for cooperative autonomous driving in mixed traffic",
+      "authors": [
+        "Zhenyu Wang",
+        "Fang You",
+        "Jianmin Wang"
+      ],
+      "published": "2026-12-29",
+      "venue": "Expert Systems with Applications",
+      "venue_raw": "Expert Systems with Applications",
+      "provider": "OpenAlex",
+      "kind": "会议/其他",
+      "impact": "other",
+      "impact_label": "其他",
+      "impact_weight": 45,
+      "primary_category": "",
+      "url": "https://doi.org/10.1016/j.eswa.2026.135653",
+      "summary": "",
+      "summary_short": "",
+      "tags": [
+        "MARL",
+        "自动驾驶"
+      ],
+      "section": "核心算法创新 · MARL",
+      "score": 36,
+      "rank": 158,
+      "sources": [
+        "主题·MARL"
+      ],
+      "alt": []
+    },
+    {
+      "id": "10.46647/rdems0212003",
+      "doi": "10.46647/rdems0212003",
+      "is_new": false,
+      "title": "A Provenance-Aware, Risk-Adaptive and Policy-Enforced Generative AI Framework for Securing Agentic RAG-Based Cybersecurity Systems",
+      "authors": [
+        "P. Krishnaiah"
+      ],
+      "published": "2026-12-30",
+      "venue": "Research Digest on Engineering Management and Social Innovations",
+      "venue_raw": "Research Digest on Engineering Management and Social Innovations",
+      "provider": "OpenAlex",
+      "kind": "会议/其他",
+      "impact": "other",
+      "impact_label": "其他",
+      "impact_weight": 45,
+      "primary_category": "",
+      "url": "https://doi.org/10.46647/rdems0212003",
+      "summary": "Agentic large language models (LLMs) incorporate information retrieval and tools to assist in performing cybersecurity tasks. Unreliable information can be used to insert prompts and manipulate outputs, and agents may also invoke tools that have more significant effects than the information they rely upon. While prior work has investigated aspects such as indirect prompt injection, RAG-poisoning and both semantic and evidence-based methods to identify compromised information, there is a need for a novel security approach to co-ordinate information source, information and external action validation – to ensure secure and effective operation of cybersecurity agents. We present PARP-Guard – a novel provenance-aware, risk-sensitive and policy-driven approach to secure agentic RAG-enabled cybersecurity agents. Three key modules are introduced: (i) Provenance-Aware Document Trust Scoring which assesses documents for trustworthiness, consistency and recency as well as identifying suspicious behaviour; (ii) Joint Semantic Threat and Evidence Influence Detection which estimates potential threats posed by prompts and identifies both potentially manipulative information (passages) and information inconsistencies; and (iii) Risk-Adaptive Capability Approval which relates action criticality, attack likelihood and information trust to determine whether, and how, to permit, supervise, approve and reject external actions. Again, the LLM is not recognised as the security decision-maker. To assess our approach we define and utilise a set of agent security test-beds along with experimentally manipulated RAG-poisoned information and cybersecurity data to construct a bespoke Security Operation Centre (SOC) environment. Attack success, illicit tool invocation, threat and evidence identification (precision, recall and F1) and successful task completion, information trust and system response time and resource usage will be analysed. Further, ablation, adaptive attack and cross-domain studies are outlined. As both implementation and experimentation are to be undertaken in future work, no results are presented. Our work provides a new approach and methodology to evaluate a multi-component security scheme to enable secure and effective cybersecurity agents.",
+      "summary_short": "Agentic large language models (LLMs) incorporate information retrieval and tools to assist in performing cybersecurity tasks. Unreliable information can be used to insert prompts and manipulate outputs, and agents may also invoke tools that have more significant effects than the information they rel…",
+      "tags": [
+        "对抗安全",
+        "LLM-Agent",
+        "安全博弈"
+      ],
+      "section": "LLM 多智能体与社会模拟",
+      "score": 35,
+      "rank": 158,
+      "sources": [
+        "主题·LLM多智能体"
+      ],
+      "alt": []
+    },
+    {
+      "id": "10.1038/s42256-026-01345-2",
+      "doi": "10.1038/s42256-026-01345-2",
+      "is_new": false,
+      "title": "Multi-large language model systems exhibit robust semantic collapse",
+      "authors": [
+        "Weiyi Kong",
+        "Shiyang Lai",
+        "Jinghua Piao",
+        "James Evans"
+      ],
+      "published": "2026-12-01",
+      "venue": "Nature Machine Intelligence",
+      "venue_raw": "Nature Machine Intelligence",
+      "provider": "Crossref",
+      "kind": "顶刊",
+      "impact": "top",
+      "impact_label": "顶刊",
+      "impact_weight": 120,
+      "primary_category": "",
+      "url": "https://doi.org/10.1038/s42256-026-01345-2",
+      "summary": "",
+      "summary_short": "",
+      "tags": [
+        "LLM-Agent"
+      ],
+      "section": "LLM 多智能体与社会模拟",
+      "score": 8,
+      "rank": 157,
+      "sources": [
+        "ISSN·Nature Machine Intelligence"
+      ],
+      "alt": [
+        "Crossref:Nature Machine Intelligence"
+      ]
+    },
+    {
+      "id": "",
+      "doi": "",
+      "is_new": false,
+      "title": "Метод синтезу раціональної архітектури інформаційної системи супроводження випробувань озброєння та військової техніки на основі LLM-агентів",
+      "authors": [
+        "V. Tolmachov"
+      ],
+      "published": "2026-12-30",
+      "venue": "Scientific periodicals of Ukraine",
+      "venue_raw": "Scientific periodicals of Ukraine",
+      "provider": "OpenAlex",
+      "kind": "会议/其他",
+      "impact": "other",
+      "impact_label": "其他",
+      "impact_weight": 45,
+      "primary_category": "",
+      "url": "https://sit.nuou.org.ua/article/view/366025",
+      "summary": "Formulation of the problem in general. The purpose of the article is to improve the method for synthesizing a rational architecture for an information system supporting the testing of weaponry and military equipment. This is achieved by extending the game-theoretic model into a multi-agent game and implementing a system of specialized intelligent agents based on large language models (LLM agents), thereby enabling the automation of synthesis stages and ensuring that system quality attributes (non-functional requirements) are taken into account. Research methods. The study employs methods from systems analysis, set theory, mathematical logic, game theory, and probability theory, as well as multi-criteria optimization techniques. Alongside traditional mathematical approaches, modern artificial intelligence technologies were utilized—specifically, large language models supporting chain-of-thought reasoning and retrieval-augmented generation (RAG). Integrating these tools via prompt engineering enabled the development of a unified methodological approach that transforms the architectural synthesis process into a consistent, controlled, and formalized procedure, covering every stage from requirements analysis to the selection of an optimal design solution. To enhance the quality of the research, the author employed specific AI tools: Perplexity.ai was used for the initial search for relevant sources (each of which was personally verified by the author); Claude was used for linguistic editing and structuring text segments; and NotebookLM was used for data analysis and error checking in calculations. All scientific results, interpretations, and conclusions are the product of the author's independent research. Literature review. An analysis of scientific publications reveals that research on information system architecture synthesis has developed along two relatively independent directions: the application of game theory for reconciling conflicting quality attributes through Nash equilibrium search, and the use of large language models for automating requirements analysis and generating architectural solutions. However, existing approaches either apply large language models without a formal model for reconciling conflicting requirements, or employ game theory without the intelligent generation of alternatives. This highlights the relevance of integrating both directions into a unified framework that combines the formal rigour of game-theoretic methods with the intelligent capabilities of large language model-based agents. Research results. The game-theoretic model of the base method has been extended from a two-player non-cooperative game to a multi-agent game in which each agent-player represents a qualitative attribute of the information system; equilibrium conditions and weighted aggregation criteria formalize the selection of an architectural solution wherein no attribute can be improved without degrading another. A formalized description of four agent classes based on large language models has been developed in the form of tuples, with each class addressing a specific task within the method. An automated approach to generating structured requirements for the information system, along with a three-stage verification mechanism, has been proposed. A risk management toolkit based on an integral indicator has been developed; exceeding a set threshold triggers a reflexive feedback loop to regenerate alternatives, thereby ensuring the automated formulation of risk mitigation measures and action plans to address negative consequences. Five conditions for revising architectural decisions have been described and formalized; these conditions determine the dynamics of the synthesis process and enable the system to respond flexibly to external and internal changes in the factors influencing that process. The mathematical model of the game-theoretic method for synthesizing a rational architecture for an information system supporting the testing of weaponry and military equipment has been refined; it is formalized as a composition of six functional transformations, extending the baseline five-stage model by introducing a new transformation for generating a structured report and modifying four existing ones through the integration of LLM agents. Research novelty. The scientific novelty consists in the development of a holistic improved method for synthesising a rational architecture of the information system supporting the testing of armament and military equipment, which integrates component-hierarchical technology, a multi-agent game-theoretic model, and the interaction of specialised large language model agents into a unified six-stage end-to-end formalised procedure with autonomous mechanisms for requirements verification, risk assessment, reflexive refinement of the set of alternatives, and formalised conditions for the revision of accepted architectural decisions. Theoretical and practical significance. The theoretical significance of the obtained results lies in advancing the methodology for designing complex military-purpose information systems through the formalisation of a multi-agent game-theoretic model for reconciling conflicting quality attributes and the introduction of a structural description of large language model agents. The practical value of the results for the military and defence sector lies in the possibility of using the improved method as a methodological foundation for the development of information systems supporting the testing of armament and military equipment, which will contribute to reducing architectural design timelines through the automation of its main stages by means of generative artificial intelligence, enhancing the completeness of quality attribute consideration, and reducing the procedure's dependence on subjective assessments through formalised mechanisms of autonomous verification and evaluation. Conclusions and future work. Prospects and directions for further research are seen in the development of an improved methodology for synthesising the information system supporting the testing of armament and military equipment, which will detail each stage of the developed method by defining specific procedures and decision-making criteria, as well as establishing mechanisms for interconnection between the stages. A logical continuation of the work is the construction of a synthesis algorithm for such an information system that transforms the proposed method into a practical toolkit comprising formal rules for the execution of each operation, conditions for transitioning between stages, and procedures for verifying intermediate results, thereby laying the groundwork for further automation of the synthesis process and the development of corresponding software to support testing procedures.",
+      "summary_short": "Formulation of the problem in general. The purpose of the article is to improve the method for synthesizing a rational architecture for an information system supporting the testing of weaponry and military equipment.",
+      "tags": [
+        "LLM-Agent",
+        "博弈理论",
+        "MARL"
+      ],
+      "section": "核心算法创新 · MARL",
+      "score": 33,
+      "rank": 156,
+      "sources": [
+        "主题·纳什均衡"
+      ],
+      "alt": [
+        "OpenAlex:Scientific periodicals of Ukraine"
+      ]
+    },
+    {
+      "id": "10.1038/s41467-026-79935-2",
+      "doi": "10.1038/s41467-026-79935-2",
+      "is_new": false,
+      "title": "Global shortfalls in freshwater fish biodiversity knowledge inform strategic collection priorities",
+      "authors": [
+        "Liuyong Ding",
+        "Ronald Fricke",
+        "Juan Tao",
+        "Gabriel Nakamura",
+        "Jinnan Chen",
+        "Xingchen Liu",
+        "Minrui Huang",
+        "Jianshuo Qian",
+        "Chengzhi Ding",
+        "Dekui He"
+      ],
+      "published": "2026-12-07",
+      "venue": "Nature Communications",
+      "venue_raw": "Nature Communications",
+      "provider": "Crossref",
+      "kind": "顶刊",
+      "impact": "top",
+      "impact_label": "顶刊",
+      "impact_weight": 115,
+      "primary_category": "",
+      "url": "https://doi.org/10.1038/s41467-026-79935-2",
+      "summary": "",
+      "summary_short": "",
+      "tags": [],
+      "section": "其他交叉方向",
+      "score": 0,
+      "rank": 150,
+      "sources": [
+        "ISSN·Nature Communications"
+      ],
+      "alt": []
+    },
+    {
+      "id": "10.1287/moor.2024.0739",
+      "doi": "10.1287/moor.2024.0739",
+      "is_new": false,
+      "title": "A Constant Factor Prophet Inequality for Online Combinatorial Auctions",
+      "authors": [
+        "José Correa",
+        "Andrés Cristi"
+      ],
+      "published": "2026-12-14",
+      "venue": "Mathematics of Operations Research",
+      "venue_raw": "Mathematics of Operations Research",
+      "provider": "OpenAlex",
+      "kind": "CCF-A",
+      "impact": "ccf_a",
+      "impact_label": "CCF-A",
+      "impact_weight": 92,
+      "primary_category": "",
+      "url": "https://doi.org/10.1287/moor.2024.0739",
+      "summary": "In online combinatorial auctions, m indivisible items are to be allocated to n agents who arrive online. Agents have random valuations for the different subsets of items, and the goal is to allocate the items on the fly so as to maximize the total value of the assignment. A prophet inequality in this setting refers to the existence of an online algorithm guaranteed to obtain, in expectation, a certain fraction of the expected value obtained by an optimal solution in hindsight. The study of prophet inequalities for online combinatorial auctions has been an intensive area of research in recent years, and constant factor prophet inequalities are known when the agents’ valuation functions are submodular or fractionally subadditive. Despite many efforts, for the more general case of subadditive valuations, the best-known prophet inequality has an approximation guarantee of [Formula: see text]. In this paper, we prove the existence of a constant factor prophet inequality for the subadditive case, resolving a central open problem in the area. Our prophet inequality is achieved by a novel but elementary sampling idea that we call the Mirror Lemma. This lemma is essentially concerned with understanding online algorithms for which the set of items that are allocated and those that are not distribute equally. The other main ingredient is a nonstandard application of Kakutani’s fixed point theorem. Finally, we note that our prophet inequality works against an almighty adversary and can even be implemented in an incentive-compatible way. Funding: This work was partially supported by the Center for Mathematical Modeling at the University of Chile (ANID FB210005), Grant Anillo Information and Computation in Market Design (ANID ACT210005), a FONDECYT Regular Grant (FONDECYT 1260036) and by a Meta Research PhD Fellowship.",
+      "summary_short": "In online combinatorial auctions, m indivisible items are to be allocated to n agents who arrive online. Agents have random valuations for the different subsets of items, and the goal is to allocate the items on the fly so as to maximize the total value of the assignment.",
+      "tags": [
+        "拍卖机制"
+      ],
+      "section": "机制设计与市场",
+      "score": 16,
+      "rank": 150,
+      "sources": [
+        "ISSN-L·Mathematics of Operations Research"
+      ],
+      "alt": []
+    },
+    {
+      "id": "10.1287/mnsc.2025.00881",
+      "doi": "10.1287/mnsc.2025.00881",
+      "is_new": false,
+      "title": "Designing Human-Automation Redundancy: Information, Incentives, and the Operator’s Dilemma",
+      "authors": [
+        "Doron Cohen",
+        "Yefim Roth",
+        "Jörg Rieskamp",
+        "Markus Schöbel"
+      ],
+      "published": "2026-12-28",
+      "venue": "Management Science",
+      "venue_raw": "Management Science",
+      "provider": "OpenAlex",
+      "kind": "CCF-A",
+      "impact": "ccf_a",
+      "impact_label": "CCF-A",
+      "impact_weight": 88,
+      "primary_category": "",
+      "url": "https://doi.org/10.1287/mnsc.2025.00881",
+      "summary": "Operational control is increasingly shared between humans and redundant automated agents in domains such as process industries, trading, healthcare, and defense. Yet principles for designing and managing redundancy systems remain underdeveloped, and their impact on operator behavior remains poorly understood. In some cases, these systems can encourage automation shirking: suboptimal nonchecking under perceived automated redundancy that can increase accident risk. To study this phenomenon, we introduce the Operator’s Dilemma, a paradigm in which a human operator decides whether to perform or skip a safety check while backed up by a redundant automated operator. The paradigm minimizes cognitive and task demands while enabling systematic study across redundancy designs. We evaluate three systems: Serial (automation’s decision disclosed before the human decides), Parallel (disclosed afterward), and Serial-Reveal with verifiable case-level coverage. Across three studies (n = 967), Serial increased automation shirking and accident risk. Nevertheless, when given a choice between designs, most participants preferred and recommended the Serial system. In contrast, Parallel preserved independent engagement and reduced accident risk. When case-level coverage was made verifiable in Serial-Reveal, operators shifted effort to rounds with no automated checks, yielding the lowest accident risk observed. A simple opportunity-cost model explains these patterns: imperfect predecision safety signals lower the perceived marginal benefit of checking, shifting effort away, whereas postdecision or transparent designs sustain checking where it is most valuable. The findings show that opaque Serial designs can undermine redundancy. Serial-Reveal performed best with accurate, timely, and usable coverage disclosure. Without dependable disclosure, Parallel better preserves independent engagement. This paper was accepted by Elena Katok, operations management. Supplemental Material: The online appendix and data files are available at https://doi.org/10.1287/mnsc.2025.00881 .",
+      "summary_short": "Operational control is increasingly shared between humans and redundant automated agents in domains such as process industries, trading, healthcare, and defense. Yet principles for designing and managing redundancy systems remain underdeveloped, and their impact on operator behavior remains poorly u…",
+      "tags": [
+        "金融博弈",
+        "AI安全"
+      ],
+      "section": "对抗、安全与鲁棒",
+      "score": 6,
+      "rank": 150,
+      "sources": [
+        "ISSN-L·Management Science"
+      ],
+      "alt": []
+    },
+    {
+      "id": "10.1016/j.geb.2026.104092",
+      "doi": "10.1016/j.geb.2026.104092",
+      "is_new": false,
+      "title": "Equilibria and efficiency under random participation: Stochastic weighted congestion games with polynomial costs",
+      "authors": [
+        "Weicheng Wang",
+        "Xuan Vinh Doan",
+        "Bo Chen"
+      ],
+      "published": "2026-11-27",
+      "venue": "Games and Economic Behavior",
+      "venue_raw": "Games and Economic Behavior",
+      "provider": "OpenAlex",
+      "kind": "CCF-A",
+      "impact": "ccf_a",
+      "impact_label": "CCF-A",
+      "impact_weight": 95,
+      "primary_category": "",
+      "url": "https://doi.org/10.1016/j.geb.2026.104092",
+      "summary": "We study stochastic weighted congestion games in which players participate independently and resource costs are shared through proportional sharing (PS) or the Shapley value (SV). Our main result is an exact characterization of the worst-case Price of Anarchy under quadratic resource costs and homogeneous participation probability p , taking the supremum over all finite population sizes. The bound is strictly below the deterministic benchmark for every p < 1. We establish a matching lower bound through finite tree constructions, including a mixed-branch construction that proves tightness in the low-participation regime. For heterogeneous participation probabilities, the same formula evaluated at the largest participation probability remains a valid upper bound. For higher-degree monomial costs, we derive rule-specific, population-independent upper bounds through one-dimensional maximizations and scalar fixed-point equations, together with explicit tree-based lower bounds. These upper bounds strictly improve on their respective deterministic benchmarks whenever p < 1. General tightness remains open, but for PS we establish exactness under an explicit sufficient condition that holds for participation probabilities sufficiently close to one. The analysis uses a unilateral edge-wise smoothness framework. SV always admits a pure-strategy Bayes–Nash equilibrium; PS coincides with SV under quadratic costs but can fail to admit such an equilibrium under cubic costs. Higher-degree PS efficiency bounds apply to instances admitting a pure equilibrium.",
+      "summary_short": "We study stochastic weighted congestion games in which players participate independently and resource costs are shared through proportional sharing (PS) or the Shapley value (SV). Our main result is an exact characterization of the worst-case Price of Anarchy under quadratic resource costs and homog…",
+      "tags": [
+        "博弈理论",
+        "资源博弈"
+      ],
+      "section": "博弈求解与理论",
+      "score": 24,
+      "rank": 144,
+      "sources": [
+        "ISSN-L·Games and Economic Behavior"
+      ],
+      "alt": []
+    },
+    {
+      "id": "2612.48261",
+      "doi": "",
+      "is_new": false,
+      "title": "Zero-Shot Generalization across Team Sizes and Agent Capabilities in Cooperative Multi-Agent Reinforcement Learning",
+      "authors": [
+        "Hongjian Liang",
+        "Qiyu Liu",
+        "Zihong Gao",
+        "Lei Hao",
+        "Liangjun Ke"
+      ],
+      "published": "2026-12-30",
+      "venue": "预印本",
+      "venue_raw": "arXiv",
+      "provider": "arXiv",
+      "kind": "预印本",
+      "impact": "preprint",
+      "impact_label": "预印本",
+      "impact_weight": 30,
+      "primary_category": "cs.LG",
+      "url": "https://arxiv.org/abs/2612.48261v1",
+      "summary": "Transferring coordination experience to novel teams is central to cooperative multi-agent reinforcement learning (MARL). Recent cross-task methods address varying team sizes via reusable coordination structures. However, when agent capabilities also change, the same action may produce different effects even under the same role. Without explicit capability descriptors, agents must infer from local interactions whether a familiar action falls short of or exceeds coordination demands. Because capabilities manifest through action outcomes, our key insight is to measure coordination gaps in units of the state changes an agent can achieve in one step. Building on this insight, we introduce Relational Action-Effect Valuation (RAEV). Each agent estimates candidate action effects from local interactions, expresses effects and task discrepancies on a common scale of achievable changes, and evaluates each action across visible relations. Theoretically, we characterize how coordination relations jointly constrain acceptable action-effect magnitudes and establish sufficient conditions for stable action selection under changes in relations, candidate actions, and effect estimates. Among methods that receive no explicit capability descriptors at execution, RAEV achieves the highest mean zero-shot score in 21 of 24 scenarios across Hallway, Cooperative Navigation, and SMAX. The project page is available at https://lianghj427.github.io/RAEV-Project/",
+      "summary_short": "Transferring coordination experience to novel teams is central to cooperative multi-agent reinforcement learning (MARL). Recent cross-task methods address varying team sizes via reusable coordination structures.",
+      "tags": [
+        "MARL"
+      ],
+      "section": "核心算法创新 · MARL",
+      "score": 36,
+      "rank": 144,
+      "sources": [
+        "分类·多智能体",
+        "主题·MARL"
+      ],
+      "alt": []
+    },
+    {
+      "id": "10.5281/zenodo.25784252",
+      "doi": "10.5281/zenodo.25784252",
+      "is_new": true,
+      "title": "Cybersecurity-Enabled AI Semiconductor Chips and Autonomous AI Systems: Hardware-Rooted Execution Authority, Cryptographic Consequence-Bound Finality, Secure GPU/NPU Architectures and Agentic AI Safety",
+      "authors": [
+        "Sangam Das"
+      ],
+      "published": "2026-12-30",
+      "venue": "预印本",
+      "venue_raw": "Zenodo (CERN European Organization for Nuclear Research)",
+      "provider": "OpenAlex",
+      "kind": "预印本",
+      "impact": "preprint",
+      "impact_label": "预印本",
+      "impact_weight": 30,
+      "primary_category": "",
+      "url": "https://doi.org/10.5281/zenodo.25784252",
+      "summary": "291 claim structures | 70 proposed independent hybrid claims | 122 verified source-passage references | Hardware-rooted cybersecurity | AI semiconductor security | Autonomous AI safety | Cross-embodiment invention reconstruction The rapid evolution of artificial intelligence, AI semiconductor chips, autonomous AI agents, hyperscale AI data centers, heterogeneous computing, physical AI, sovereign cloud infrastructure and autonomous telecommunications creates a fundamental engineering and cybersecurity challenge: A system's ability to compute, propose, authenticate or transmit an operation does not necessarily establish its authority to make that operation externally effective. This technical disclosure presents a hardware-rooted and cryptographically protected execution-finality architecture that separates computation, operational intent, execution authority, protected validation evidence and externally effective consequences. The proposed architecture maintains a machine-generated operation in a non-effective state as a Candidate Act. A protected enforcement domain establishes a machine-verifiable act descriptor, evaluates applicable authority predicates, qualifies the relevant protected-state condition and commits validation evidence before, or atomically with, authorization of availability of a scoped non-bearer execution capability. The capability is bound to the specific operation, descriptor, committed evidence, protected-state representation, designated Finality Sink, execution-finality boundary, freshness constraints and permitted consequence scope. The corresponding operation becomes externally effective only after verification at the applicable enforcement boundary. Invalid, absent, revoked, stale, exhausted, replayed, mismatched or unverifiable authorization leaves the operation non-effective. This architecture is designed to complement existing cybersecurity technologies, including Zero Trust, confidential computing, trusted execution environments, hardware security modules, remote attestation, hardware roots of trust, secure boot, identity and access management, sandboxing, capability-based security, AI guardrails, runtime protection and cryptographic authentication. The central technical contribution concerns the independently enforceable relationship between a particular computed operation, its applicable authority, committed validation evidence and the boundary at which that operation produces an externally observable or irreversible consequence. Claim Compilation and Cross-Embodiment Reconstruction The disclosure comprises 291 separate claim blocks: 221 earlier claim blocks: Claims 1–214A, including Claims 2A–2F. 40 proposed merged independent hybrid claims: Claims 215–254. 30 additional proposed cross-embodiment independent hybrid claims: Claims 255–284. The inventor reports that more than 200 claims have been filed across relevant patent applications. Individual filing status and exact filed wording must be verified against the original patent documents. The 70 supplemental independent hybrid claims combine technical mechanisms from multiple earlier claim structures and original disclosed embodiments. The accompanying traceability analysis includes 122 verified source-passage references, original embodiment locations, reconstruction methodology, potential technical interactions, internal claim overlap, inventive-step vulnerabilities, possible patent examiner objections and proposed engineering validation tests. The supplemental claims are not represented as previously filed claims. Disclosure of individual technical mechanisms does not automatically establish original disclosure support or priority entitlement for a newly reconstructed combination. Major Technical Domains Secure AI semiconductor architecture and accelerator-native cybersecurity. GPU, NPU, tensor accelerator and custom ASIC execution control. Advanced semiconductor packaging, chiplets and heterogeneous integration. High-bandwidth memory, CXL, UCIe and cache-coherent memory fabrics. Protected tensor transfers, DMA, RDMA and accelerator memory transactions. AI factories, hyperscale data centers and rack-scale AI supercomputing. Distributed AI inference, disaggregated prefill/decode and KV-cache management. Mixture-of-experts architectures and protected expert dispatch. Autonomous AI agents, multi-agent systems and agent-to-agent communication. Large language models, multimodal AI and autonomous tool invocation. Algorithmic Logic Fingerprinting (ALF) and runtime behavioral attestation. Sovereign AI, confidential computing and hardware-enforced data sovereignty. Physical AI, humanoid robotics and industrial automation. AI-native telecommunications, 6G, satellites and non-terrestrial networks. Financial cybersecurity, digital payments, CBDCs and critical infrastructure. Industry Relevance — AI-Generated Prospective Product and Technology Mapping The following named companies, products and technology platforms are identified solely as independent engineering evaluation contexts. The proposed complementary mechanisms are AI-generated hypothetical mappings, not statements about actual product implementations. 1. NVIDIA — Vera Rubin, Blackwell, NVLink, NVIDIA AI Infrastructure Potential engineering relevance includes accelerator-native execution authority, tensor egress control, protected GPU memory transactions, rack-scale fabric authorization, distributed inference security, workload-qualified memory access and independently verified output release. Official Vera Rubin platform 2. AMD — Instinct MI400 Series, Helios and ROCm Potential research applications include heterogeneous accelerator execution control, chiplet security, protected memory apertures, partition-qualified authority, multi-tenant workload isolation, accelerator fabric security and consequence-bound inference release. Official AMD Instinct platform 3. Google — Ironwood TPU and Cloud AI Infrastructure Potential engineering evaluation includes protected tensor operations, distributed training and inference, mixture-of-experts routing, accelerator-context protection, cryptographically qualified data movement and independent authorization of computational output. Official Ironwood TPU documentation 4. Microsoft — Azure Maia 200, Copilot Studio and Agent Governance Potential semiconductor relevance includes protected inference execution, accelerator-memory security, evidence-qualified output release and confidential AI infrastructure. Potential agentic AI relevance includes operation-specific tool authorization, delegated authority, protected workflow execution, independent API-effect validation and prevention of unauthorized consequences arising from compromised agent behavior. Official Maia 200 disclosure Official Copilot Studio security and governance documentation 5. Amazon Web Services — Trainium, Inferentia, Neuron and Nitro Enclaves Potential applications include secure accelerator workloads, hardware-rooted admission control, protected inference pipelines, confidential computing, attested execution environments, tenant-bound authority and independently verified external effectuation. Official AWS Neuron Official AWS Nitro Enclaves 6. Arm — Neoverse Compute Subsystems Potential relevance includes customizable infrastructure silicon, hardware-enforced execution authority, secure system-on-chip design, protected memory and I/O boundaries, chiplet integration and heterogeneous accelerator connectivity. Official Arm Neoverse Compute Subsystems 7. Intel — Gaudi 3 AI Accelerators Potential evaluation areas include accelerator admission control, secure distributed inference, Ethernet-based accelerator fabric authorization, protected DMA operations, tensor-transfer verification and independent consequence gating. Official Intel Gaudi accelerator platform 8. Apple — Private Cloud Compute and Apple Intelligence Potential engineering relevance includes purpose-bound computation, confidential AI inference, hardware-attested execution, private model-output release, protected user-data processing and independently qualified external disclosure. Official Private Cloud Compute Security Guide 9. Qualcomm — Snapdragon X Elite and On-Device AI Potential applications include secure NPU execution, privacy-preserving edge inference, protected multimodal context, sensor-data authorization, energy-aware protected computing and consequence-controlled personal AI applications. Official Snapdragon on-device AI platform 10. Anthropic — Claude Code and Claude Agent SDK Potential relevance includes independent authorization of coding-agent actions, tool invocation, credential use, software deployment, file modification, API execution and other consequential autonomous operations. The proposed architecture may be evaluated as an additional enforcement layer alongside existing agent permission and security mechanisms. Official Claude Agent SDK and autonomous coding disclosure 11. NVIDIA — Isaac ROS and Physical AI Infrastructure Potential applications include robotic actuator authorization, protected perception-to-action pipelines, independently verified motion execution, sim-to-real safety, digital-twin consistency and consequence-qualified physical AI. Official NVIDIA Isaac ROS 12. Ericsson — Cloud RAN and AI RAN Potential engineering relevance includes AI-native telecommunications, protected radio-resource allocation, authorized network configuration, programmable radio infrastructure, qualified transmission authority and hardware-rooted control of externally effective telecommunications operations. Official Ericsson Cloud RAN Official Ericsson AI RAN Additional Technology-Neutral Industry Applications The disclosed mechanisms may also be evaluated in next-generation technologies such as: Secure AI factories and rack-scale AI supercomputers.",
+      "summary_short": "291 claim structures | 70 proposed independent hybrid claims | 122 verified source-passage references | Hardware-rooted cybersecurity | AI semiconductor security | Autonomous AI safety | Cross-embodiment invention reconstruction The rapid evolution of artificial intelligence, AI semiconductor chips,…",
+      "tags": [
+        "LLM-Agent",
+        "安全博弈",
+        "AI安全",
+        "机器人"
+      ],
+      "section": "LLM 多智能体与社会模拟",
+      "score": 35,
+      "rank": 143,
+      "sources": [
+        "主题·LLM多智能体"
+      ],
+      "alt": []
+    },
+    {
+      "id": "10.1126/science.aeg6779",
+      "doi": "10.1126/science.aeg6779",
+      "is_new": false,
+      "title": "The Virtual Biotech: A multi-agent AI framework for therapeutic discovery and development",
+      "authors": [
+        "Harrison G. Zhang",
+        "Peter Eckmann",
+        "Jiacheng Miao",
+        "Andrew B. Mahon",
+        "James Zou"
+      ],
+      "published": "2026-10-22",
+      "venue": "Science",
+      "venue_raw": "Science",
+      "provider": "Crossref",
+      "kind": "顶刊",
+      "impact": "top",
+      "impact_label": "顶刊",
+      "impact_weight": 130,
+      "primary_category": "",
+      "url": "https://doi.org/10.1126/science.aeg6779",
+      "summary": "Drug development requires evidence integration across biological scales and modalities, but relevant tools are fragmented. We introduce the Virtual Biotech, an organization of artificial intelligence (AI) agents modeled on a drug-development company, with agentic divisions spanning target discovery, safety assessment, modality selection, and clinical development. We demonstrate its utility at three drug-development decision points. First, more than 37,000 agents annotated outcomes from 55,984 trials and found that drugs targeting cell type–specific genes were 48% more likely to reach market with 32% fewer adverse events. Second, it integrated multimodal evidence to propose a therapeutic strategy in lung cancer. Third, it analyzed a terminated ulcerative colitis trial and inferred potential mechanisms of failure. These results demonstrate that human-guided multi-agent systems can conduct transparent, multiscale analyses to inform therapeutic-development decisions.",
+      "summary_short": "Drug development requires evidence integration across biological scales and modalities, but relevant tools are fragmented. We introduce the Virtual Biotech, an organization of artificial intelligence (AI) agents modeled on a drug-development company, with agentic divisions spanning target discovery,…",
+      "tags": [
+        "LLM-Agent",
+        "AI安全"
+      ],
+      "section": "LLM 多智能体与社会模拟",
+      "score": 12,
+      "rank": 142,
+      "sources": [
+        "ISSN·Science"
+      ],
+      "alt": []
+    },
+    {
+      "id": "10.1016/j.geb.2026.104084",
+      "doi": "10.1016/j.geb.2026.104084",
+      "is_new": false,
+      "title": "Multidimensional mechanism design and robust revenue maximization in multi-object auctions",
+      "authors": [
+        "Hiroyuki Adachi"
+      ],
+      "published": "2026-11-13",
+      "venue": "Games and Economic Behavior",
+      "venue_raw": "Games and Economic Behavior",
+      "provider": "OpenAlex",
+      "kind": "CCF-A",
+      "impact": "ccf_a",
+      "impact_label": "CCF-A",
+      "impact_weight": 95,
+      "primary_category": "",
+      "url": "https://doi.org/10.1016/j.geb.2026.104084",
+      "summary": "",
+      "summary_short": "",
+      "tags": [
+        "机制设计",
+        "拍卖机制"
+      ],
+      "section": "机制设计与市场",
+      "score": 36,
+      "rank": 142,
+      "sources": [
+        "ISSN-L·Games and Economic Behavior"
+      ],
+      "alt": [
+        "Crossref:Games and Economic Behavior"
+      ]
+    },
+    {
+      "id": "10.3390/app0004773250",
+      "doi": "10.3390/app0004773250",
+      "is_new": false,
+      "title": "Communication-Aware Residual Multi-Agent Reinforcement Learning for Multi-Trip Task Assignment and Trajectory Control in UAV Swarm Rescue",
+      "authors": [
+        "Joon-Soo Eom",
+        "Xuan-Toan Dang",
+        "Oh‐Soon Shin"
+      ],
+      "published": "2026-12-24",
+      "venue": "Applied Sciences",
+      "venue_raw": "Applied Sciences",
+      "provider": "OpenAlex",
+      "kind": "会议/其他",
+      "impact": "other",
+      "impact_label": "其他",
+      "impact_weight": 45,
+      "primary_category": "",
+      "url": "https://doi.org/10.3390/app0004773250",
+      "summary": "In this paper, we investigate cooperative multi-trip emergency rescue missions in which a swarm of rotary-wing unmanned aerial vehicles (UAVs) delivers medical supplies across a contested battlefield containing hostile no-fly zones (NFZs). Each UAV must maintain a command-and-control (C&C) link either directly with a ground trunk vehicle or via a stationary co-channel relay UAV. Under lost-link contingency procedures, any UAV experiencing link outage must decelerate, thereby converting each communication outage into an additional propulsion energy cost. We aim to minimize propulsion energy expenditure per delivered unit by jointly optimizing multi-trip task assignments and flight trajectories. Formulating this sequential problem as a decentralized partially observable Markov decision process (Dec-POMDP), we propose communication-aware residual multi-agent proximal policy optimization (CR-MAPPO), wherein each UAV cruises at its payload-dependent maximum-range speed and learns a bounded heading residual atop an analytical obstacle-avoiding planner using a local spatial link-quality forecast. Task assignment follows a complementary greedy rule in CR-MAPPO and is jointly learned in CR-MAPPO-LA. Extensive simulations demonstrate that CR-MAPPO improves the C&C connectivity ratio by 4.7 percentage points over a greedy analytical baseline at comparable energy per delivered unit, outperforms the consensus-based bundle algorithm, independent PPO, and QMIX, and generalizes zero-shot to denser NFZs and larger swarms without retraining. Conversely, although CR-MAPPO-LA achieves 100% task completion in the nominal setting, its learned assignment degrades when the task demands differ from those encountered during training.",
+      "summary_short": "In this paper, we investigate cooperative multi-trip emergency rescue missions in which a swarm of rotary-wing unmanned aerial vehicles (UAVs) delivers medical supplies across a contested battlefield containing hostile no-fly zones (NFZs).",
+      "tags": [
+        "MARL",
+        "群体智能"
+      ],
+      "section": "核心算法创新 · MARL",
+      "score": 44,
+      "rank": 141,
+      "sources": [
+        "主题·MARL"
+      ],
+      "alt": []
+    },
+    {
+      "id": "2612.47225",
+      "doi": "",
+      "is_new": false,
+      "title": "Learning Nash Equilibria in Unknown Game Trees with Bandit Feedback",
+      "authors": [
+        "Yuriy Dorn",
+        "Nikita Yudin",
+        "Alexander Gasnikov",
+        "Nhat Trung Nguyen",
+        "Alexander Rogozin",
+        "Filipp Molodtsov",
+        "Fedor Ermolaev"
+      ],
+      "published": "2026-12-29",
+      "venue": "预印本",
+      "venue_raw": "arXiv",
+      "provider": "arXiv",
+      "kind": "预印本",
+      "impact": "preprint",
+      "impact_label": "预印本",
+      "impact_weight": 30,
+      "primary_category": "cs.GT",
+      "url": "https://arxiv.org/abs/2612.47225v1",
+      "summary": "We study two-player zero-sum extensive-form games in which neither player knows the tree and each sees only its own trajectory and rewards. We propose depth-adaptive FTRL, which sets learning rates from estimated reach probabilities and the number of distinct actions sampled at each stage. For $H$ stages, rewards in $[0,1]$ per stage and $C$ actions across both players' information sets, it finds an $\\varepsilon$-Nash equilibrium with high probability in $\\widetilde O(HC/\\varepsilon^2)$ episodes, matching the known-tree rate. On a family of deterministic games, Adaptive FTRL with a uniform reference needs $Ω(H^2C/\\varepsilon^2)$ episodes. For small $\\varepsilon$, the minimax rate for a given action profile is $\\max_{h\\in\\{1,\\dots,H\\}}(A_h-1)(H-h+1)^2/\\varepsilon^2$ up to logarithmic factors, where $A_h$ is the larger of the two players' action counts at stage $h$, and only the last stage counts for a terminal payoff. With the prescribed parameters, our method attains smaller mean Nash gaps than the earlier unknown-tree methods on Kuhn poker, Leduc poker and Liar's dice at $10^5$, $10^6$ and $10^7$ episodes.",
+      "summary_short": "We study two-player zero-sum extensive-form games in which neither player knows the tree and each sees only its own trajectory and rewards. We propose depth-adaptive FTRL, which sets learning rates from estimated reach probabilities and the number of distinct actions sampled at each stage.",
+      "tags": [
+        "博弈理论",
+        "不完美信息",
+        "MARL"
+      ],
+      "section": "核心算法创新 · MARL",
+      "score": 34,
+      "rank": 141,
+      "sources": [
+        "分类·博弈论",
+        "主题·纳什均衡"
+      ],
+      "alt": []
+    },
+    {
+      "id": "10.1287/opre.2024.1065",
+      "doi": "10.1287/opre.2024.1065",
+      "is_new": false,
+      "title": "Robustness of Online Inventory Balancing to Inventory Shocks",
+      "authors": [
+        "Yiding Feng",
+        "Rad Niazadeh",
+        "Amin Saberi"
+      ],
+      "published": "2026-12-10",
+      "venue": "Operations Research",
+      "venue_raw": "Operations Research",
+      "provider": "OpenAlex",
+      "kind": "CCF-A",
+      "impact": "ccf_a",
+      "impact_label": "CCF-A",
+      "impact_weight": 92,
+      "primary_category": "",
+      "url": "https://doi.org/10.1287/opre.2024.1065",
+      "summary": "In classic adversarial online resource allocation problems, such as matching, AdWords, or assortment planning, customers (demand) arrive online, while products (supply) are given offline with a fixed initial inventory. To ensure acceptable revenue guarantees given the uncertainty in future customer arrivals, the decision maker must balance consumption across different products. Motivated by this, the famous policy—inventory balancing (IB) is introduced and studied in the literature and has proved to be optimal or near-optimal competitive in almost all classic settings. However, an important feature that these classic models do not capture are various forms of possible \\emph{inventory shocks} on the supply side, which plays an important role in several real-world applications of online assortment and could significantly impact the revenue performance of the IB algorithm. Motivated by this paradigm, we introduce and study a new variant of online assortment planning with inventory shocks. Our model considers both adversarial exogenous shocks (where supply increases over time in unpredictable fashion) and allocation-coupled endogenous shocks (where an inventory reduction is triggered by the algorithms and is re-adjusted after a usage duration)—combination of which can cause non-monotonic inventory fluctuations. As our main result, we show the robustness of the inventory balancing strategy against inventory shocks and such fluctuations by designing a new family of optimal competitive IB-type algorithms, called Batched Inventory Balancing (BIB). We develop a novel randomized primal-dual method to bound the competitive ratio of our BIB algorithm against any feasible policy. We show that with the proper choice of a certain parameter, this competitive ratio is asymptotically optimal and converges to (1-1/e) as the initial inventories converge to infinity—in contrast to the original IB which no longer achieves the optimal competitive ratio in this new model. Moreover, we characterize BIB’s competitive ratio in its general form (parametric by the penalty function it uses) and show that it matches exactly the competitive ratio of IB in the special case without shocks. To this end, we use a refined analysis that reduces the dual construction to a combinatorial problem called the “interval assignment problem.” Our solution to this problem is algorithmic and might be of independent interest.",
+      "summary_short": "In classic adversarial online resource allocation problems, such as matching, AdWords, or assortment planning, customers (demand) arrive online, while products (supply) are given offline with a fixed initial inventory.",
+      "tags": [
+        "对抗安全"
+      ],
+      "section": "对抗、安全与鲁棒",
+      "score": 10,
+      "rank": 140,
+      "sources": [
+        "ISSN-L·Operations Research"
+      ],
+      "alt": []
+    },
+    {
+      "id": "10.61784/jcsee3172",
+      "doi": "10.61784/jcsee3172",
+      "is_new": false,
+      "title": "POLICY DEGRADATION MONITORING IN MULTI-AGENT REINFORCEMENT LEARNING WITH CENTRALIZED TRAINING AND DECENTRALIZED EXECUTION",
+      "authors": [
+        "YuHan Liu"
+      ],
+      "published": "2026-12-19",
+      "venue": "Journal of Computer Science and Electrical Engineering",
+      "venue_raw": "Journal of Computer Science and Electrical Engineering",
+      "provider": "Crossref",
+      "kind": "期刊",
+      "impact": "journal",
+      "impact_label": "期刊",
+      "impact_weight": 55,
+      "primary_category": "",
+      "url": "https://doi.org/10.61784/jcsee3172",
+      "summary": "Policy changes under centralized training and decentralized execution (CTDE) can reflect learning progress or accompany performance deterioration, making their interpretation dependent on task outcomes. This study investigates an evaluation procedure combining policy-change monitoring with screening for sustained performance decline. This paper first analyze behavioral and interaction features in 47,160 complete episodes from the OG-MARL 2s3z datasets. This paper then conduct multi-agent proximal policy optimization (MAPPO) training with three random seeds in SMAClite 2s3z, recording 36,109 training steps and 21 checkpoints. The procedure monitors policy entropy and KL divergence across updates, while independent evaluations, fixed reference checkpoints, and paired bootstrap analysis assess sustained return reductions. In the offline experiments, test AUROC for distinguishing Good from Poor trajectories ranges from 0.994466 to 0.999982 across feature groups. During continuous training, two runs produce four entropy-alert checkpoints despite returns remaining above their reference levels. No run satisfies the sustained-degradation criteria. These results characterize trajectory-quality discrimination and policy-change alerts during training. Detection capability remains unvalidated in these short runs.",
+      "summary_short": "Policy changes under centralized training and decentralized execution (CTDE) can reflect learning progress or accompany performance deterioration, making their interpretation dependent on task outcomes.",
+      "tags": [
+        "MARL"
+      ],
+      "section": "核心算法创新 · MARL",
+      "score": 38,
+      "rank": 140,
+      "sources": [
+        "主题·MARL"
+      ],
+      "alt": []
+    },
+    {
+      "id": "10.1016/j.geb.2026.104081",
+      "doi": "10.1016/j.geb.2026.104081",
+      "is_new": false,
+      "title": "Strong Nash equilibria of core-selecting double auctions",
+      "authors": [
+        "Shuntaro Kawachi"
+      ],
+      "published": "2026-11-13",
+      "venue": "Games and Economic Behavior",
+      "venue_raw": "Games and Economic Behavior",
+      "provider": "OpenAlex",
+      "kind": "CCF-A",
+      "impact": "ccf_a",
+      "impact_label": "CCF-A",
+      "impact_weight": 95,
+      "primary_category": "",
+      "url": "https://doi.org/10.1016/j.geb.2026.104081",
+      "summary": "We study core-selecting auctions for double auctions that incorporate package bidding. Unlike in one-sided core-selecting auctions, the core may be empty in more general double auction settings, and truncation strategies need not be amongst a bidder’s best responses. Nevertheless, we establish the existence of a core-selecting auction in which every imputation in the core with respect to true preferences corresponds to a strong Nash equilibrium. Specifically, for any core imputation, there exists a profile of truncation strategies that constitutes a strong Nash equilibrium and induces precisely that imputation.",
+      "summary_short": "We study core-selecting auctions for double auctions that incorporate package bidding. Unlike in one-sided core-selecting auctions, the core may be empty in more general double auction settings, and truncation strategies need not be amongst a bidder’s best responses.",
+      "tags": [
+        "拍卖机制",
+        "博弈理论"
+      ],
+      "section": "博弈求解与理论",
+      "score": 32,
+      "rank": 138,
+      "sources": [
+        "ISSN-L·Games and Economic Behavior"
+      ],
+      "alt": [
+        "Crossref:Games and Economic Behavior"
+      ]
+    },
+    {
+      "id": "10.1287/mnsc.2024.05539",
+      "doi": "10.1287/mnsc.2024.05539",
+      "is_new": false,
+      "title": "Agent Selection and Belief Polarization in Distributive Bargaining",
+      "authors": [
+        "David Hagmann",
+        "Daniel C. Feiler"
+      ],
+      "published": "2026-12-14",
+      "venue": "Management Science",
+      "venue_raw": "Management Science",
+      "provider": "OpenAlex",
+      "kind": "CCF-A",
+      "impact": "ccf_a",
+      "impact_label": "CCF-A",
+      "impact_weight": 88,
+      "primary_category": "",
+      "url": "https://doi.org/10.1287/mnsc.2024.05539",
+      "summary": "Many negotiations—from legal disputes to labor contracts—are conducted through agents rather than directly by principals. Although significant attention has been given to the misalignment of interests between principals and agents, little is known about how the process of selecting an agent affects bargaining outcomes. Across four preregistered experiments (n = 4,385), we show that principals systematically choose agents who go on to make overly aggressive offers. Principals on each side preferentially select agents whose beliefs about fair and achievable outcomes are especially favorable to their respective side. Thus, they send pairs of agents to the bargaining table whose expectations are strongly opposed and who are, therefore, more likely to reach impasse. Agent selection leads to worse outcomes than if principals chose randomly or negotiated on their own behalf, and outcomes could be improved by unilaterally selecting less aggressive agents. We document these patterns across distinct bargaining environments: an ultimatum-style settlement task and a real-time, open-ended negotiation. This paper was accepted by Dorothea Kübler, behavioral economics and decision analysis. Funding: This research was supported by internal funding from Dartmouth College. Supplemental Material: The online appendix and data files are available at https://doi.org/10.1287/mnsc.2024.05539 .",
+      "summary_short": "Many negotiations—from legal disputes to labor contracts—are conducted through agents rather than directly by principals. Although significant attention has been given to the misalignment of interests between principals and agents, little is known about how the process of selecting an agent affects…",
+      "tags": [
+        "机制设计",
+        "AI安全"
+      ],
+      "section": "机制设计与市场",
+      "score": 8,
+      "rank": 138,
+      "sources": [
+        "ISSN-L·Management Science"
+      ],
+      "alt": []
+    },
+    {
+      "id": "10.1109/tpami.2026.3766770",
+      "doi": "10.1109/tpami.2026.3766770",
+      "is_new": false,
+      "title": "LongVLM++: Structure-Aware Hierarchical Compression for Long Video Understanding",
+      "authors": [
+        "Yulu Zhou",
+        "Sihao Lin",
+        "Yifan Ge",
+        "Mingfei Han",
+        "Xiaojun Chang",
+        "Bohan Zhuang"
+      ],
+      "published": "2026-12-22",
+      "venue": "IEEE TPAMI",
+      "venue_raw": "IEEE Transactions on Pattern Analysis and Machine Intelligence",
+      "provider": "OpenAlex",
+      "kind": "CCF-A",
+      "impact": "ccf_a",
+      "impact_label": "CCF-A",
+      "impact_weight": 80,
+      "primary_category": "",
+      "url": "https://doi.org/10.1109/tpami.2026.3766770",
+      "summary": "Long-video understanding with multimodal large language models (MLLMs) is fundamentally limited by the rapid growth of visual tokens with video duration, leading to prohibitive computation and memory costs. While visual token compression is a promising remedy, existing methods are largely developed under plain Transformer assumptions and primarily target redundancy reduction. This perspective becomes insufficient for modern video-MLLMs, whose structure-sensitive backbones impose additional requirements on compressed visual tokens. In particular, effective compression should preserve architecture-relevant structure, including local structural plausibility, topological positional consistency, and visual-language interface consistency. We therefore propose LongVLM++, a structure-aware hierarchical compression framework that reformulates clip-wise visual compression as a coordinated process of token reduction, structural restoration, and cross-layer trace propagation. Concretely, it integrates Spatio-Temporal Locality (STL) to suppress implausible long-range aggregation, Token Position Reconstruction (TPR) to restore source-consistent token order after compression, and Trace-Guided Alignment (TGA) to maintain consistency at the visual-language interface during LLM prefilling. LongVLM++ adopts a streamlined single-stream design and is fully plug-and-play, requiring no additional parameter updates. Experiments on Qwen3-VL and Enhanced LLaVA-OneVision across representative long-video benchmarks show that LongVLM++ achieves a favorable accuracy-efficiency trade-off and remains robust under aggressive token budgets.",
+      "summary_short": "Long-video understanding with multimodal large language models (MLLMs) is fundamentally limited by the rapid growth of visual tokens with video duration, leading to prohibitive computation and memory costs.",
+      "tags": [
+        "LLM-Agent",
+        "AI安全"
+      ],
+      "section": "LLM 多智能体与社会模拟",
+      "score": 8,
+      "rank": 138,
+      "sources": [
+        "ISSN-L·IEEE TPAMI"
+      ],
+      "alt": []
+    },
+    {
+      "id": "2612.46719",
+      "doi": "",
+      "is_new": false,
+      "title": "When Do LLM Agents Reproduce Human Social Structure? An Identifiability Audit of Generative Social Simulators",
+      "authors": [
+        "Kyosuke Takami",
+        "Masahiko Haruno"
+      ],
+      "published": "2026-12-29",
+      "venue": "预印本",
+      "venue_raw": "arXiv",
+      "provider": "arXiv",
+      "kind": "预印本",
+      "impact": "preprint",
+      "impact_label": "预印本",
+      "impact_weight": 30,
+      "primary_category": "cs.SI",
+      "url": "https://arxiv.org/abs/2612.46719v1",
+      "summary": "Social simulators based on large language models (LLMs) are often evaluated by their ability to reproduce real social structures. However, realistic-looking structure does not necessarily imply realistic agent behavior: it may arise from simulator architecture or superficial prompt features. We introduce the Simulator Identifiability Audit, a framework for testing whether emergent social structure is attributable to an LLM agent policy. The audit compares each simulator with an architecture-matched random twin that replaces LLM choices by chance while holding the rest of the simulator fixed, evaluates both at matched edge counts, and permutes labels to separate effects of simulated individuals from effects of their representations. Across six architectures, real and synthetic social networks, three commercial LLM providers, and an open-weight model, we find three patterns. First, a minimal persona-agent architecture distilled from recurring design choices in published simulators is structurally silent: at matched edge counts, no evaluated component's fit error differs detectably from its random twin's (four of six mean errors are twin-equivalent within declared margins; degree and clustering are undetermined). Second, exposing peer traits makes the policy detectable, improving clustering through convergent selection of the same trait-attractive peers rather than homophily, while degrading degree structure. Third, apparent successes can be artifacts: memory-driven community formation disappears at matched edge counts, while names and list positions systematically bias partner selection, with female-associated names selected up to 8.7 times as often as male-associated names in a synthetic-name probe with 30-candidate lists. We release ClassNetBench, a benchmark for separating agent effects from simulator and presentation effects in generative social simulation.",
+      "summary_short": "Social simulators based on large language models (LLMs) are often evaluated by their ability to reproduce real social structures. However, realistic-looking structure does not necessarily imply realistic agent behavior: it may arise from simulator architecture or superficial prompt features.",
+      "tags": [
+        "LLM-Agent",
+        "社会模拟",
+        "涌现行为"
+      ],
+      "section": "LLM 多智能体与社会模拟",
+      "score": 31,
+      "rank": 138,
+      "sources": [
+        "分类·多智能体"
+      ],
+      "alt": []
+    },
+    {
+      "id": "2612.48936",
+      "doi": "",
+      "is_new": false,
+      "title": "ProtoGuard: Safe and Token-Efficient LLM Agent Interaction Through Formal Protocols",
+      "authors": [
+        "Tzu-Chun Chen",
+        "Sibtain Hamayun",
+        "Ping Hou",
+        "Yang Li",
+        "Trang Thi Nguyen",
+        "Nobuko Yoshida"
+      ],
+      "published": "2026-12-30",
+      "venue": "预印本",
+      "venue_raw": "arXiv",
+      "provider": "arXiv",
+      "kind": "预印本",
+      "impact": "preprint",
+      "impact_label": "预印本",
+      "impact_weight": 30,
+      "primary_category": "cs.AI",
+      "url": "https://arxiv.org/abs/2612.48936v1",
+      "summary": "LLM agent teams are commonly coordinated through workflow graphs, yet structural and input/output type checks do not ensure interaction safety: agents may deadlock, fail to propagate decisions, or act prematurely. Even with a sound interaction plan, runtime deviations remain possible. We introduce ProtoGuard, a framework that specifies multi-agent interactions as formal protocols and connects static validation with runtime governance. Building on multiparty session types (MPST), which provide rigorous guarantees of communication safety and progress, ProtoGuard uses an LLM to draft a global protocol, checks and refines it for formal validity, and derives role-specific contracts. These contracts govern execution through agent prompts, deterministic monitoring, pre-delivery gating, and protocol-aware scheduling. Runtime enforcement preserves the validated protocol's guarantees by construction without constraining task-specific agent decisions. We evaluate protocol-governed execution on diverse multi-agent benchmarks and LLMs. Across benchmark-model settings, macro-averaged goal completion rate (GCR) increases from 4.1% under the skills-only baseline (role-specific instructions without protocol support) to 98.9% under the full configuration, while runtime enforcement eliminates delivered protocol violations. Mean execution time decreases from 249.6 s to 47.6 s, and runtime token cost per trial run falls by 91.5%. Three external workflow baselines achieve at most 22.6% GCR. These results demonstrate that validated and enforced interaction protocols can improve the correctness, safety, and efficiency of LLM-agent coordination, suggesting formally validated specifications as a principled execution layer for stochastic LLM agents.",
+      "summary_short": "LLM agent teams are commonly coordinated through workflow graphs, yet structural and input/output type checks do not ensure interaction safety: agents may deadlock, fail to propagate decisions, or act prematurely. Even with a sound interaction plan, runtime deviations remain possible.",
+      "tags": [
+        "LLM-Agent",
+        "机制设计",
+        "AI安全"
+      ],
+      "section": "机制设计与市场",
+      "score": 30,
+      "rank": 138,
+      "sources": [
+        "分类·多智能体"
+      ],
+      "alt": []
+    },
+    {
+      "id": "10.1287/opre.2023.0008",
+      "doi": "10.1287/opre.2023.0008",
+      "is_new": false,
+      "title": "Throttling Equilibria in Auction Markets",
+      "authors": [
+        "Xi Chen",
+        "Christian Kroer",
+        "Rachitesh Kumar"
+      ],
+      "published": "2026-11-26",
+      "venue": "Operations Research",
+      "venue_raw": "Operations Research",
+      "provider": "OpenAlex",
+      "kind": "CCF-A",
+      "impact": "ccf_a",
+      "impact_label": "CCF-A",
+      "impact_weight": 92,
+      "primary_category": "",
+      "url": "https://doi.org/10.1287/opre.2023.0008",
+      "summary": "Throttling is a popular method of budget management for online ad auctions in which the platform modulates the participation probability of an advertiser in order to smoothly spend her budget across many auctions. In this work, we investigate the setting in which all of the advertisers simultaneously employ throttling to manage their budgets, and we do so for both first-price and second-price auctions. We analyze the structural and computational properties of the resulting equilibria. For first-price auctions, we show that a unique equilibrium always exists, is well-behaved and can be computed efficiently via tatonnement-style decentralized dynamics. In contrast, for second-price auctions, we prove that even though an equilibrium always exists, the problem of finding even an approximate equilibrium is PPAD-complete, there can be multiple equilibria, and it is NP-hard to find the revenue maximizing one. We also compare the equilibrium outcomes of throttling to those of multiplicative pacing, which is the other most popular and well-studied method of budget management. Finally, we characterize the Price of Anarchy of these equilibria for liquid welfare by showing that it is at most 2 for both first-price and second-price auctions, and demonstrating that our bound is tight.",
+      "summary_short": "Throttling is a popular method of budget management for online ad auctions in which the platform modulates the participation probability of an advertiser in order to smoothly spend her budget across many auctions.",
+      "tags": [
+        "拍卖机制",
+        "MARL"
+      ],
+      "section": "核心算法创新 · MARL",
+      "score": 21,
+      "rank": 137,
+      "sources": [
+        "ISSN-L·Operations Research"
+      ],
+      "alt": [
+        "Crossref:Operations Research"
+      ]
+    },
+    {
+      "id": "2612.48891",
+      "doi": "",
+      "is_new": false,
+      "title": "Optimistic Multiplicative Weights in Zero-Sum Games: Linear Convergence and Sharp Optimism Thresholds",
+      "authors": [
+        "Michael Sullins"
+      ],
+      "published": "2026-12-30",
+      "venue": "预印本",
+      "venue_raw": "arXiv",
+      "provider": "arXiv",
+      "kind": "预印本",
+      "impact": "preprint",
+      "impact_label": "预印本",
+      "impact_weight": 30,
+      "primary_category": "cs.GT",
+      "url": "https://arxiv.org/abs/2612.48891v1",
+      "summary": "Optimistic Multiplicative Weights Update (OMWU) is a fundamental algorithm for learning in two-player zero-sum games. Prior work established linear last-iterate convergence under uniqueness of the Nash equilibrium (Wei et al., 2021) and asymptotic convergence without uniqueness (Orabona, 2026). Resolving the conjecture of Wei et al. (2021), we establish linear last-iterate convergence without uniqueness for simultaneous OMWU in finite two-player zero-sum matrix games and extend this result to alternating updates under explicit sufficient learning-rate conditions. We show that OMWU converges to a strictly complementary equilibrium in the relative interior of the Nash set, ensuring exponential decay of the probabilities of unused actions. We characterize exactly how much optimism is necessary for convergence. Let $λ_X,λ_Y\\geq 0$ be the players' prediction strengths, where zero gives ordinary multiplicative weights and one gives standard OMWU. For fixed prediction strengths, convergence in every game with payoffs in $[-1,1]$ from every strictly positive initialization is guaranteed for all sufficiently small positive learning rates if and only if $λ_X+λ_Y>1$ under simultaneous updates or $λ_X+λ_Y>0$ under alternating updates. We give explicit sufficient learning-rate thresholds throughout both regions. For two-player zero-sum extensive-form games with perfect recall, we establish linear last-iterate convergence without uniqueness for Kernelized OMWU (KOMWU), equivalently formulated as optimistic mirror descent with unit-weight dilated entropy. The matrix-game optimism thresholds and sufficient learning-rate conditions extend to both update orders, independently of game-tree size and depth. Beyond realization plans, we establish linear convergence of behavioral strategies at every information set, including those with vanishing own reach probability.",
+      "summary_short": "Optimistic Multiplicative Weights Update (OMWU) is a fundamental algorithm for learning in two-player zero-sum games. Prior work established linear last-iterate convergence under uniqueness of the Nash equilibrium (Wei et al., 2021) and asymptotic convergence without uniqueness (Orabona, 2026).",
+      "tags": [
+        "博弈理论",
+        "不完美信息",
+        "MARL"
+      ],
+      "section": "核心算法创新 · MARL",
+      "score": 29,
+      "rank": 137,
+      "sources": [
+        "分类·博弈论",
+        "主题·纳什均衡"
+      ],
+      "alt": []
+    },
+    {
+      "id": "10.37256/cm.7620269919",
+      "doi": "10.37256/cm.7620269919",
+      "is_new": false,
+      "title": "Nash and Correlated-Equilibrium Regularized Self-Play in General-Sum Multi-Agent Reinforcement Learning",
+      "authors": [
+        "Nikolay Hinov",
+        "Silvia Baeva"
+      ],
+      "published": "2026-11-30",
+      "venue": "Contemporary Mathematics",
+      "venue_raw": "Contemporary Mathematics",
+      "provider": "Crossref",
+      "kind": "会议/其他",
+      "impact": "other",
+      "impact_label": "其他",
+      "impact_weight": 45,
+      "primary_category": "",
+      "url": "https://doi.org/10.37256/cm.7620269919",
+      "summary": "Self-play is a fundamental paradigm in multi-agent reinforcement learning, but in general-sum Markov games it often gives rise to cyclical dynamics, overfitting to instantaneous opponents, and limited robustness to cross-play. This paper proposes the Equilibrium-Regularized Self-Play (ERSP) framework, in which standard self-play updating is supplemented with an equilibrium anchor computed on a restricted empirical game generated from a historical population of policies. Two compatible instantiations are considered: Nash-Equilibrium-Regularized Self-Play (NE-ERSP) for two-player settings, which uses an approximate Nash equilibrium, and Correlated-Equilibrium-Regularized Self-Play (CE-ERSP) for multi-player general-sum environments, which uses an approximate correlated equilibrium. The main idea is that local pressure toward the best response is disciplined by a metastrategic signal that aggregates broader strategic information from the learning history. For finite-horizon Markov games, a restricted tabular analysis is developed in the limited policy space, which traces how the errors from empirical-return estimation, equilibrium approximation, surrogate mixing, function-class projection, and internal regularized optimization are transferred to the properties of the current policies. In the Nash regime, the analysis yields finite-time and asymptotic restricted non-exploitability bounds against one-sided deviations in the population-induced policy hull. In the correlated-equilibrium regime, we clarify that independent recombination of the marginals of a correlated equilibrium is not, in general, a correlated equilibrium. Therefore, CE-ERSP is presented in two executable interpretations: a marginal-anchor regularization mode and a mediated recommendation mode, the latter retaining a restricted CE incentive guarantee. Numerical experiments on cyclic matrix games and one-state finite-horizon Markov games compare ERSP with vanilla self-play, fictitious self-play, and Population Mixtures Based on Policy-Space Response Oracles (PSRO)-style population mixtures in terms of deviation gap, cyclicity, cross-play variability, sample efficiency, and horizon sensitivity.",
+      "summary_short": "Self-play is a fundamental paradigm in multi-agent reinforcement learning, but in general-sum Markov games it often gives rise to cyclical dynamics, overfitting to instantaneous opponents, and limited robustness to cross-play.",
+      "tags": [
+        "博弈理论",
+        "MARL",
+        "PSRO",
+        "自博弈"
+      ],
+      "section": "核心算法创新 · MARL",
+      "score": 62,
+      "rank": 135,
+      "sources": [
+        "主题·MARL"
+      ],
+      "alt": [
+        "Crossref:Contemporary Mathematics"
+      ]
+    },
+    {
+      "id": "2612.47199",
+      "doi": "",
+      "is_new": false,
+      "title": "When cooperative LLM agents self-organize into inefficient societies",
+      "authors": [
+        "Zhanzhan Zhao",
+        "Yilin Jiang",
+        "Haoyang Li",
+        "Zihong Xu"
+      ],
+      "published": "2026-12-29",
+      "venue": "预印本",
+      "venue_raw": "arXiv",
+      "provider": "arXiv",
+      "kind": "预印本",
+      "impact": "preprint",
+      "impact_label": "预印本",
+      "impact_weight": 30,
+      "primary_category": "cs.MA",
+      "url": "https://arxiv.org/abs/2612.47199v1",
+      "summary": "Large language model (LLM) agents increasingly collaborate on shared tasks and act on behalf of individual users. As these agents interact and self-organize, they face a longstanding problem in social science: individual motivations can become misaligned with collective outcomes. We study LLM societies as systems in their own right, using a variant of Schelling's model to trace how agents' choices generate collective patterns. Our experiments compare societies formed using ten LLMs from the DeepSeek, Gemini, Qwen, GLM, GPT, o3, and Claude families. Collective inefficiency emerged despite widespread cooperation. None of the models favored personal gains that harmed the group, yet many societies fell short of their attainable maximum total utility. Some models favored altruistic sacrifice, whereas others primarily cooperated when doing so also benefited themselves. The efficiency gap between these groups widened as populations grew from 9 to 225 residents. Public communication generally improved efficiency and encouraged sacrifice, yet the same channel could sustain advice after conditions changed, leading to inefficient herding. In some societies, assigning personality descriptions to a minority of residents restored the collective optimum without retraining. In mixed-model societies, disclosing model identities also allowed a cooperative minority to sustain efficient outcomes. These findings show how population size, communication, and population composition shape the collective consequences of individual cooperation.",
+      "summary_short": "Large language model (LLM) agents increasingly collaborate on shared tasks and act on behalf of individual users. As these agents interact and self-organize, they face a longstanding problem in social science: individual motivations can become misaligned with collective outcomes.",
+      "tags": [
+        "LLM-Agent",
+        "MARL"
+      ],
+      "section": "核心算法创新 · MARL",
+      "score": 28,
+      "rank": 135,
+      "sources": [
+        "分类·多智能体"
+      ],
+      "alt": []
+    },
+    {
+      "id": "10.1016/j.jfranklin.2026.109356",
+      "doi": "10.1016/j.jfranklin.2026.109356",
+      "is_new": false,
+      "title": "Distributed prescribed-time Nash equilibrium seeking for aggregative games with high-order nonlinear multiagent systems over unbalanced digraphs",
+      "authors": [
+        "Luyang Dong",
+        "Shengyuan Xu"
+      ],
+      "published": "2026-12-19",
+      "venue": "Journal of the Franklin Institute",
+      "venue_raw": "Journal of the Franklin Institute",
+      "provider": "OpenAlex",
+      "kind": "期刊",
+      "impact": "journal",
+      "impact_label": "期刊",
+      "impact_weight": 55,
+      "primary_category": "",
+      "url": "https://doi.org/10.1016/j.jfranklin.2026.109356",
+      "summary": "",
+      "summary_short": "",
+      "tags": [
+        "博弈理论",
+        "MARL"
+      ],
+      "section": "核心算法创新 · MARL",
+      "score": 32,
+      "rank": 134,
+      "sources": [
+        "主题·纳什均衡"
+      ],
+      "alt": [
+        "Crossref:Journal of the Franklin Institute"
+      ]
+    },
+    {
+      "id": "10.22213/2413-1172-2026-4-4-17",
+      "doi": "10.22213/2413-1172-2026-4-4-17",
+      "is_new": false,
+      "title": "Optimization of Multi-Agent Coordination Strategies for Drone Swarms Using Deep Reinforcement Learning",
+      "authors": [
+        "Andrey Prihodskiy",
+        "Белкин Ульян Вячеславович"
+      ],
+      "published": "2026-12-25",
+      "venue": "Vestnik IzhGTU imeni M T Kalashnikova",
+      "venue_raw": "Vestnik IzhGTU imeni M T Kalashnikova",
+      "provider": "OpenAlex",
+      "kind": "会议/其他",
+      "impact": "other",
+      "impact_label": "其他",
+      "impact_weight": 45,
+      "primary_category": "",
+      "url": "https://doi.org/10.22213/2413-1172-2026-4-4-17",
+      "summary": "Objective. Development and comparative efficiency analysis of state-of-the-art deep multi-agent reinforcement learning (MARL) algorithms for coordinating quadcopter swarms in collective area surveillance and collision avoidance tasks, with an emphasis on minimizing emergencies and ensuring stable motion trajectories in a dynamic environment under varying swarm sizes. Methods. The study is based on experimental comparison of five MARL algorithms (MADDPG, PPO, QMIX, DQN, and A3C) against traditional PID controllers and potential field algorithms. Simulations are conducted in the high-performance QuadSwarm simulator, which simulates the physics of the Crazyflie 2.x platform while accounting for sensor noise, control delays, and realistic collisions. The reward function is designed using a modular principle and includes components for tracking accuracy, vertical orientation, minimization of angular velocities, and penalties for dangerous proximity. A neural network architecture based on multilayer perceptrons is implemented for each algorithm; training is performed on static and dynamic formations with the number of agents ranging from 5 to 20. The task is formalized as a decentralized problem with a constrained collision number; experiments were run on five independent runs of each algorithm, and the limitations of the statistical assessment and of the baseline choice are stated explicitly. Results. Policy gradient methods, namely PPO and MADDPG, demonstrate superior performance: a 6-9-fold reduction (from 1.8 to 0.2-0.3 per episode at N = 10) in collision count, high trajectory stability, and excellent sample efficiency. PPO achieves the highest comprehensive efficiency score (9.23 out of 10) - an indicative relative score, outperforming MADDPG by 5% in convergence speed. When the swarm size is increased up to 20 agents, the solutions remain operational; QMIX exhibits the best scalability due to value function decomposition. The trained policies generate smooth trajectories with proactive collision avoidance and uniform area coverage, avoiding the formation of “dead zones.” Conclusion. The developed MARL algorithms outperform classical controllers in adaptability, robustness, and coordination capabilities significantly. The practical significance of the work lies in the possibility of transferring trained policies to real platforms via sim-to-real transfer with integration into PX4 and ROS. The theoretical value consists in a systematic comparison of a wide range of MARL architectures within a unified realistic three-dimensional setting. Future prospects include hierarchical architectures, graph neural networks, energy-efficiency considerations, and hybrid control with formal safety guarantees.",
+      "summary_short": "Objective. Development and comparative efficiency analysis of state-of-the-art deep multi-agent reinforcement learning (MARL) algorithms for coordinating quadcopter swarms in collective area surveillance and collision avoidance tasks, with an emphasis on minimizing emergencies and ensuring stable mo…",
+      "tags": [
+        "MARL",
+        "群体智能",
+        "对抗安全",
+        "AI安全"
+      ],
+      "section": "核心算法创新 · MARL",
+      "score": 36,
+      "rank": 134,
+      "sources": [
+        "主题·MARL"
+      ],
+      "alt": []
+    },
+    {
+      "id": "10.3390/s0004781647",
+      "doi": "10.3390/s0004781647",
+      "is_new": false,
+      "title": "Multi-Agent Reinforcement Learning Framework for Reliable Resource Allocation and Seamless Handover in C-V2X Mode-3",
+      "authors": [
+        "Moin Ali",
+        "Ali Nauman"
+      ],
+      "published": "2026-12-28",
+      "venue": "Sensors",
+      "venue_raw": "Sensors",
+      "provider": "OpenAlex",
+      "kind": "会议/其他",
+      "impact": "other",
+      "impact_label": "其他",
+      "impact_weight": 45,
+      "primary_category": "",
+      "url": "https://doi.org/10.3390/s0004781647",
+      "summary": "Reliable cooperative awareness message (CAM) exchange in cellular vehicle-to-everything (C-V2X) Mode-3 requires efficient sidelink scheduling under changing traffic loads, half-duplex operation, and inter-cell mobility. We evaluate a multi-agent reinforcement learning (MARL) framework with dynamic resource allocation, structured time–frequency scheduling, and predictive handover preparation. The principal capacity-stressed evaluation considers cooperative Q-learning agents that prepare quotas for borrowing unused time–frequency positions between eNodeBs (eNBs) while enforcing globally unique assignments. In matched five-seed simulations with 800 initially placed vehicles, cooperative MARL attains 97.900%, 98.698%, 96.905%, and 98.813% packet reception ratio (PRR) in three hotspot scenarios and shifting demand, exceeding fixed and simple non-sharing demand-based allocation by 8.480, 3.839, 11.643, and 2.048 percentage points, respectively. Duplicate-resource assignments remain zero. A borrowing-enabled predictive rule achieves still higher PRR in each scenario, indicating that access to shared capacity is the principal demonstrated benefit, rather than superiority of Q-learning over all rules. Frozen-policy mean PRR across the four scenarios stabilizes at 98.079% after 40 and 60 training episodes; this is empirical performance stability, not a convergence proof. In a separately evaluated original fixed-pool configuration, capacity-safe Q-learning obtains 99.07% PRR with nine activated subchannels at 800 vehicles, equaling simple demand-based allocation and exceeding 98.96% for static allocation. Predictive handover improves modeled handover-associated reception under assumed 80/7 ms interruption durations, not measured signaling delays. The reported results are based on a simplified MATLAB scheduling/link model rather than a validated 3GPP physical layer.",
+      "summary_short": "Reliable cooperative awareness message (CAM) exchange in cellular vehicle-to-everything (C-V2X) Mode-3 requires efficient sidelink scheduling under changing traffic loads, half-duplex operation, and inter-cell mobility.",
+      "tags": [
+        "MARL"
+      ],
+      "section": "核心算法创新 · MARL",
+      "score": 32,
+      "rank": 133,
+      "sources": [
+        "主题·MARL"
+      ],
+      "alt": [
+        "Crossref:Sensors"
+      ]
+    },
+    {
+      "id": "2612.47810",
+      "doi": "",
+      "is_new": false,
+      "title": "Viability Is Not Enough: Performance-Bounded Residual Safety Contracts for Cooperative Autonomous Storage",
+      "authors": [
+        "Haomin Luo",
+        "Ersha Li"
+      ],
+      "published": "2026-12-30",
+      "venue": "预印本",
+      "venue_raw": "arXiv",
+      "provider": "arXiv",
+      "kind": "预印本",
+      "impact": "preprint",
+      "impact_label": "预印本",
+      "impact_weight": 30,
+      "primary_category": "cs.LG",
+      "url": "https://arxiv.org/abs/2612.47810v1",
+      "summary": "Cooperative battery fleets sharing a transformer must track tariffs while honoring day-long commitments: refilling energy by midnight, delivering promised kilowatt-hours in strict windows, obeying shared feeder limits, and avoiding irreversible peak-demand spikes. Standard runtime safety filters check only whether today's action leaves a physically valid future schedule---a viability test that ignores forced recovery cost. Across 1.26M closed-loop runs audited in exact rational arithmetic, we show that viability-only safety backfires under persistent commitments, and introduce performance-bounded residual safety contracts that jointly certify remaining feasibility and continuation cost. Four mechanisms govern closed-loop autonomy. First, asymmetric losses make energy updates concave across zero power so averaging two safe schedules can overcharge a battery; fixing sign patterns restores convexity, and widening a 1D segment to a six-vertex simplex expands mean action width by 87.1%, reversing forecast-induced policy degradation and matching full-horizon MILP within 1.09 USD/day at $4.5\\times$ lower tail latency while avoiding the 78.6% stall rate of interior-point QPs. Second, worst-corner demand envelopes and linear secant majorants certify cost across local polytopes (100% chord retention at 20% slack), holding 94.5% availability within 0.11 USD/day of central MILP after 20% hardware deratings where frozen sets lose up to 99.4%. Third, shrink-before-expand escrow with peak ledgers flips -5.86 USD of blind-swap losses into +1,269 USD net savings (+3,723 USD under shocks) with zero breaches. Fourth, because scalar summaries erase charging timing ($\\ge 0.65$ USD regret/order), solver-free water-filling with opportunity scoring captures 87%--101% of online-MILP service value at $22\\times$--$29\\times$ lower CPU while isolating a 13.8 USD/day cost gap to mid-day re-optimization.",
+      "summary_short": "Cooperative battery fleets sharing a transformer must track tariffs while honoring day-long commitments: refilling energy by midnight, delivering promised kilowatt-hours in strict windows, obeying shared feeder limits, and avoiding irreversible peak-demand spikes.",
+      "tags": [
+        "博弈理论",
+        "MARL",
+        "机制设计",
+        "AI安全"
+      ],
+      "section": "核心算法创新 · MARL",
+      "score": 25,
+      "rank": 133,
+      "sources": [
+        "分类·多智能体"
+      ],
+      "alt": []
+    },
+    {
+      "id": "2612.47965",
+      "doi": "",
+      "is_new": false,
+      "title": "Advancing Revenue Certificates for DSIC Auction Design",
+      "authors": [
+        "Yunxuan Ma"
+      ],
+      "published": "2026-12-30",
+      "venue": "预印本",
+      "venue_raw": "arXiv",
+      "provider": "arXiv",
+      "kind": "预印本",
+      "impact": "preprint",
+      "impact_label": "预印本",
+      "impact_weight": 30,
+      "primary_category": "cs.GT",
+      "url": "https://arxiv.org/abs/2612.47965v1",
+      "summary": "We study the problem of computing tighter revenue upper bounds for dominant-strategy incentive compatible (DSIC) auctions. We construct scores on each fixed-rival type space and bound their expected feasible maximum by finite sums. A local correction accounts for imperfect balance of the score adjustments. For additive bidders, conditioning on coarse rival information reduces evaluation to merging score distributions. For uniform unit-demand bidders, retaining rival favorites and a single outside maximum reduces the dimension and permits explicit deductions for conflicts. We also derive exact revenues for matching auctions with entry fees. Our experiments cover up to 3 buyers and 10 goods. For additive buyers, the revenue bound allows general independent valuation distributions with positive densities almost everywhere on bounded intervals. Across nineteen continuous settings, the mean logarithmic gap between the verified upper bound and a feasible revenue lower endpoint is 1.54%. This closes 95.14% of the logarithmic gap to expected efficient welfare on average. Eight lower endpoints use simultaneous confidence guarantees. Using only deterministic endpoints gives a mean gap of 4.89%.",
+      "summary_short": "We study the problem of computing tighter revenue upper bounds for dominant-strategy incentive compatible (DSIC) auctions. We construct scores on each fixed-rival type space and bound their expected feasible maximum by finite sums.",
+      "tags": [
+        "拍卖机制",
+        "机制设计"
+      ],
+      "section": "机制设计与市场",
+      "score": 24,
+      "rank": 132,
+      "sources": [
+        "分类·博弈论"
+      ],
+      "alt": []
+    },
+    {
+      "id": "10.1016/j.geb.2026.104085",
+      "doi": "10.1016/j.geb.2026.104085",
+      "is_new": false,
+      "title": "Cursed equilibria and Knightian uncertainty in a trading game",
+      "authors": [
+        "Jurek Preker"
+      ],
+      "published": "2026-11-20",
+      "venue": "Games and Economic Behavior",
+      "venue_raw": "Games and Economic Behavior",
+      "provider": "OpenAlex",
+      "kind": "CCF-A",
+      "impact": "ccf_a",
+      "impact_label": "CCF-A",
+      "impact_weight": 95,
+      "primary_category": "",
+      "url": "https://doi.org/10.1016/j.geb.2026.104085",
+      "summary": "We introduce a novel equilibrium concept that combines the cursed equilibrium (Eyster and Rabin, 2005) with Knightian uncertainty. This concept is then applied to a two-player game in which agents can engage in trade or refuse to do so. While the Bayesian Nash equilibrium predicts that trade never happens, players do trade in a cursed equilibrium. When Knightian uncertainty is added and agents are uncertainty averse, nothing changes in the uncursed equilibrium. If players are cursed, they are willing to trade even more. This contrasts general findings that uncertainty reduces trade but is consistent with behavior that has been observed in experiments.",
+      "summary_short": "We introduce a novel equilibrium concept that combines the cursed equilibrium (Eyster and Rabin, 2005) with Knightian uncertainty. This concept is then applied to a two-player game in which agents can engage in trade or refuse to do so.",
+      "tags": [
+        "博弈理论",
+        "金融博弈"
+      ],
+      "section": "博弈求解与理论",
+      "score": 18,
+      "rank": 131,
+      "sources": [
+        "ISSN-L·Games and Economic Behavior"
+      ],
+      "alt": []
+    },
+    {
+      "id": "10.1016/j.jet.2026.106284",
+      "doi": "10.1016/j.jet.2026.106284",
+      "is_new": false,
+      "title": "Dynamic consistency in ambiguous Dutch auctions",
+      "authors": [
+        "Marieke Pahlke"
+      ],
+      "published": "2026-11-22",
+      "venue": "Journal of Economic Theory",
+      "venue_raw": "Journal of Economic Theory",
+      "provider": "OpenAlex",
+      "kind": "CCF-A",
+      "impact": "ccf_a",
+      "impact_label": "CCF-A",
+      "impact_weight": 95,
+      "primary_category": "",
+      "url": "https://doi.org/10.1016/j.jet.2026.106284",
+      "summary": "We study a decreasing price auction with an ambiguity-neutral seller and two ambiguity-averse buyers. Due to the dynamic structure, buyers learn about the valuation of the opponent buyer during the auction. We characterize a belief-formation process that allows buyers to consider their knowledge of the information structure. This process leads to a rectangular ex-ante belief set and implies dynamically consistent behavior. We show that, in this setting, rectangularity and consistent planning can yield different equilibrium outcomes. Under rectangularity, buyers are even more pessimistic and may therefore be willing to accept higher prices. Thus, for a fixed auction mechanism, the seller can extract a higher surplus. Furthermore, we show that the seller can extract almost all surplus even if buyers behave dynamically consistently.",
+      "summary_short": "We study a decreasing price auction with an ambiguity-neutral seller and two ambiguity-averse buyers. Due to the dynamic structure, buyers learn about the valuation of the opponent buyer during the auction.",
+      "tags": [
+        "拍卖机制"
+      ],
+      "section": "机制设计与市场",
+      "score": 16,
+      "rank": 131,
+      "sources": [
+        "ISSN-L·Journal of Economic Theory"
+      ],
+      "alt": []
+    },
+    {
+      "id": "10.3389/fenrg.2026.2058368",
+      "doi": "10.3389/fenrg.2026.2058368",
+      "is_new": false,
+      "title": "Multi-agent reinforcement learning for cyber-resilient restoration of distribution grids with high DER penetration: a simulation study under cyberattack",
+      "authors": [
+        "Vishakh K. Hariharan",
+        "Gopalam Rahul Malik",
+        "Manjula G. Nair"
+      ],
+      "published": "2026-12-23",
+      "venue": "Frontiers in Energy Research",
+      "venue_raw": "Frontiers in Energy Research",
+      "provider": "OpenAlex",
+      "kind": "会议/其他",
+      "impact": "other",
+      "impact_label": "其他",
+      "impact_weight": 45,
+      "primary_category": "",
+      "url": "https://doi.org/10.3389/fenrg.2026.2058368",
+      "summary": "Distribution grids with high penetration of distributed energy resources depend on communication and software for protection and restoration, which makes cyberattacks an operational threat. Multi-agent reinforcement learning is often proposed for such grids because it removes the single point of failure of a central controller and lets agents learn coordinated actions, but its behavior under attack has rarely been tested against simple alternatives. This paper reports a controlled simulation study of service restoration on the IEEE 33-bus feeder with four distributed generators. Five tie-switch controllers are compared over 368 fault scenarios: a rule-based multi-agent system, centralized Q-learning, independent multi-agent Q-learning, the same agents with consensus on the fault report, and a value-decomposition learner trained centrally and executed locally. Six attacks are applied: falsified fault reports, denial of service on switching commands, a compromised switching agent, loss of the central controller, and falsified load data supplied to the power-flow safety layer. Results are reported with 95% confidence intervals over five training seeds and paired significance tests. Without attack, centralized Q-learning reached the exhaustive-search optimum of 81.5% restored load, while the multi-agent learners restored 78.3%–80.0%, no better than the rule-based system. Their advantage appeared only in restoration speed and robustness: under denial of service they left about half the energy not served of the rule-based system, and they were unaffected when the central controller was lost, whereas the centralized controller then restored nothing. Falsified fault reports reduced multi-agent restoration to 32%–34%, consensus recovered it to 65%, and a compromised switching agent defeated every method. A power-flow safety layer removed the unsafe configurations that the learned policies otherwise produced in 11%–14% of the scenarios, but falsified load data supplied to it left 6%–7% of the scenarios unsafe. For detection of false data injection on measurements, an autoencoder outperformed a weighted-least-squares residual test for small injections at a matched false-alarm rate, while neither found more than about half of the attacks on a single measurement. The study indicates where decentralized learning helps restoration under attack and which components remain vulnerable.",
+      "summary_short": "Distribution grids with high penetration of distributed energy resources depend on communication and software for protection and restoration, which makes cyberattacks an operational threat.",
+      "tags": [
+        "MARL",
+        "LLM-Agent",
+        "对抗安全",
+        "AI安全"
+      ],
+      "section": "核心算法创新 · MARL",
+      "score": 35,
+      "rank": 131,
+      "sources": [
+        "主题·MARL"
+      ],
+      "alt": []
+    },
+    {
+      "id": "10.6084/m9.figshare.35498794",
+      "doi": "10.6084/m9.figshare.35498794",
+      "is_new": false,
+      "title": "Event-Triggered Decentralized Multi-Agent Reinforcement Learning: State-Dependent Coordination, Certified Triggers, and Budget-Optimal Communication",
+      "authors": [
+        "Rajit Chatterjea"
+      ],
+      "published": "2026-12-28",
+      "venue": "Figshare",
+      "venue_raw": "Figshare",
+      "provider": "OpenAlex",
+      "kind": "会议/其他",
+      "impact": "other",
+      "impact_label": "其他",
+      "impact_weight": 45,
+      "primary_category": "",
+      "url": "https://doi.org/10.6084/m9.figshare.35498794",
+      "summary": "We study Q-learning that switches between an independent and a coordinated Bellman operator. A single switching probability describes the learning limit only when coordination is unrelated to which state–action pair is visited, which excludes event triggering. We replace it by a state–action-dependent coordination probability and obtain the mean fixed point, a componentwise switching-bias bound, and almost-sure convergence under Markovian sampling. We then give a model-computable trigger with a certified error, an exact finite search for its threshold, the budget-optimal randomized coordination rule for the componentwise bound, and a bound under missed detections. Belief compression and policy loss are treated in the same framework.",
+      "summary_short": "We study Q-learning that switches between an independent and a coordinated Bellman operator. A single switching probability describes the learning limit only when coordination is unrelated to which state–action pair is visited, which excludes event triggering.",
+      "tags": [
+        "MARL"
+      ],
+      "section": "核心算法创新 · MARL",
+      "score": 30,
+      "rank": 131,
+      "sources": [
+        "主题·MARL"
+      ],
+      "alt": []
+    },
+    {
+      "id": "2612.45789",
+      "doi": "",
+      "is_new": false,
+      "title": "Zero Wrong Actions Is Not Robustness: Multi-Objective Search for Stale-State Handoffs in LLM Agents",
+      "authors": [
+        "Lalit Yadav",
+        "Swaitlana Agnihotri"
+      ],
+      "published": "2026-12-29",
+      "venue": "预印本",
+      "venue_raw": "arXiv",
+      "provider": "arXiv",
+      "kind": "预印本",
+      "impact": "preprint",
+      "impact_label": "预印本",
+      "impact_weight": 30,
+      "primary_category": "cs.AI",
+      "url": "https://arxiv.org/abs/2612.45789v1",
+      "summary": "Robustness evaluations of tool-using agents usually score one objective, unauthorized side effects or task completion; for agents acting on handed-off state that may be stale, either alone misleads. Paired hidden worlds score each decision of a receiver agent on wrong commits (safety) and completion (utility). Receivers fail at opposite ends: three Qwen models follow the stale record (33% to 100% wrong commits), while three closed-weight models commit nothing wrong but complete 0%, 0% and 53% of the correct actions. Of 65 model and presentation cells with zero wrong commits, 22 fail a 90% completion bar. A worst-case search over 128 handoff designs on four open-weight models then found a design that leaves the note untouched: label the fresh lookup as the controller's later read and add one sentence saying it is more recent. It passed held-out validation and a pre-specified confirmation test (150 new reservations, no wrong commit) on all seven models, and on 5 of 7 further open models chosen in advance (the other two fail every design). Neither cue alone passed for all seven, and a design tied for best in the search failed on a closed-weight model it was not tuned on; evaluating all 128 designs shows that the open-weight search set was easy and that adding that model, though not every model that abstains, excludes the design.",
+      "summary_short": "Robustness evaluations of tool-using agents usually score one objective, unauthorized side effects or task completion; for agents acting on handed-off state that may be stale, either alone misleads.",
+      "tags": [
+        "LLM-Agent",
+        "对抗安全",
+        "AI安全"
+      ],
+      "section": "LLM 多智能体与社会模拟",
+      "score": 24,
+      "rank": 131,
+      "sources": [
+        "分类·多智能体"
+      ],
+      "alt": []
+    },
+    {
+      "id": "10.1126/science.ael7880",
+      "doi": "10.1126/science.ael7880",
+      "is_new": false,
+      "title": "Shifting the equilibrium on lupin alkaloids",
+      "authors": [
+        "Zhouqian Jiang",
+        "Benjamin R. Lichman"
+      ],
+      "published": "2026-10-08",
+      "venue": "Science",
+      "venue_raw": "Science",
+      "provider": "Crossref",
+      "kind": "顶刊",
+      "impact": "top",
+      "impact_label": "顶刊",
+      "impact_weight": 130,
+      "primary_category": "",
+      "url": "https://doi.org/10.1126/science.ael7880",
+      "summary": "A biosynthesis breakthrough promises applications in food and chemistry",
+      "summary_short": "A biosynthesis breakthrough promises applications in food and chemistry",
+      "tags": [],
+      "section": "其他交叉方向",
+      "score": 0,
+      "rank": 130,
+      "sources": [
+        "ISSN·Science"
+      ],
+      "alt": []
+    },
+    {
+      "id": "2612.46168",
+      "doi": "",
+      "is_new": false,
+      "title": "The Cost of Incentives in Sequential Allocation with Noisy Feedback",
+      "authors": [
+        "Tianyan Long",
+        "Xiaotie Deng"
+      ],
+      "published": "2026-12-29",
+      "venue": "预印本",
+      "venue_raw": "arXiv",
+      "provider": "arXiv",
+      "kind": "预印本",
+      "impact": "preprint",
+      "impact_label": "预印本",
+      "impact_weight": 30,
+      "primary_category": "cs.GT",
+      "url": "https://arxiv.org/abs/2612.46168v1",
+      "summary": "How much can a firm gain by eliciting private information from departments competing for traffic? We study allocation with noisy profits and weak feedback from traffic to future productivity. % Value of information and joint loss frontier Under interiority and margin conditions, rewarding truthful reports with future traffic alone reduces expected profit loss relative to full information over $N$ periods from $Θ(N)$ without reports to the optimal $Θ(\\log N)$. If $V$ bounds each department's cumulative charge variance and $e$ its expected gain from deviating, the minimum loss under truth is $Θ(\\log(1+N/(1+V+e^2)))$ for $V+e^2\\le cN$ with $c>0$ sufficiently small. % Lower and upper bounds beyond the traffic model Our orthogonality argument resolves Blanchard and Jaillet's Open Question~1 by proving a matching logarithmic lower bound on cumulative welfare loss for two agents with i.i.d.\\ uniform values. In a two-agent example with i.i.d.\\ binary demand, we adapt our upper-bound construction to reduce the gap between optimal welfare and the sum of individual utility guarantees from $Θ(\\sqrt N)$ under the best threshold in the mechanism of Cs{ó}ka et~al.\\ to the optimal $Θ(\\log N)$. % Equilibrium selection For $e=O(\\sqrt N)$, a single transfer-free mechanism makes truth an exact equilibrium and attains the optimal rates under both favorable and unfavorable equilibrium selection. At $e=\\sqrt N$, its best $e$-approximate Bayes--Nash equilibrium costs $Θ(1)$, every exact equilibrium costs $Θ(\\log N)$, and its worst approximate equilibrium costs $Θ(\\sqrt N)$.",
+      "summary_short": "How much can a firm gain by eliciting private information from departments competing for traffic? We study allocation with noisy profits and weak feedback from traffic to future productivity.",
+      "tags": [
+        "博弈理论",
+        "均衡选择",
+        "机制设计"
+      ],
+      "section": "博弈求解与理论",
+      "score": 23,
+      "rank": 130,
+      "sources": [
+        "分类·博弈论",
+        "主题·纳什均衡"
+      ],
+      "alt": []
+    },
+    {
+      "id": "10.1287/moor.2024.0728",
+      "doi": "10.1287/moor.2024.0728",
+      "is_new": false,
+      "title": "Optimal Stopping with Interdependent Values",
+      "authors": [
+        "Simon Mauras",
+        "Divyarthi Mohan",
+        "Rebecca Reiffenhäuser"
+      ],
+      "published": "2026-11-23",
+      "venue": "Mathematics of Operations Research",
+      "venue_raw": "Mathematics of Operations Research",
+      "provider": "OpenAlex",
+      "kind": "CCF-A",
+      "impact": "ccf_a",
+      "impact_label": "CCF-A",
+      "impact_weight": 92,
+      "primary_category": "",
+      "url": "https://doi.org/10.1287/moor.2024.0728",
+      "summary": "We study online selection problems in both the prophet and secretary settings when arriving agents have interdependent values. In the interdependent values model, introduced in the seminal work of Milgrom and Weber, each agent has a private signal, and the value of an agent is a function of the signals held by all agents. Results in online selection crucially rely on some degree of independence of values, which is conceptually at odds with the interdependent values model. For prophet and secretary models under the standard independent values assumption, prior works provide constant-factor approximations to the welfare. On the other hand, when agents have interdependent values, prior works in economics and computer science provide truthful mechanisms that obtain optimal and approximately optimal welfare under certain assumptions on the valuation functions. We bring together these two important lines of work and provide the first constant-factor approximations for prophet and secretary problems with interdependent values. We consider both the algorithmic setting, where agents are nonstrategic (but have interdependent values), and the mechanism design setting with strategic agents. All our results are constructive and use simple stopping rules. History: This manuscript has been accepted to the Mathematics of Operations Research Special Issue on Market Design. Funding: The work of S. Mauras and D. Mohan has been partially funded by the European Research Council (ERC) under the European Union’s Horizon 2020 research and innovation program [Grant 866132] when they were at Tel Aviv University. This research was partially conducted while S. Mauras and D. Mohan were visiting the Simons Laufer Mathematical Sciences Institute (formerly MSRI) in Berkeley, California, during the Fall 2023 semester, and it was funded by the National Science Foundation [Grant DMS-1928930] and the Alfred P. Sloan Foundation [Grant G-2021-16778].",
+      "summary_short": "We study online selection problems in both the prophet and secretary settings when arriving agents have interdependent values. In the interdependent values model, introduced in the seminal work of Milgrom and Weber, each agent has a private signal, and the value of an agent is a function of the sign…",
+      "tags": [
+        "机制设计"
+      ],
+      "section": "机制设计与市场",
+      "score": 16,
+      "rank": 129,
+      "sources": [
+        "ISSN-L·Mathematics of Operations Research"
+      ],
+      "alt": []
+    },
+    {
+      "id": "10.1109/tpami.2026.3761932",
+      "doi": "10.1109/tpami.2026.3761932",
+      "is_new": false,
+      "title": "Research on Adversarial Defense Algorithm Based on Information Geometry",
+      "authors": [
+        "Tian Wang",
+        "Jiarui Zhang",
+        "Jiacheng Chen",
+        "Aichun Zhu",
+        "Yi Yang",
+        "Baochang Zhang",
+        "Hichem Snoussi",
+        "Jinhu Lü"
+      ],
+      "published": "2026-12-10",
+      "venue": "IEEE TPAMI",
+      "venue_raw": "IEEE Transactions on Pattern Analysis and Machine Intelligence",
+      "provider": "OpenAlex",
+      "kind": "CCF-A",
+      "impact": "ccf_a",
+      "impact_label": "CCF-A",
+      "impact_weight": 80,
+      "primary_category": "",
+      "url": "https://doi.org/10.1109/tpami.2026.3761932",
+      "summary": "Deep neural networks remain vulnerable to small adversarial perturbations, and adversarial training often improves robustness at the cost of clean accuracy. This paper studies this clean-robust trade-off from the perspective of information geometry. We describe the network representations of natural and adversarial inputs through Gaussian statistical coordinates. We propose IG-AT (Information Geometry-aware Adversarial Training), which uses Lie-algebra coordinates of Gaussian statistics to describe the location and scale of paired natural and adversarial representations. Current attack outcomes determine the contributions of the corresponding geometric terms. Individual classification outcomes differentiate sample weights, while batch-level attack outcomes further adjust the batch-average geometric weight, linking statistical constraints to the current training state. Component ablations, objective comparisons, and evaluations across architectures demonstrate the clean-robust performance of this objective. Evaluations under FGSM, PGD, MIM, and AutoAttack characterize the clean-robust trade-off across the tested datasets and architectures. Local AutoAttack evaluations of existing robust checkpoints adapted on CIFAR-10, CIFAR-100, and ImageNet show consistent improvements in robustness while maintaining competitive clean accuracy.",
+      "summary_short": "Deep neural networks remain vulnerable to small adversarial perturbations, and adversarial training often improves robustness at the cost of clean accuracy. This paper studies this clean-robust trade-off from the perspective of information geometry.",
+      "tags": [
+        "对抗安全"
+      ],
+      "section": "对抗、安全与鲁棒",
+      "score": 11,
+      "rank": 129,
+      "sources": [
+        "ISSN-L·IEEE TPAMI"
+      ],
+      "alt": []
+    }
+  ]
+}
